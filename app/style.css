@@ -131,6 +131,7 @@ main { max-width: 1180px; margin: 0 auto; padding: 24px 28px 8px; }
 .tr-result .sum { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 12px; }
 .tr-result .misses { color: var(--muted); font-size: 14px; }
 .tr-result .misses b { color: var(--text); }
+.foot a, .hint a { color: var(--accent); }
 .foot { max-width: 1180px; margin: 6px auto 28px; padding: 0 28px; color: var(--muted); font-size: 12.5px; }
 @media (max-width: 980px) {
   .cards { grid-template-columns: repeat(3, 1fr); }

@@ -10,7 +10,7 @@ Per-key travel, gaming features, lighting, Bluetooth and 2.4 GHz, setup from the
 ![Size](https://img.shields.io/badge/image-122%20KB-4f8cff)
 [![License](https://img.shields.io/badge/license-MIT-ff7a3d)](LICENSE)
 
-[**Download**](https://github.com/niazlv/monsgeek-fun68-firmware/releases/latest) · [Install](#install) · [Features](#features) · [Fn keys](#fn-keys) · [**Русский**](README.md)
+[**Download**](https://github.com/niazlv/monsgeek-fun68-firmware/releases/latest) · [**Open keytrace**](https://niazlv.github.io/monsgeek-fun68-firmware/) · [Install](#install) · [Features](#features) · [Fn keys](#fn-keys) · [**Русский**](README.md)
 
 ![Lighting effects: aurora, interference, fire, a wave from key presses, spiral](docs/img/effects.webp)
 
@@ -166,11 +166,15 @@ python3 tools/fun68_flash.py flash stock/2811_v506.download --go
 
 A page for keys, lighting, macros, profiles, statistics and calibration. It runs in Chrome and Edge over the cable, the dongle or Bluetooth, and sends nothing anywhere. The interface is in Russian.
 
+**[Open keytrace](https://niazlv.github.io/monsgeek-fun68-firmware/)** · [look around without a keyboard](https://niazlv.github.io/monsgeek-fun68-firmware/?demo)
+
+After the first visit the page also works offline. You can run it yourself too:
+
 ```bash
 python3 -m http.server 8068 --bind 127.0.0.1 --directory app
 ```
 
-Open <http://127.0.0.1:8068>, or <http://127.0.0.1:8068/?demo> to look around without a keyboard.
+The address is then <http://127.0.0.1:8068>.
 
 The official MonsGeek Driver also sees the keyboard as a FUN68. Press “read from device” there once, otherwise it shows the old settings.
 

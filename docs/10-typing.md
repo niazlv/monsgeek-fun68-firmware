@@ -27,7 +27,8 @@
 Одна страница без сборки и зависимостей: `index.html`, `style.css`, `app.js`, слова — `app/words.js` (`tools/gen_words.py`:
 600 самых частых слов живой речи из OpenSubtitles на язык). PWA: манифест и офлайн-кэш (`sw.js`).
 
-Запуск — локальный сервер (Web Serial работает только на `localhost` или https):
+Открыть по ссылке: https://niazlv.github.io/monsgeek-fun68-firmware/ (с 01.01.2027, выкладывает `.github/workflows/pages.yml`). Или у себя, через
+локальный сервер (Web Serial работает только на `localhost` или https):
 ```
 python3 -m http.server 8068 --bind 127.0.0.1 --directory app
 ```

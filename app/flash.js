@@ -699,7 +699,7 @@
     <div class="panel-head fl-head">
       <div>
         <h2>Файл прошивки</h2>
-        <p class="hint">Рекомендуемый файл — <code>firmware/build/08_wireless.bin</code>: наша сборка, пример 08.
+        <p class="hint">Готовый файл — <a href="https://github.com/niazlv/monsgeek-fun68-firmware/releases/latest" target="_blank" rel="noopener">fun68-firmware.bin из последнего релиза</a>, своя сборка — <code>firmware/build/08_wireless.bin</code>.
           Чтобы вернуть заводскую прошивку, подойдёт загрузка вендора <code>stock/2811_v506.download</code>
           (ZIP или сжатый DEFLATE) или полный образ <code>.bin</code>.</p>
       </div>
@@ -868,7 +868,7 @@
       if (!realHid) {
         chip.textContent = "нет WebHID";
         chip.className = "fl-chip off";
-        setDevline("В этом браузере нет WebHID. Откройте страницу в Chrome или Edge с localhost — например, http://localhost:8068. Файл можно проверить и здесь; прошить из терминала: python3 -I tools/fun68_flash.py flash firmware/build/08_wireless.bin --go");
+        setDevline("В этом браузере нет WebHID. Откройте эту страницу в Chrome или Edge. Файл можно проверить и здесь; прошить из терминала: python3 -I tools/fun68_flash.py flash firmware/build/08_wireless.bin --go");
         return sync();
       }
       if (st.busy) return;

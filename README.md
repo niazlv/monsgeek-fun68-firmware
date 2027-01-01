@@ -10,7 +10,7 @@
 ![Размер](https://img.shields.io/badge/образ-122%20КБ-4f8cff)
 [![Лицензия](https://img.shields.io/badge/лицензия-MIT-ff7a3d)](LICENSE)
 
-[**Скачать**](https://github.com/niazlv/monsgeek-fun68-firmware/releases/latest) · [Установка](#установка) · [Что умеет](#что-умеет) · [Сочетания Fn](#сочетания-fn) · [**English**](README.en.md)
+[**Скачать**](https://github.com/niazlv/monsgeek-fun68-firmware/releases/latest) · [**Открыть keytrace**](https://niazlv.github.io/monsgeek-fun68-firmware/) · [Установка](#установка) · [Что умеет](#что-умеет) · [Сочетания Fn](#сочетания-fn) · [**English**](README.en.md)
 
 ![Эффекты подсветки: северное сияние, интерференция, огонь, волна от нажатий, спираль](docs/img/effects.webp)
 
@@ -195,11 +195,15 @@ python3 tools/fun68_flash.py flash stock/2811_v506.download --go
 
 Страница для настройки: клавиши, свет, макросы, профили, статистика, калибровка. Работает в Chrome и Edge, по кабелю, через свисток и по Bluetooth. Ничего никуда не отправляет.
 
+**[Открыть keytrace](https://niazlv.github.io/monsgeek-fun68-firmware/)** · [посмотреть без клавиатуры](https://niazlv.github.io/monsgeek-fun68-firmware/?demo)
+
+После первого открытия страница работает и без интернета. Можно запустить её и у себя:
+
 ```bash
 python3 -m http.server 8068 --bind 127.0.0.1 --directory app
 ```
 
-Откройте <http://127.0.0.1:8068>. Посмотреть без клавиатуры можно в демо-режиме: <http://127.0.0.1:8068/?demo>.
+Тогда адрес будет <http://127.0.0.1:8068>.
 
 Официальный MonsGeek Driver тоже видит клавиатуру как FUN68. Один раз нажмите в нём «прочитать с устройства», иначе он покажет старые настройки.
 
