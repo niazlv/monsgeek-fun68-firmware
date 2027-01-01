@@ -1,0 +1,20 @@
+16:03:31  spin         window 1:   338.0 mW    67.6 mA  (scans/s 398, PC14 1)
+16:04:31  spin         window 2:   338.0 mW    67.6 mA  (scans/s 398, PC14 1)
+16:06:31  eco-white96  window 1:   317.6 mW    63.5 mA  (scans/s 1000, PC14 1)
+16:07:31  eco-white96  window 2:   333.1 mW    66.6 mA  (scans/s 1000, PC14 1)
+16:09:31  perf-bt      window 1:   512.3 mW   102.5 mA  (scans/s 10170, PC14 1)
+16:10:31  perf-bt      window 2:   507.9 mW   101.6 mA  (scans/s 10170, PC14 1)
+16:12:31  eco-bt2      window 1:   296.6 mW    59.3 mA  (scans/s 1000, PC14 1)
+16:13:02  eco-bt2      window 2:   305.3 mW    61.1 mA  (scans/s 1000, PC14 1)
+Traceback (most recent call last):
+  File "tools/power_bench.py", line 196, in <module>
+    main()
+  File "tools/power_bench.py", line 136, in main
+    send(fd, cmd)
+  File "tools/power_bench.py", line 97, in send
+    return drain(fd, 0.4)
+           ^^^^^^^^^^^^^^
+  File "tools/power_bench.py", line 87, in drain
+    data += os.read(fd, 4096)
+            ^^^^^^^^^^^^^^^^^
+OSError: [Errno 6] Device not configured

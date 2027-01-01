@@ -1,0 +1,23 @@
+app-only image (starts at 0x08005000), padding the bootloader area with 0xFF
+image size: 22256 bytes (0x56F0)
+chip-id @0x5000: b'AT32F405 8KMKB' OK
+vector @0x5200: SP=0x2000FF00 OK  Reset=0x08005469 OK
+first 0x5000 bytes: all 0xFF
+fits the 70 erased pages (<= 0x23000): OK
+payload: 1776 bytes, 28 chunks, sum=0x00019C57
+dev_id 2811 (FB 0A) occurrences in payload: 0
+ENTER   : 7f 55 aa 55 aa 00 00 82
+START   : ba c0 1c 00 f0 06 00
+DATA    : 28 x 64 bytes
+COMPLETE: ba c2 1c 00 57 9c 01 00 f0 06 00 00
+app mode, dev_id/version: (2811, 1286)
+waiting for bootloader 3151:502A ...
+bootloader interfaces:
+   3151:502a page=0xFF01 usage=0x01 iface=0 'USB KEYBOARD BOOT'
+START reply: ab c0 1c 00 00 00 00 00 00 00 00 00
+  chunk 1/28
+  chunk 28/28
+COMPLETE reply: ab c2 1c 00 55 57 9c 01 00 00 00 00
+bootloader ACK: OK
+bootloader left the bus after 0.16 s (our firmware starts)
+BOOTLOADER BACK after 2.76 s -> safety net works

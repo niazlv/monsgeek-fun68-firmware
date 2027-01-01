@@ -1,0 +1,68 @@
+/* keytrace module "owner" — вкладка «Хозяин» */
+#view-owner [hidden] { display: none !important; }   /* классы ниже задают display — атрибут hidden должен побеждать */
+.ow-title { max-width: 720px; }
+.ow-title .hint { margin-bottom: 0; }
+.ow-note { background: rgba(255, 122, 61, 0.1); border: 1px solid rgba(255, 122, 61, 0.35); color: #ffc4a6;
+  border-radius: 10px; padding: 9px 14px; font-size: 13.5px; margin-bottom: 14px; }
+.ow-label { color: var(--muted); font-size: 13px; }
+
+/* запись */
+.ow-enroll { background: var(--panel2); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin-bottom: 16px; }
+.ow-enroll-head { display: flex; gap: 18px; align-items: flex-start; justify-content: space-between; }
+.ow-enroll-head .hint { max-width: 640px; margin-bottom: 12px; }
+.ow-enroll-actions { margin-top: 0; flex: none; }
+.ow-big { font-size: 20px; font-weight: 660; margin-bottom: 4px; }
+.ow-progress { height: 12px; border-radius: 6px; background: #11151c; overflow: hidden; border: 1px solid var(--line); }
+.ow-progress > div { height: 100%; width: 0; border-radius: 6px; background: linear-gradient(90deg, #3a6fd6, var(--accent)); transition: width 0.25s; }
+.ow-progress-row { display: flex; justify-content: space-between; gap: 12px; margin-top: 8px; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+
+/* узнавание */
+.ow-live { display: grid; grid-template-columns: 300px 1fr; gap: 16px; margin-bottom: 16px; }
+.ow-gauge-box, .ow-why { background: var(--panel2); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+.ow-gauge-box { text-align: center; }
+.ow-gauge { width: 100%; max-width: 260px; display: block; margin: 0 auto; overflow: visible; }
+.ow-track, .ow-arc { fill: none; stroke-width: 14; stroke-linecap: round; }
+.ow-track { stroke: #262c37; }
+.ow-arc { stroke: #4a5263; transition: stroke-dasharray 0.35s ease, stroke 0.3s; }
+.ow-arc.good { stroke: var(--good); }
+.ow-arc.bad { stroke: var(--bad); }
+.ow-arc.pre { stroke: #66708a; }
+.ow-thr { stroke: var(--text); stroke-width: 2; stroke-dasharray: 4 3; }
+.ow-thr-t { fill: var(--muted); font-size: 11px; }
+.ow-score { fill: var(--text); font-size: 44px; font-weight: 700; text-anchor: middle; font-variant-numeric: tabular-nums; }
+.ow-tick { fill: #5b6475; font-size: 10.5px; text-anchor: middle; }
+.ow-verdict { font-size: 22px; font-weight: 680; margin-top: 2px; color: var(--muted); }
+.ow-verdict.good { color: var(--good); }
+.ow-verdict.bad { color: var(--bad); }
+.ow-sub { color: var(--muted); font-size: 12.5px; min-height: 18px; }
+.ow-why-head { font-weight: 620; margin-bottom: 10px; }
+.ow-why-head .hint { font-weight: 400; margin: 0; }
+.ow-feat { display: grid; grid-template-columns: 170px 1fr 250px; gap: 14px; align-items: center; padding: 9px 0; border-bottom: 1px dashed var(--line); }
+.ow-feat:last-child { border-bottom: 0; }
+.ow-feat-name { font-size: 14px; }
+.ow-feat-bar { position: relative; height: 10px; border-radius: 5px; background: #11151c; }
+.ow-feat-bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 5px; transition: width 0.3s, background 0.3s; }
+.ow-feat-bar b { position: absolute; top: -3px; bottom: -3px; width: 2px; background: rgba(232, 236, 242, 0.45); border-radius: 1px; }
+.ow-feat-text { font-size: 13.5px; display: flex; justify-content: space-between; gap: 8px; }
+.ow-feat-text span { color: var(--muted); font-variant-numeric: tabular-nums; }
+.ow-keys { color: var(--muted); font-size: 13px; margin-top: 10px; min-height: 22px; }
+.ow-kk { display: inline-block; min-width: 26px; text-align: center; padding: 1px 7px; border-radius: 6px; background: #11151c; border: 1px solid var(--line); color: var(--text); margin: 0 2px; }
+.ow-kb .key { transition: background 0.4s; }
+.ow-leg-note { margin-left: auto; }
+
+/* сигнал: панель вспыхивает красным на секунду (как подсветка клавиатуры) */
+.ow-main.ow-flash { animation: ow-flash 1s ease; }
+@keyframes ow-flash { 0%, 70% { box-shadow: 0 0 0 2px var(--bad), 0 0 40px rgba(255, 84, 104, 0.45); } 100% { box-shadow: none; } }
+.ow-main.ow-flash .ow-kb .key { animation: ow-key-flash 1s ease; }
+@keyframes ow-key-flash { 0%, 70% { background: #7a2633; } }
+
+.btn.ow-danger { color: var(--bad); border-color: rgba(255, 84, 104, 0.5); }
+.ow-cards { margin-bottom: 4px; }
+.ow-foot { margin: 10px 0 0; max-width: 900px; }
+
+@media (max-width: 980px) {
+  .ow-live { grid-template-columns: 1fr; }
+  .ow-feat { grid-template-columns: 130px 1fr; }
+  .ow-feat-text { grid-column: 1 / -1; }
+  .ow-enroll-head { flex-direction: column; }
+}

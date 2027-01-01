@@ -1,0 +1,17 @@
+config,window,mW,mA_at_5V,seconds,scans_per_s,pc14,what,time
+perf,1,523.5,104.7,60,10993,1,"performance: back-to-back scans, LEDs on (mode key lit)",15:21:31
+perf,2,525.0,105.0,60,10993,1,"performance: back-to-back scans, LEDs on (mode key lit)",15:22:31
+eco,1,321.2,64.2,60,9455,1,"economy: 1 kHz scans, WFI, LEDs on",15:24:31
+eco,2,334.0,66.8,60,9455,1,"economy: 1 kHz scans, WFI, LEDs on",15:25:31
+perf-ledoff,1,522.5,104.5,60,1000,1,"performance, LED supply off",15:27:31
+perf-ledoff,2,520.1,104.0,60,1000,1,"performance, LED supply off",15:28:31
+eco-ledoff,1,297.1,59.4,60,11077,1,"economy, LED supply off",15:30:31
+eco-ledoff,2,293.6,58.7,60,11077,1,"economy, LED supply off",15:31:31
+sleep,1,264.1,52.8,60,1000,1,"sleep: LEDs off, 50 Hz scans, WFI",15:33:31
+sleep,2,263.1,52.6,60,1000,1,"sleep: LEDs off, 50 Hz scans, WFI",15:34:31
+halt,1,263.1,52.6,60,50,1,"floor: no scanning, LEDs off, WFI (radio off: USB mode)",15:36:31
+halt,2,264.6,52.9,60,50,1,"floor: no scanning, LEDs off, WFI (radio off: USB mode)",15:37:31
+eco-bt,1,302.4,60.5,60,8,1,economy + Bluetooth 2 connected (radio on),15:39:31
+eco-bt,2,312.0,62.4,60,8,1,economy + Bluetooth 2 connected (radio on),15:40:31
+perf-again,1,526.6,105.3,60,1000,1,performance again: drift check,15:42:31
+perf-again,2,526.7,105.3,60,1000,1,performance again: drift check,15:43:31

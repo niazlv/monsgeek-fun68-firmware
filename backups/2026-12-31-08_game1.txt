@@ -1,0 +1,84 @@
+game
+game mode on: W A S D Space and the arrows press at 1.0 mm, then rapid trigger 0.20 mm; SOCD last wins
+normal (press 2.0 mm, release 0.4 mm above): presses 368, best 6 taps/s on one key
+  release after the finger turned up: 25.4 ms, 1.97 mm up (median of 64)
+  re-press without going back to the top: 23.6 ms, 0.53 mm down (median of 3)
+rapid trigger (first press 1.0 mm, then 0.20 mm): presses 151, best 6 taps/s on one key
+  release after the finger turned up: 9.8 ms, 0.39 mm up (median of 64)
+  re-press without going back to the top: 13.1 ms, 0.20 mm down (median of 41)
+ok
+latency
+latency, median of the last 64 presses (515 measured): sensor sample -> decision 86 us, -> report queued 82 us, -> host took it 107 us; total 299 us (205 us..439 us), plus up to one sensor frame (~57 us) for when the key
+ok
+stats
+typing since reset: 519 presses in 2 min; down to the bottom 93 %, mean depth 3.4 mm
+spring work 679 mJ; stopping where each key typed would take 306 mJ (54 % of the work is past the point)
+most pressed: Space 57 S 47 J 36 D 33 Backspace 27
+bottomed out most often: T 100% I 100% F 100% J 100% LShift 100%
+ok
+game log
+434827 ms Space press at 1.03 mm, from top 0.00 mm
+434922 ms Space release at 3.19 mm, from bottom 3.59 mm
+435596 ms D press at 1.01 mm, from top 0.00 mm
+435677 ms D release at 3.19 mm, from bottom 3.58 mm
+436102 ms Space press at 1.01 mm, from top 0.00 mm
+436217 ms Space release at 3.19 mm, from bottom 3.59 mm
+437356 ms Space press at 1.00 mm, from top 0.00 mm
+437437 ms Space release at 3.19 mm, from bottom 3.59 mm
+439715 ms Space press at 1.08 mm, from top 0.00 mm
+439818 ms Space release at 3.19 mm, from bottom 3.59 mm
+444466 ms Space press at 1.01 mm, from top 0.00 mm
+444566 ms Space release at 3.19 mm, from bottom 3.59 mm
+445652 ms W press at 1.00 mm, from top 0.00 mm
+445756 ms W release at 3.19 mm, from bottom 3.53 mm
+445773 ms Space press at 1.01 mm, from top 0.00 mm
+445900 ms Space release at 3.19 mm, from bottom 3.59 mm
+456374 ms Space press at 1.01 mm, from top 0.00 mm
+456507 ms Space release at 3.19 mm, from bottom 3.59 mm
+458215 ms Space press at 1.00 mm, from top 0.00 mm
+458337 ms Space release at 3.19 mm, from bottom 3.59 mm
+458903 ms Space press at 1.00 mm, from top 0.00 mm
+459016 ms Space release at 3.19 mm, from bottom 3.59 mm
+459326 ms S press at 1.01 mm, from top 0.00 mm
+459458 ms S release at 3.18 mm, from bottom 3.55 mm
+460521 ms Space press at 1.00 mm, from top 0.00 mm
+460638 ms Space release at 3.19 mm, from bottom 3.59 mm
+460826 ms Space press at 1.00 mm, from top 0.00 mm
+460914 ms Space release at 3.19 mm, from bottom 3.59 mm
+463131 ms Space press at 1.01 mm, from top 0.00 mm
+463265 ms Space release at 3.19 mm, from bottom 3.59 mm
+463501 ms S press at 1.00 mm, from top 0.00 mm
+463611 ms S release at 3.19 mm, from bottom 3.56 mm
+464892 ms Space press at 1.01 mm, from top 0.00 mm
+465000 ms Space release at 3.19 mm, from bottom 3.59 mm
+465433 ms Space press at 1.00 mm, from top 0.00 mm
+465565 ms Space release at 3.19 mm, from bottom 3.59 mm
+466037 ms Space press at 1.01 mm, from top 0.00 mm
+466132 ms Space release at 3.19 mm, from bottom 3.59 mm
+467120 ms D press at 1.03 mm, from top 0.00 mm
+467236 ms D release at 3.19 mm, from bottom 3.58 mm
+467869 ms Space press at 1.03 mm, from top 0.00 mm
+467965 ms Space release at 3.19 mm, from bottom 3.59 mm
+468032 ms D press at 1.00 mm, from top 0.00 mm
+468126 ms D release at 3.19 mm, from bottom 3.58 mm
+469151 ms Space press at 1.00 mm, from top 0.00 mm
+469260 ms Space release at 3.19 mm, from bottom 3.59 mm
+469566 ms Space press at 1.01 mm, from top 0.00 mm
+469655 ms Space release at 3.19 mm, from bottom 3.59 mm
+469908 ms Space press at 1.00 mm, from top 0.00 mm
+470015 ms Space release at 3.19 mm, from bottom 3.59 mm
+471115 ms Space press at 1.01 mm, from top 0.00 mm
+471214 ms Space release at 3.19 mm, from bottom 3.59 mm
+471464 ms Space press at 1.00 mm, from top 0.00 mm
+471561 ms Space release at 3.19 mm, from bottom 3.59 mm
+472427 ms Space press at 1.00 mm, from top 0.00 mm
+472544 ms Space release at 3.19 mm, from bottom 3.59 mm
+473511 ms D press at 1.01 mm, from top 0.00 mm
+473603 ms D release at 3.19 mm, from bottom 3.58 mm
+474178 ms Space press at 1.00 mm, from top 0.00 mm
+474264 ms Space release at 3.19 mm, from bottom 3.59 mm
+474487 ms Space press at 1.01 mm, from top 0.00 mm
+474561 ms Space release at 3.18 mm, from bottom 3.59 mm
+474613 ms Space press at 1.00 mm, from top 0.29 mm
+474670 ms Space release at 0.97 mm, from bottom 1.17 mm
+ok

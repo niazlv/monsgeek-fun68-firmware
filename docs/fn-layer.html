@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Слой Fn FUN68</title>
+<meta name="claude:search" content="Памятка по слою Fn магнитной клавиатуры FUN68 со своей прошивкой: схема 68 клавиш, раскрашенных так же, как они загораются при зажатом Fn. Нажми клавишу на схеме, чтобы прочитать, что делает Fn с ней; ниже полный список по группам и режимы, где клавиши работают иначе. Шпаргалка по горячим клавишам, карта сочетаний Fn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#121418;--case:#1b1e24;--cap:#262a32;--edge:#323743;--ink:#e9ebef;--dim:#8a909c;--line:#2a2e36}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Onest,system-ui,sans-serif;overflow-x:clip;color-scheme:dark}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 10px;font-weight:700}
+h2{font-size:clamp(22px,3vw,30px);line-height:1.15;margin:0 0 14px;font-weight:700}
+h3{font-size:18px;margin:0 0 6px;font-weight:700}
+p{margin:0 0 10px;max-width:70ch}
+.lead{color:var(--dim);font-size:17px}
+.top{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:24px;align-items:start;margin-top:22px}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}}
+.kb{container-type:inline-size;background:var(--case);border-radius:18px;padding:2.2cqw;box-shadow:0 18px 40px #0008,inset 0 1px 0 #ffffff10}
+.rows{display:grid;grid-template-columns:repeat(64,minmax(0,1fr));grid-auto-rows:6.15cqw;gap:.55cqw}
+.k{all:unset;box-sizing:border-box;grid-column:span var(--w);background:var(--cap);border:1px solid var(--edge);border-radius:1.1cqw;
+  box-shadow:inset 0 -.45cqw 0 #0006;padding:.6cqw .8cqw;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;
+  position:relative;overflow:hidden}
+.k:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.k.on{border-color:var(--c);box-shadow:inset 0 -.45cqw 0 #0006,0 0 1.6cqw color-mix(in srgb,var(--c) 70%,transparent),inset 0 0 1.2cqw color-mix(in srgb,var(--c) 45%,transparent)}
+.k.sel{outline:2px solid #fff;outline-offset:1px}
+.k .n{font-size:max(11px,1.25cqw);color:var(--dim);line-height:1}
+.k .f{font-size:max(11px,1.35cqw);font-weight:700;color:var(--c,#4a4f5a);line-height:1.05}
+@container (max-width:640px){.k .f{display:none}.k.on .n{color:var(--c)}}
+.k.gap{visibility:hidden}
+.panel{background:var(--case);border-radius:16px;padding:20px;border-top:4px solid var(--pc,#555)}
+.panel .g{color:var(--pc,#aaa);font-weight:500;font-size:14px}
+.panel h3{font-size:24px;margin:2px 0 10px}
+.panel p{color:#d4d7dd}
+.hint{color:var(--dim);font-size:14px;margin-top:12px}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 40px}
+.grp h3{display:flex;gap:10px;align-items:center}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c);flex:none}
+.grp ul{list-style:none;margin:0;padding:0}
+.grp li{padding:8px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:10px}
+.grp b{font-weight:500;white-space:nowrap}
+.grp span{color:#c9ccd3}
+kbd{font:500 14px Onest,sans-serif;background:var(--cap);border:1px solid var(--edge);border-bottom-width:3px;border-radius:6px;padding:1px 7px;white-space:nowrap}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:24px}
+.mode{background:var(--case);border-radius:16px;padding:20px}
+.mode ol{margin:0;padding-left:1.2em}.mode li{margin:4px 0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:left;padding:7px 8px;border-top:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:500}
+.foot{color:var(--dim);font-size:14px}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<h1>Слой Fn: что за что</h1>
+<p class="lead">Это заводская раскладка: любую функцию можно перенести на другую клавишу (и без Fn), отключить или вернуть, саму Fn — поставить куда угодно, клавиши — поменять местами под свои колпачки; всё это и твоя настоящая раскладка — во вкладке «Fn и макросы» в keytrace. Связь (Bluetooth 1–3, 2,4 ГГц, USB) и одна Fn остаются всегда. Запутался — держи Fn при включении: безопасный режим, всё как с завода, сохранённое не тронуто. Зажми Fn на полсекунды — клавиши загорятся этими же цветами. Нажми клавишу на схеме, чтобы прочитать, что она делает с Fn. Серые клавиши свободны: на них можно повесить своё, и своё главнее встроенного.</p>
+<div class="top">
+  <div class="kb"><div class="rows" id="kb"></div></div>
+  <aside class="panel" id="panel" aria-live="polite"></aside>
+</div>
+</div></header>
+
+<section class="band"><div class="wrap">
+<h2>Все сочетания по группам</h2>
+<div class="groups" id="groups"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Режимы, где клавиши работают иначе</h2>
+<div class="modes">
+  <div class="mode">
+    <h3>Меню света — <kbd>Fn</kbd>+<kbd>Enter</kbd></h3>
+    <p>Всё, что настраивается во вкладке «Свет» в keytrace, — с самой клавиатуры. Пример: Fn+Enter, B, 0 — полная яркость; V, 3 — жёлтый; Esc.</p>
+    <p>Эффект продолжает гореть, клавиши не печатают. Буква выбирает настройку (она дышит голубым), стрелки меняют на шаг, цифры 1…0 ставят сразу, цифровой ряд показывает значение.</p>
+    <div class="scroll"><table>
+      <tr><th>Клавиша</th><th>Что</th></tr>
+      <tr><td><kbd>E</kbd></td><td>эффект</td></tr>
+      <tr><td><kbd>B</kbd> <kbd>S</kbd></td><td>яркость, скорость</td></tr>
+      <tr><td><kbd>D</kbd></td><td>направление или вариант</td></tr>
+      <tr><td><kbd>C</kbd></td><td>режим цвета: один, радуга, градиент, картинка, палитра</td></tr>
+      <tr><td><kbd>P</kbd></td><td>палитра</td></tr>
+      <tr><td><kbd>V</kbd> <kbd>N</kbd> <kbd>M</kbd></td><td>основной цвет, второй, фон — 10 образцов на цифрах</td></tr>
+      <tr><td><kbd>R</kbd> <kbd>F</kbd></td><td>реакция на нажатия, как быстро гаснет</td></tr>
+      <tr><td><kbd>H</kbd> <kbd>X</kbd></td><td>подсказка следующей клавиши, ошибки (зелёный — вкл.)</td></tr>
+    </table></div>
+    <p class="hint">Выход — Esc или Enter; сам закрывается через 30 с без нажатий.</p>
+  </div>
+  <div class="mode">
+    <h3>Точки срабатывания — <kbd>Fn</kbd>+<kbd>Tab</kbd></h3>
+    <p>У магнитной клавиатуры каждая клавиша знает, насколько глубоко нажата, и сама решает, с какой глубины считать нажатие. Например, пробел глубже — чтобы не задевать, WASD мельче — для игр.</p>
+    <ol>
+      <li>Нажми клавишу — она выбрана и горит белым.</li>
+      <li><kbd>↑</kbd> — точка выше (срабатывает раньше), <kbd>↓</kbd> — глубже, шаг 0,1 мм; <kbd>←</kbd> <kbd>→</kbd> — на 0,02 мм.</li>
+      <li>Цифровой ряд — шкала 0,36…3,6 мм: синим точка, зелёным — где клавиша сейчас.</li>
+      <li><kbd>Esc</kbd> или снова <kbd>Fn</kbd>+<kbd>Tab</kbd> — сохранить и выйти (минута без нажатий — тоже).</li>
+    </ol>
+    <p class="hint">Пока режим включён, ничего не печатается.</p>
+  </div>
+  <div class="mode">
+    <h3>Запись макроса — <kbd>Fn</kbd>+<kbd>Q</kbd></h3>
+    <p>Макрос записывается в память самой клавиатуры (16 мест) и вешается на клавишу. Играет его клавиатура сама — на любом компьютере, по проводу и по Bluetooth, без программ.</p>
+    <ol>
+      <li><kbd>Fn</kbd>+<kbd>Q</kbd> — Q мигает красным, всё набранное пишется вместе с паузами (и печатается как обычно).</li>
+      <li><kbd>Fn</kbd>+<kbd>Q</kbd> ещё раз — Q мигает белым, клавиши с макросами горят оранжевым.</li>
+      <li>Нажми клавишу, на которую повесить, или <kbd>Fn</kbd>+клавишу — на слой Fn.</li>
+    </ol>
+    <p class="hint">Посмотреть, удалить, перевесить или записать текстом — вкладка keytrace «Fn и макросы». Пустая запись снимает макрос с клавиши. Третий Fn+Q — отмена; забытое отменяется само (минута без набора или 15 с без выбора).</p>
+  </div>
+  <div class="mode">
+    <h3>Демо — выход <kbd>Esc</kbd></h3>
+    <p>Весы, змейка и магнитометр забирают клавиши себе — выход Esc или то же Fn-сочетание. Глубиномер, подсказка, тепловая карта и тренажёр касания не мешают печатать: выключаются тем же сочетанием.</p>
+    <p class="hint">Пока демо включено, подсветка горит и на батарее, и клавиатура не засыпает.</p>
+  </div>
+</div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+<p class="foot">Отличия от заводской прошивки: профили у стока на Fn+G/H/J/K, у нас Fn+Z/X/C/V; Fn+W у стока — WASD↔стрелки, у нас демо «весы»; Fn+←/→ у стока дублировали Fn+/ (направление), у нас это реакция на нажатия. Fn+O (Windows / Mac) — как у стока. Нет стоковых Fn+RAlt и сброса на Fn+Backspace. Памятка собрана из кода прошивки fun68-firmware 31.12.2026.</p>
+</div></footer>
+
+<script>
+{
+const G = {
+  conn:  {name: 'Связь', c: '#4d7cff'},
+  prof:  {name: 'Профили', c: '#23c3d6'},
+  bat:   {name: 'Батарея', c: '#f2c230'},
+  light: {name: 'Свет', c: '#f0f0f0'},
+  react: {name: 'Реакция на нажатия', c: '#2ab3e0'},
+  menu:  {name: 'Меню и настройки', c: '#a35cff'},
+  keys:  {name: 'Клавиши и режимы', c: '#ff4d4d'},
+  demo:  {name: 'Демо на подсветке', c: '#c45ad4'},
+  fkey:  {name: 'Ряд F', c: '#8b919e'},
+  fn:    {name: 'Сама клавиша Fn', c: '#ffffff'}
+};
+// [name on the cap, width in quarter units, group, short legend, what it does] ; group '' = free
+const MEDIA = ['яркость экрана −', 'яркость экрана +', 'Mission Control', 'Spotlight', 'диктовка', 'F6', 'предыдущий трек', 'пауза / воспроизведение', 'следующий трек', 'без звука', 'тише', 'громче'];
+const F = i => ['F' + i, 'Fn+' + 'Q1234567890-='[i] + ' = F' + i + ' (на 68 клавишах нет ряда F, поэтому он на цифрах, как у стока). В профиле с Mac — ' + MEDIA[i - 1] + ', как на клавиатуре Apple; Fn+Esc переключает.'];
+const R = [
+  [['Esc',4,'menu','F ↔ медиа','Переключает, что дают Fn + цифры: F1–F12 или управление как на клавиатуре Apple — яркость экрана, Mission Control, Spotlight, диктовка, F6, треки, без звука, тише, громче. В профиле с Mac по умолчанию — управление, с Windows — F1–F12. Запоминается в профиле.'],
+   ...Array.from({length: 12}, (_, i) => ['1234567890-='[i], 4, 'fkey', ...F(i + 1)]), ['Backspace',8], ['Home',4]],
+  [['Tab',6,'menu','Точки','Точка срабатывания — глубина, на которой нажатие засчитывается (от 0,1 до 3,4 мм из 3,6 мм хода): мельче — клавиша срабатывает от лёгкого касания, глубже — меньше случайных нажатий. Fn+Tab настраивает её для любой клавиши прямо на клавиатуре: выбери клавишу, стрелками двигай точку, Esc — сохранить. Подробнее ниже.'],
+   ['Q',4,'menu','Макрос','Запись макроса в память самой клавиатуры: Fn+Q — пишем, Fn+Q — стоп, затем клавиша, на которую повесить. Играет клавиатура сама — на любом компьютере, по проводу и по Bluetooth. Список, удаление и назначение — во вкладке keytrace «Fn и макросы». Подробнее ниже.'],
+   ['W',4,'demo','Весы','Демо «весы»: положи предмет на клавишу — подсветка покажет граммы. Клавиши не печатают, выход — Esc. У стока здесь было WASD↔стрелки.'],
+   ['E',4,'conn','BT 1','Bluetooth 1. Нажать — переключиться, держать 3 с — спарить заново (клавиша часто мигает). При подключении горит синим 2 с; редкое мигание — ищет компьютер.'],
+   ['R',4,'conn','BT 2','Bluetooth 2. Нажать — переключиться, держать 3 с — спарить заново.'],
+   ['T',4,'conn','BT 3','Bluetooth 3. Нажать — переключиться, держать 3 с — спарить заново.'],
+   ['Y',4,'conn','2,4 ГГц','Радио 2,4 ГГц через приёмник. Нажать — переключиться, держать 3 с — спарить приёмник. Горит зелёным.','#3ccf6e'],
+   ['U',4,'conn','USB','Работа по проводу. Только когда кабель вставлен, иначе клавиатура остаётся на радио. Горит белым.','#e8e8e8'],
+   ['I',4],
+   ['O',4,'keys','Win / Mac','Держи Fn+O 3 с — режим Windows или Mac: цифровой ряд заполняется, пока держишь, потом O горит белой (Mac) или синей (Windows). Коротко Fn+O — показать, что включено сейчас. В режиме Mac нижний ряд как на Mac: Control, Option, Command слева направо, справа от пробела Command, а Fn + цифры — управление как у Apple (Fn+Esc переключает на F1–F12). То же — переключатель «Система профиля» во вкладке keytrace «Fn и макросы». У каждого профиля своё.'],
+   ['P',4,'light','Подсказка','Подсказка следующей клавиши поверх любого эффекта: подсвечивает вероятные следующие буквы — синим для английского, оранжевым для русского. Загорается, когда печатаешь. Включил — P мигнёт синим, выключил — серым. То же — «Подсказка» во вкладке «Свет».'],
+   ['[',4,'light','Медленнее','Эффект медленнее. Пять шагов, шкала ненадолго показывается на клавишах 1–5 голубым.'],
+   [']',4,'light','Быстрее','Эффект быстрее. Пять шагов, шкала на клавишах 1–5.'],
+   ['\\',6,'light','Цвет','Цвет эффекта по кругу: красный, зелёный, синий, оранжевый, пурпурный, жёлтый, белый, радуга — как у стока.'],
+   ['Del',4,'light','Эффект','Следующий эффект подсветки.']],
+  [['Caps',7],['A',4],
+   ['S',4,'demo','Змейка','Змейка на подсветке: стрелки или WASD, клавиши не печатают, выход — Esc.'],
+   ['D',4,'demo','Глубина','Глубиномер: каждая клавиша светится так глубоко, как нажата. Печатать можно.'],
+   ['F',4],
+   ['G',4,'keys','Игра','Игровой режим вкл./выкл.: rapid trigger на игровых клавишах и SOCD — из двух противоположных (A+D, W+S, стрелки) идёт последняя нажатая. Запоминается; G горит красным, когда включён.'],
+   ['H',4,'demo','Hello','Встроенный макрос «Hello, world» — пока на Fn+H не назначено своё.'],
+   ['J',4],
+   ['K',4,'demo','Тепло','Тепловая карта набора: где жмёшь чаще и бьёшь в упор. Fn+K ещё раз — карта ошибок (красное — где часто стираешь), ещё раз — выкл.'],
+   ['L',4,'light','Свет','Подсветка выкл./вкл. для всех профилей. Пока выключена, остальные клавиши света ничего не делают; L горит красным.'],
+   [';',4],["'",4],
+   ['Enter',9,'menu','Меню света','Все настройки подсветки — то же, что во вкладке «Свет» в keytrace, — прямо с клавиатуры, без компьютера: эффект, яркость, скорость, цвета, палитра, реакция на нажатия, подсказка и ошибки. Эффект горит дальше, и каждое изменение видно сразу. Подробнее ниже.','#33d4ff'],
+   ['PgUp',4]],
+  [['Shift',9],
+   ['Z',4,'prof','П1','Профиль 1. В профиле — раскладка, точки срабатывания, продвинутые клавиши, игровой режим и свой свет. Активный горит ярче.'],
+   ['X',4,'prof','П2','Профиль 2.'],['C',4,'prof','П3','Профиль 3.'],['V',4,'prof','П4','Профиль 4.'],
+   ['B',4,'bat','Заряд','Заряд на цифровом ряду на 3 с: 1…0 = 10…100 %; 1–2 красные, 3–4 жёлтые, 5–0 зелёные.'],
+   ['N',4,'demo','Касание','Тренажёр лёгкого касания: клавиша зелёная, когда прошла точку срабатывания, красная — у дна (глубже 3,3 мм). Задача — печатать на зелёном.'],
+   ['M',4,'demo','Магнит','Магнитометр: 68 датчиков Холла как датчик поля — поднеси магнит и смотри. Клавиши не печатают, выход — Esc.'],
+   [',',4],['.',4],
+   ['/',4,'light','Вариант','Вариант эффекта по кругу — направление, форма и т. п. (сколько их, зависит от эффекта).'],
+   ['Shift',7],
+   ['↑',4,'light','Ярче','Яркость выше. Пять шагов, шкала на 1–5 белым.','#b8bcc6'],
+   ['PgDn',4]],
+  [['Ctrl',5],
+   ['Win',5,'keys','Win-замок','Блокировка Win: клавиша Win ничего не шлёт, чтобы не выкидывало из игры. Запоминается; Win горит красным, когда включено.','#9aa0aa'],
+   ['Alt',5],
+   ['Space',25,'bat','Заряд, пока держишь','Пока держишь Fn+Space, цифровой ряд показывает заряд — как у стока.'],
+   ['Alt',4],
+   ['Fn',4,'fn','Fn','Зажми одну Fn на полсекунды — клавиши загорятся этой картой. Любое Fn+клавиша прячет карту, чтобы было видно, что поменялось. На батарее Fn ещё и показывает клавишу текущего режима.'],
+   ['Ctrl',4],
+   ['←',4,'react','Реакция ←','Предыдущая реакция на нажатия поверх эффекта: нет, свечение, рябь, волна, брызги, искры, лазер, фонтан, сила, вспышка, гаснет, глубина, салют. Новая сразу показывает себя «нажатием» на G.'],
+   ['↓',4,'light','Темнее','Яркость ниже. Пять шагов, шкала на 1–5.','#b8bcc6'],
+   ['→',4,'react','Реакция →','Следующая реакция на нажатия поверх эффекта.']]
+];
+const FREE = 'Свободно. Можно повесить своё: клавишу, макрос (Fn+Q, затем Fn+эта клавиша) или назначение в keytrace, приложении MonsGeek, консоли (fnmap). Свои назначения горят оранжевым и главнее встроенных.';
+const keys = R.flat().map(([n, w, g = '', s = '', d = FREE, c]) => ({n, w, g, s, d, c: c || (g ? G[g].c : '')}));
+const kb = document.getElementById('kb'), panel = document.getElementById('panel');
+const esc = t => String(t).replace(/[&<>"']/g, ch => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[ch]));
+kb.innerHTML = keys.map((k, i) =>
+  `<button class="k${k.g ? ' on' : ''}" data-i="${i}" style="--w:${k.w};${k.c ? '--c:' + k.c : ''}" aria-label="Fn + ${esc(k.n)}: ${esc(k.s || 'свободно')}"><span class="n">${esc(k.n)}</span><span class="f">${esc(k.s)}</span></button>`).join('');
+const show = i => {
+  const k = keys[i];
+  kb.querySelectorAll('.sel').forEach(e => e.classList.remove('sel'));
+  kb.querySelector(`[data-i="${i}"]`).classList.add('sel');
+  panel.style.setProperty('--pc', k.c || '#555');
+  panel.innerHTML = `<div class="g">${k.g ? esc(G[k.g].name) : 'Свободная клавиша'}</div><h3>${k.n === 'Fn' ? 'Fn' : 'Fn + ' + esc(k.n)}${k.s && k.n !== 'Fn' ? ' — ' + esc(k.s) : ''}</h3><p>${esc(k.d)}</p><p class="hint">Нажми другую клавишу на схеме.</p>`;
+};
+kb.addEventListener('click', e => { const b = e.target.closest('.k'); if (b) show(+b.dataset.i); });
+kb.addEventListener('mouseover', e => { const b = e.target.closest('.k'); if (b && matchMedia('(hover:hover)').matches) show(+b.dataset.i); });
+show(keys.findIndex(k => k.n === 'Fn'));
+const order = ['fn', 'conn', 'prof', 'bat', 'light', 'react', 'menu', 'keys', 'demo', 'fkey'];
+document.getElementById('groups').innerHTML = order.map(g => {
+  let items = keys.filter(k => k.g === g);
+  if (g === 'fkey') items = [{n: '1 … =', s: 'F1 … F12', d: 'Цифровой ряд с Fn — F1…F12, как у стока: своего ряда F на 68 клавишах нет.'}];
+  return `<div class="grp" style="--c:${G[g].c}"><h3><span class="dot"></span>${esc(G[g].name)}</h3><ul>${items.map(k =>
+    `<li><b>${k.n === 'Fn' ? '<kbd>Fn</kbd>' : '<kbd>Fn</kbd>+<kbd>' + esc(k.n) + '</kbd>'}</b><span>${esc(k.d)}</span></li>`).join('')}</ul></div>`;
+}).join('');
+}
+</script>
+</body>
+</html>

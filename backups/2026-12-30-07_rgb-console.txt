@@ -1,0 +1,763 @@
+[serial_term] /dev/cu.usbmodemF68_00014
+
+FUN68 RGB (example 07). Fn+L mode, Fn+Up/Down brightness. Typing works as in 06.
+mode: rainbow wave, brightness 48
+rest noise 19 (rainbow wave, brightness 48)
+rest noise 29 (rainbow wave, brightness 48)
+rest noise 30 (rainbow wave, brightness 48)
+rest noise 30 (rainbow wave, brightness 48)
+rest noise 29 (rainbow wave, brightness 48)
+rest noise 30 (rainbow wave, brightness 48)
+rest noise 30 (rainbow wave, brightness 48)
+rest noise 32 (rainbow wave, brightness 48)
+rest noise 30 (rainbow wave, brightness 48)
+rest noise 29 (rainbow wave, brightness 48)
+rest noise 32 (rainbow wave, brightness 48)
+rest noise 32 (rainbow wave, brightness 48)
+rest noise 29 (rainbow wave, brightness 48)
+rest noise 31 (rainbow wave, brightness 48)
+rest noise 31 (rainbow wave, brightness 48)
+rest noise 30 (rainbow wave, brightness 48)
+rest noise 30 (rainbow wave, brightness 48)
+rest noise 32 (rainbow wave, brightness 48)
+rest noise 29 (rainbow wave, brightness 48)
+rest noise 31 (rainbow wave, brightness 48)
+rest noise 31 (rainbow wave, brightness 48)
+rest noise 30 (rainbow wave, brightness 48)
+rest noise 31 (rainbow wave, brightness 48)
+rest noise 32 (rainbow wave, brightness 48)
+rest noise 30 (rainbow wave, brightness 48)
+rest noise 30 (rainbow wave, brightness 48)
+rest noise 30 (rainbow wave, brightness 48)
+rest noise 30 (rainbow wave, brightness 48)
+rest noise 31 (rainbow wave, brightness 48)
+rest noise 30 (rainbow wave, brightness 48)
+rest noise 30 (rainbow wave, brightness 48)
+rest noise 30 (rainbow wave, brightness 48)
+DOWN Fn
+DOWN L
+mode: reactive, brightness 48
+rest noise 16 (reactive, brightness 48)
+UP   L
+UP   Fn
+DOWN L
+UP   L
+DOWN L
+UP   L
+DOWN L
+UP   L
+rest noise 16 (reactive, brightness 48)
+DOWN Fn
+DOWN L
+mode: key test, brightness 48
+UP   L
+UP   Fn
+DOWN L
+UP   L
+DOWN L
+UP   L
+DOWN L
+UP   L
+DOWN Fn
+rest noise 213 (key test, brightness 48)
+DOWN L
+mode: white, brightness 48
+UP   L
+UP   Fn
+DOWN L
+UP   L
+DOWN L
+UP   L
+DOWN L
+UP   L
+DOWN Fn
+DOWN L
+mode: off, brightness 48
+UP   L
+rest noise 5 (off, brightness 48)
+UP   Fn
+DOWN L
+UP   L
+DOWN L
+UP   L
+DOWN Fn
+DOWN L
+mode: rainbow wave, brightness 48
+UP   L
+UP   Fn
+DOWN Fn
+rest noise 30 (rainbow wave, brightness 48)
+DOWN L
+mode: reactive, brightness 48
+UP   L
+UP   Fn
+DOWN L
+UP   L
+DOWN L
+UP   L
+DOWN L
+UP   L
+rest noise 15 (reactive, brightness 48)
+rest noise 17 (reactive, brightness 48)
+rest noise 16 (reactive, brightness 48)
+DOWN Fn
+rest noise 16 (reactive, brightness 48)
+DOWN Up
+mode: reactive, brightness 64
+UP   Up
+DOWN Up
+mode: reactive, brightness 80
+UP   Up
+DOWN Up
+mode: reactive, brightness 96
+UP   Up
+DOWN Up
+mode: reactive, brightness 112
+UP   Up
+DOWN Up
+mode: reactive, brightness 128
+UP   Up
+DOWN Up
+mode: reactive, brightness 144
+UP   Up
+DOWN Up
+mode: reactive, brightness 160
+UP   Up
+DOWN Up
+mode: reactive, brightness 176
+UP   Up
+DOWN Up
+mode: reactive, brightness 192
+UP   Up
+DOWN Up
+mode: reactive, brightness 192
+rest noise 21 (reactive, brightness 192)
+UP   Up
+DOWN Up
+mode: reactive, brightness 192
+UP   Up
+UP   Fn
+DOWN K
+UP   K
+DOWN K
+UP   K
+DOWN K
+UP   K
+DOWN K
+UP   K
+DOWN J
+UP   J
+rest noise 23 (reactive, brightness 192)
+DOWN K
+UP   K
+DOWN K
+UP   K
+DOWN Fn
+DOWN L
+mode: key test, brightness 192
+UP   L
+UP   Fn
+DOWN Fn
+rest noise 6 (key test, brightness 192)
+UP   Fn
+DOWN Fn
+UP   Fn
+DOWN Fn
+UP   Fn
+DOWN Fn
+UP   Fn
+DOWN Fn
+DOWN L
+mode: white, brightness 192
+rest noise 138 (white, brightness 192)
+UP   L
+UP   Fn
+DOWN Fn
+DOWN L
+mode: off, brightness 192
+UP   L
+DOWN L
+mode: rainbow wave, brightness 192
+UP   L
+rest noise 106 (rainbow wave, brightness 192)
+UP   Fn
+DOWN Fn
+DOWN Down
+mode: rainbow wave, brightness 176
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 160
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 144
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 128
+rest noise 56 (rainbow wave, brightness 128)
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 112
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 96
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 80
+UP   Down
+DOWN Up
+mode: rainbow wave, brightness 96
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 112
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 128
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 144
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 160
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 176
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 192
+UP   Up
+rest noise 111 (rainbow wave, brightness 192)
+DOWN Up
+mode: rainbow wave, brightness 192
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 192
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 192
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 192
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 192
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 192
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 192
+UP   Up
+rest noise 74 (rainbow wave, brightness 192)
+DOWN Left
+UP   Left
+DOWN Left
+UP   Left
+DOWN Left
+UP   Left
+DOWN Left
+UP   Left
+DOWN Left
+UP   Left
+DOWN Left
+UP   Left
+rest noise 77 (rainbow wave, brightness 192)
+DOWN Down
+mode: rainbow wave, brightness 176
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 160
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 144
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 128
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 112
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 96
+UP   Down
+DOWN L
+mode: reactive, brightness 96
+UP   L
+DOWN L
+mode: key test, brightness 96
+UP   L
+DOWN L
+mode: white, brightness 96
+rest noise 78 (white, brightness 96)
+UP   L
+DOWN L
+mode: off, brightness 96
+UP   L
+DOWN L
+mode: rainbow wave, brightness 96
+UP   L
+DOWN L
+mode: reactive, brightness 96
+UP   L
+DOWN L
+mode: key test, brightness 96
+UP   L
+DOWN L
+mode: white, brightness 96
+UP   L
+DOWN L
+mode: off, brightness 96
+UP   L
+rest noise 133 (off, brightness 96)
+DOWN L
+mode: rainbow wave, brightness 96
+UP   L
+UP   Fn
+DOWN Fn
+UP   Fn
+DOWN Fn
+UP   Fn
+DOWN Fn
+UP   Fn
+rest noise 45 (rainbow wave, brightness 96)
+DOWN L
+UP   L
+DOWN L
+UP   L
+DOWN L
+UP   L
+DOWN L
+UP   L
+rest noise 48 (rainbow wave, brightness 96)
+DOWN Fn
+DOWN Right
+UP   Right
+DOWN Right
+UP   Right
+DOWN Right
+UP   Right
+DOWN Right
+UP   Right
+rest noise 148 (rainbow wave, brightness 96)
+DOWN Right
+UP   Right
+DOWN Right
+UP   Right
+DOWN Right
+UP   Right
+DOWN Right
+UP   Right
+DOWN Right
+UP   Right
+DOWN Right
+UP   Right
+DOWN Right
+UP   Right
+DOWN Right
+UP   Right
+DOWN Left
+UP   Left
+DOWN Left
+UP   Left
+DOWN Left
+UP   Left
+DOWN Left
+rest noise 46 (rainbow wave, brightness 96)
+UP   Left
+DOWN Left
+UP   Left
+DOWN Left
+UP   Left
+DOWN Left
+UP   Left
+DOWN Left
+UP   Left
+DOWN Left
+UP   Left
+DOWN Left
+UP   Left
+DOWN Left
+UP   Left
+DOWN Left
+UP   Left
+DOWN Left
+UP   Left
+DOWN Left
+UP   Left
+DOWN Left
+rest noise 45 (rainbow wave, brightness 96)
+UP   Left
+DOWN Left
+UP   Left
+DOWN Left
+UP   Left
+DOWN Down
+mode: rainbow wave, brightness 80
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 64
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 48
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 32
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 16
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 0
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 0
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 0
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 0
+rest noise 4 (rainbow wave, brightness 0)
+UP   Down
+DOWN Up
+mode: rainbow wave, brightness 16
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 32
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 48
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 64
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 80
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 96
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 112
+UP   Up
+rest noise 68 (rainbow wave, brightness 112)
+DOWN Up
+mode: rainbow wave, brightness 128
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 144
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 160
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 176
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 192
+UP   Up
+DOWN Down
+mode: rainbow wave, brightness 176
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 160
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 144
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 128
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 112
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 96
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 80
+rest noise 40 (rainbow wave, brightness 80)
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 64
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 48
+UP   Down
+DOWN Down
+mode: rainbow wave, brightness 32
+UP   Down
+DOWN Up
+mode: rainbow wave, brightness 48
+UP   Up
+rest noise 29 (rainbow wave, brightness 48)
+UP   Fn
+rest noise 31 (rainbow wave, brightness 48)
+rest noise 30 (rainbow wave, brightness 48)
+rest noise 31 (rainbow wave, brightness 48)
+rest noise 31 (rainbow wave, brightness 48)
+DOWN Fn
+DOWN 1
+UP   1
+rest noise 29 (rainbow wave, brightness 48)
+DOWN 1
+UP   1
+DOWN 1
+UP   1
+DOWN 2
+UP   2
+DOWN 2
+UP   2
+DOWN 2
+UP   2
+rest noise 29 (rainbow wave, brightness 48)
+DOWN 3
+UP   3
+DOWN 3
+UP   3
+DOWN 3
+UP   3
+DOWN 4
+UP   4
+DOWN 4
+rest noise 29 (rainbow wave, brightness 48)
+UP   4
+UP   Fn
+rest noise 30 (rainbow wave, brightness 48)
+rest noise 31 (rainbow wave, brightness 48)
+rest noise 31 (rainbow wave, brightness 48)
+rest noise 29 (rainbow wave, brightness 48)
+rest noise 30 (rainbow wave, brightness 48)
+rest noise 30 (rainbow wave, brightness 48)
+DOWN Fn
+rest noise 32 (rainbow wave, brightness 48)
+DOWN L
+mode: reactive, brightness 48
+UP   L
+DOWN L
+mode: key test, brightness 48
+UP   L
+DOWN L
+mode: white, brightness 48
+UP   L
+rest noise 47 (white, brightness 48)
+UP   Fn
+DOWN Fn
+DOWN Up
+mode: white, brightness 64
+UP   Up
+DOWN Up
+mode: white, brightness 80
+UP   Up
+DOWN Up
+mode: white, brightness 96
+UP   Up
+DOWN Up
+mode: white, brightness 112
+UP   Up
+DOWN Up
+mode: white, brightness 128
+UP   Up
+DOWN Up
+mode: white, brightness 144
+UP   Up
+DOWN Up
+mode: white, brightness 160
+UP   Up
+DOWN Up
+mode: white, brightness 176
+rest noise 126 (white, brightness 176)
+UP   Up
+DOWN Up
+mode: white, brightness 192
+UP   Up
+DOWN Up
+mode: white, brightness 192
+UP   Up
+DOWN Up
+mode: white, brightness 192
+UP   Up
+UP   Fn
+rest noise 135 (white, brightness 192)
+rest noise 135 (white, brightness 192)
+rest noise 134 (white, brightness 192)
+rest noise 132 (white, brightness 192)
+rest noise 133 (white, brightness 192)
+rest noise 131 (white, brightness 192)
+rest noise 128 (white, brightness 192)
+rest noise 130 (white, brightness 192)
+rest noise 132 (white, brightness 192)
+rest noise 131 (white, brightness 192)
+rest noise 131 (white, brightness 192)
+rest noise 130 (white, brightness 192)
+rest noise 131 (white, brightness 192)
+rest noise 132 (white, brightness 192)
+DOWN Space
+UP   Space
+DOWN Y
+DOWN H
+UP   H
+UP   Y
+rest noise 130 (white, brightness 192)
+DOWN Backspace
+UP   Backspace
+DOWN W
+UP   W
+rest noise 131 (white, brightness 192)
+DOWN Backspace
+UP   Backspace
+DOWN E
+UP   E
+rest noise 131 (white, brightness 192)
+DOWN Space
+UP   Space
+DOWN B
+UP   B
+DOWN Space
+UP   Space
+DOWN C
+UP   C
+DOWN Space
+UP   Space
+DOWN R
+rest noise 131 (white, brightness 192)
+UP   R
+DOWN R
+UP   R
+DOWN Backspace
+rest noise 129 (white, brightness 192)
+UP   Backspace
+DOWN K
+UP   K
+DOWN F
+UP   F
+DOWN D
+UP   D
+DOWN B
+UP   B
+DOWN F
+UP   F
+DOWN N
+DOWN E
+UP   N
+UP   E
+DOWN H
+DOWN S
+UP   H
+rest noise 130 (white, brightness 192)
+UP   S
+DOWN Space
+UP   Space
+DOWN G
+UP   G
+DOWN J
+UP   J
+DOWN G
+UP   G
+DOWN B
+UP   B
+DOWN I
+rest noise 129 (white, brightness 192)
+UP   I
+DOWN E
+DOWN Space
+UP   E
+DOWN N
+UP   Space
+DOWN J
+UP   N
+UP   J
+DOWN ;
+UP   ;
+DOWN T
+UP   T
+DOWN Space
+UP   Space
+rest noise 130 (white, brightness 192)
+DOWN '
+UP   '
+DOWN N
+DOWN J
+UP   N
+UP   J
+DOWN Q
+UP   Q
+DOWN LShift
+rest noise 130 (white, brightness 192)
+DOWN 7
+UP   7
+UP   LShift
+DOWN Space
+UP   Space
+DOWN C
+UP   C
+DOWN Backspace
+UP   Backspace
+DOWN D
+DOWN J
+UP   D
+UP   J
+DOWN N
+rest noise 131 (white, brightness 192)
+UP   N
+DOWN M
+UP   M
+DOWN Enter
+UP   Enter
+rest noise 131 (white, brightness 192)
+rest noise 128 (white, brightness 192)
+rest noise 131 (white, brightness 192)
+rest noise 130 (white, brightness 192)
+rest noise 130 (white, brightness 192)
+rest noise 129 (white, brightness 192)
+rest noise 131 (white, brightness 192)
+rest noise 131 (white, brightness 192)
+rest noise 131 (white, brightness 192)
+rest noise 130 (white, brightness 192)
+rest noise 130 (white, brightness 192)
+rest noise 127 (white, brightness 192)
+rest noise 130 (white, brightness 192)
+rest noise 132 (white, brightness 192)
+rest noise 129 (white, brightness 192)
+rest noise 128 (white, brightness 192)
+rest noise 130 (white, brightness 192)
+rest noise 131 (white, brightness 192)
+rest noise 130 (white, brightness 192)
+rest noise 129 (white, brightness 192)
+rest noise 131 (white, brightness 192)
+rest noise 130 (white, brightness 192)
+rest noise 127 (white, brightness 192)
+rest noise 129 (white, brightness 192)
+rest noise 129 (white, brightness 192)
+rest noise 128 (white, brightness 192)
+rest noise 128 (white, brightness 192)
+rest noise 129 (white, brightness 192)
+rest noise 128 (white, brightness 192)
+rest noise 131 (white, brightness 192)
+rest noise 129 (white, brightness 192)
+rest noise 128 (white, brightness 192)
+rest noise 130 (white, brightness 192)
+rest noise 129 (white, brightness 192)
+rest noise 129 (white, brightness 192)
+rest noise 128 (white, brightness 192)
+rest noise 129 (white, brightness 192)
+rest noise 128 (white, brightness 192)
+rest noise 129 (white, brightness 192)
+rest noise 129 (white, brightness 192)
+rest noise 130 (white, brightness 192)
+rest noise 128 (white, brightness 192)
+rest noise 129 (white, brightness 192)
+rest noise 129 (white, brightness 192)
+rest noise 129 (white, brightness 192)
+rest noise 129 (white, brightness 192)
+rest noise 129 (white, brightness 192)
+rest noise 128 (white, brightness 192)
+rest noise 129 (white, brightness 192)
+rest noise 127 (white, brightness 192)
+rest noise 128 (white, brightness 192)
+rest noise 127 (white, brightness 192)
+rest noise 129 (white, brightness 192)
+rest noise 127 (white, brightness 192)
+rest noise 128 (white, brightness 192)
+rest noise 127 (white, brightness 192)
+
+[serial_term] port closed: the device left the bus

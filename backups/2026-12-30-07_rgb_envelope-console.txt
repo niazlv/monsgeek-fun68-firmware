@@ -1,0 +1,376 @@
+[serial_term] /dev/cu.usbmodemF68_00014
+
+FUN68 RGB (example 07). Fn+L mode, Fn+Up/Down brightness. Typing works as in 06.
+mode: rainbow wave, brightness 48
+rest noise 16 (rainbow wave, brightness 48, LED load 14% of stock max)
+rest noise 29 (rainbow wave, brightness 48, LED load 14% of stock max)
+rest noise 28 (rainbow wave, brightness 48, LED load 14% of stock max)
+rest noise 29 (rainbow wave, brightness 48, LED load 14% of stock max)
+rest noise 28 (rainbow wave, brightness 48, LED load 14% of stock max)
+rest noise 29 (rainbow wave, brightness 48, LED load 14% of stock max)
+rest noise 27 (rainbow wave, brightness 48, LED load 14% of stock max)
+rest noise 28 (rainbow wave, brightness 48, LED load 15% of stock max)
+rest noise 29 (rainbow wave, brightness 48, LED load 15% of stock max)
+rest noise 29 (rainbow wave, brightness 48, LED load 15% of stock max)
+rest noise 28 (rainbow wave, brightness 48, LED load 15% of stock max)
+rest noise 29 (rainbow wave, brightness 48, LED load 14% of stock max)
+rest noise 29 (rainbow wave, brightness 48, LED load 14% of stock max)
+rest noise 29 (rainbow wave, brightness 48, LED load 14% of stock max)
+rest noise 28 (rainbow wave, brightness 48, LED load 14% of stock max)
+rest noise 30 (rainbow wave, brightness 48, LED load 14% of stock max)
+rest noise 28 (rainbow wave, brightness 48, LED load 14% of stock max)
+rest noise 31 (rainbow wave, brightness 48, LED load 14% of stock max)
+rest noise 29 (rainbow wave, brightness 48, LED load 14% of stock max)
+rest noise 28 (rainbow wave, brightness 48, LED load 14% of stock max)
+rest noise 29 (rainbow wave, brightness 48, LED load 14% of stock max)
+DOWN Fn
+DOWN Up
+mode: rainbow wave, brightness 64
+rest noise 37 (rainbow wave, brightness 64, LED load 20% of stock max)
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 80
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 96
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 112
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 128
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 144
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 160
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 176
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 192
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 208
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 224
+rest noise 79 (rainbow wave, brightness 224, LED load 70% of stock max)
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 240
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 255
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 255
+UP   Up
+DOWN Up
+mode: rainbow wave, brightness 255
+UP   Up
+DOWN L
+mode: reactive, brightness 255
+UP   L
+DOWN L
+mode: key test, brightness 255
+UP   L
+rest noise 5 (key test, brightness 255, LED load 0% of stock max)
+DOWN L
+mode: white, brightness 255
+UP   L
+UP   Fn
+DOWN Fn
+DOWN Up
+mode: white, brightness 255
+UP   Up
+DOWN Up
+mode: white, brightness 255
+UP   Up
+DOWN Right
+rest noise 104 (white, brightness 255, LED load 160% of stock max)
+UP   Right
+DOWN Right
+UP   Right
+UP   Fn
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 104 (white, brightness 255, LED load 160% of stock max)
+DOWN Fn
+DOWN Down
+mode: white, brightness 239
+UP   Down
+DOWN Down
+mode: white, brightness 223
+UP   Down
+DOWN Down
+mode: white, brightness 207
+UP   Down
+DOWN Down
+mode: white, brightness 191
+UP   Down
+DOWN Down
+mode: white, brightness 175
+UP   Down
+DOWN Down
+mode: white, brightness 159
+UP   Down
+DOWN Down
+mode: white, brightness 143
+UP   Down
+DOWN Down
+mode: white, brightness 127
+UP   Down
+DOWN Down
+mode: white, brightness 111
+rest noise 75 (white, brightness 111, LED load 69% of stock max)
+UP   Down
+DOWN Down
+mode: white, brightness 95
+UP   Down
+DOWN Down
+mode: white, brightness 79
+UP   Down
+DOWN Down
+mode: white, brightness 63
+UP   Down
+DOWN Down
+mode: white, brightness 47
+UP   Down
+DOWN Down
+mode: white, brightness 31
+UP   Down
+DOWN Down
+mode: white, brightness 15
+UP   Down
+DOWN Up
+mode: white, brightness 31
+rest noise 32 (white, brightness 31, LED load 19% of stock max)
+UP   Up
+DOWN Up
+mode: white, brightness 47
+UP   Up
+DOWN Up
+mode: white, brightness 63
+UP   Up
+DOWN Up
+mode: white, brightness 79
+UP   Up
+DOWN Up
+mode: white, brightness 95
+UP   Up
+DOWN Up
+mode: white, brightness 111
+UP   Up
+DOWN Up
+mode: white, brightness 127
+UP   Up
+DOWN Up
+mode: white, brightness 143
+UP   Up
+DOWN Up
+mode: white, brightness 159
+UP   Up
+DOWN Up
+mode: white, brightness 175
+rest noise 104 (white, brightness 175, LED load 100% of stock max)
+UP   Up
+DOWN Up
+mode: white, brightness 191
+UP   Up
+DOWN Up
+mode: white, brightness 207
+UP   Up
+DOWN Up
+mode: white, brightness 223
+UP   Up
+DOWN Up
+mode: white, brightness 239
+UP   Up
+DOWN Up
+mode: white, brightness 255
+UP   Up
+DOWN Up
+mode: white, brightness 255
+UP   Up
+DOWN Up
+mode: white, brightness 255
+UP   Up
+UP   Fn
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 105 (white, brightness 255, LED load 160% of stock max)
+rest noise 104 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 104 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 104 (white, brightness 255, LED load 160% of stock max)
+rest noise 104 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 104 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 105 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 104 (white, brightness 255, LED load 160% of stock max)
+rest noise 105 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+DOWN Fn
+rest noise 104 (white, brightness 255, LED load 160% of stock max)
+DOWN Up
+mode: white, brightness 255
+UP   Up
+DOWN Up
+mode: white, brightness 255
+UP   Up
+DOWN Up
+mode: white, brightness 255
+UP   Up
+UP   Fn
+rest noise 104 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 100 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 104 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 104 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 105 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 106 (white, brightness 255, LED load 160% of stock max)
+rest noise 100 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 104 (white, brightness 255, LED load 160% of stock max)
+rest noise 100 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 100 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 104 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 100 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 100 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 105 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 100 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 100 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 104 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 100 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 108 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 99 (white, brightness 255, LED load 160% of stock max)
+rest noise 104 (white, brightness 255, LED load 160% of stock max)
+rest noise 101 (white, brightness 255, LED load 160% of stock max)
+rest noise 102 (white, brightness 255, LED load 160% of stock max)
+rest noise 103 (white, brightness 255, LED load 160% of stock max)
+
+[serial_term] port closed: the device left the bus

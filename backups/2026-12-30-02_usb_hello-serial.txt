@@ -1,0 +1,8 @@
+[serial_term] /dev/cu.usbmodemF68_00014
+
+Hello from FUN68!
+FUN68 custom firmware v0001, AT32F405 (RongYuan RY5088) at 216 MHz, USB High Speed
+hello #1  uptime 22567 ms
+hello #2  uptime 23567 ms
+hello #3  uptime 24567 ms
+hello #4  uptime 25567 ms

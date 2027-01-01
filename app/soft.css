@@ -1,0 +1,78 @@
+/* keytrace module "soft" — вкладка «Лёгкое касание» */
+#view-soft [hidden] { display: none !important; }   /* классы ниже задают display — атрибут hidden должен побеждать */
+.sf-title { max-width: 760px; }
+.sf-title .hint { margin-bottom: 0; }
+.sf-note { background: rgba(255, 122, 61, 0.1); border: 1px solid rgba(255, 122, 61, 0.35); color: #ffc4a6;
+  border-radius: 10px; padding: 9px 14px; font-size: 13.5px; margin-bottom: 14px; }
+.sf-cards.cards { grid-template-columns: repeat(4, 1fr); }
+.sf-cards .card { transition: border-color 0.3s, box-shadow 0.3s; }
+.sf-cards .card.sf-good { border-color: rgba(62, 207, 142, 0.45); box-shadow: 0 0 0 1px rgba(62, 207, 142, 0.15) inset; }
+.sf-cards .card.sf-good .v { color: var(--good); }
+
+/* где остановился палец: ход 0..3,6 мм, зоны и гистограмма нажатий */
+.sf-meter-box { background: var(--panel2); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px 26px; margin-bottom: 12px; }
+.sf-meter-head { display: flex; justify-content: space-between; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 8px; }
+.sf-meter-head span + span { text-transform: none; letter-spacing: 0; font-size: 13px; color: var(--text); font-variant-numeric: tabular-nums; }
+.sf-meter { position: relative; height: 78px; border-radius: 8px; overflow: visible; background: #11151c; }
+.sf-zone { position: absolute; top: 0; bottom: 0; }
+.sf-z-idle { left: 0; border-radius: 8px 0 0 8px; background: repeating-linear-gradient(135deg, rgba(255,255,255,0.025) 0 6px, transparent 6px 12px); }
+.sf-z-soft { background: rgba(62, 207, 142, 0.08); border-left: 1px dashed rgba(62, 207, 142, 0.55); }
+.sf-z-hard { background: rgba(255, 84, 104, 0.1); border-left: 1px dashed rgba(255, 84, 104, 0.6); border-radius: 0 8px 8px 0; }
+.sf-bins { position: absolute; inset: 6px 0 0; display: flex; align-items: flex-end; gap: 2px; padding: 0 1px; }
+.sf-bins i { flex: 1; height: 0; border-radius: 3px 3px 0 0; transition: height 0.2s; }
+.sf-bins i.soft { background: var(--good); }
+.sf-bins i.hard { background: var(--bad); }
+.sf-bins i.idle { background: #4a5263; }
+.sf-needle { position: absolute; top: -4px; bottom: -4px; width: 2px; margin-left: -1px; background: var(--text); border-radius: 1px; transition: left 0.15s ease-out; }
+.sf-needle::before { content: ""; position: absolute; top: -4px; left: -3px; width: 8px; height: 8px; border-radius: 50%; background: inherit; box-shadow: 0 0 0 2px var(--panel2); }
+.sf-needle.soft { background: var(--good); }
+.sf-needle.hard { background: var(--bad); }
+.sf-scale { position: relative; height: 14px; margin-top: 6px; color: var(--muted); font-size: 11.5px; }
+.sf-scale span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.sf-scale span.start { transform: none; }
+.sf-scale span.end { transform: translateX(-100%); }
+
+.sf-coach { min-height: 22px; color: var(--muted); font-size: 14px; margin: 4px 0 12px; }
+.sf-coach.good { color: var(--good); font-weight: 600; }
+
+/* вспышки на экранной клавиатуре: зелёная — мягко, красная — в упор */
+.sf-kb .key { transition: background 0.4s; }
+.sf-kb .key.sf-soft { animation: sf-soft 0.6s ease-out; }
+.sf-kb .key.sf-hard { animation: sf-hard 0.6s ease-out; }
+@keyframes sf-soft { 0% { background: #2fbf7f; box-shadow: 0 0 0 2px var(--good), 0 0 18px rgba(62, 207, 142, 0.6); } 100% { box-shadow: none; } }
+@keyframes sf-hard { 0% { background: #e0485c; box-shadow: 0 0 0 2px var(--bad), 0 0 18px rgba(255, 84, 104, 0.6); } 100% { box-shadow: none; } }
+
+/* история */
+.sf-hist .panel-head .hint { margin-bottom: 0; }
+.sf-legend { display: flex; gap: 16px; color: var(--muted); font-size: 12.5px; flex-wrap: wrap; }
+.sf-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.sf-ba { margin-bottom: 12px; }
+.sf-ba-head { color: var(--muted); font-size: 12.5px; margin-bottom: 8px; }
+.sf-ba-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.sf-ba-card .v { font-size: 19px; white-space: nowrap; }
+.sf-ba-card .v small { font-size: 12.5px; }
+.sf-from { color: var(--muted); font-weight: 560; font-size: 0.85em; }
+.sf-arrow { color: var(--muted); margin: 0 4px; font-weight: 400; }
+.sf-ba-card .s.sf-up { color: var(--good); }
+.sf-ba-card .s.sf-down { color: var(--warm); }
+.sf-ba-empty { color: var(--muted); font-size: 13.5px; padding: 6px 0 2px; }
+.sf-chart { position: relative; min-height: 230px; }
+.sf-chart svg { display: block; overflow: visible; }
+.sf-grid { stroke: #232935; stroke-width: 1; }
+.sf-ax { fill: var(--muted); font-size: 11px; }
+.sf-end { fill: var(--text); font-size: 12px; }
+.sf-cross { stroke: rgba(232, 236, 242, 0.25); stroke-width: 1; }
+.sf-tip { position: absolute; pointer-events: none; background: rgba(14, 16, 20, 0.95); border: 1px solid var(--line); border-radius: 8px;
+  padding: 7px 10px; font-size: 12.5px; line-height: 1.5; white-space: nowrap; z-index: 2; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35); }
+.sf-tip b { font-weight: 640; }
+.sf-table { margin-top: 10px; color: var(--muted); font-size: 13px; }
+.sf-table summary { cursor: pointer; }
+.sf-table table { border-collapse: collapse; margin-top: 10px; width: 100%; max-width: 760px; font-variant-numeric: tabular-nums; }
+.sf-table th, .sf-table td { text-align: right; padding: 5px 10px; border-bottom: 1px dashed var(--line); }
+.sf-table th:first-child, .sf-table td:first-child { text-align: left; }
+.sf-table td { color: var(--text); }
+.sf-table th { font-weight: 560; }
+
+@media (max-width: 980px) {
+  .sf-cards.cards { grid-template-columns: repeat(2, 1fr); }
+}

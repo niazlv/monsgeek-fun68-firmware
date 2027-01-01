@@ -1,0 +1,37 @@
+[serial_term] /dev/cu.usbmodemF68_00014
+
+FUN68 key tester. Press keys; rest levels were taken at start-up.
+DOWN Esc   grp1 pos0 (ADC ch10)  delta -303
+  held: Esc
+UP   Esc   grp1 pos0 (ADC ch10)  max delta -1167  presses 1
+  held: (none)
+DOWN Q   grp2 pos1 (ADC ch11)  delta -304
+  held: Q
+UP   Q   grp2 pos1 (ADC ch11)  max delta -1084  presses 2
+  held: (none)
+DOWN A   grp3 pos1 (ADC ch11)  delta -301
+  held: A
+UP   A   grp3 pos1 (ADC ch11)  max delta -1139  presses 3
+  held: (none)
+DOWN Space   grp5 pos6 (ADC ch2)  delta -303
+  held: Space
+UP   Space   grp5 pos6 (ADC ch2)  max delta -1172  presses 4
+  held: (none)
+DOWN Fn   grp5 pos10 (ADC ch6)  delta -309
+  held: Fn
+UP   Fn   grp5 pos10 (ADC ch6)  max delta -969  presses 5
+  held: (none)
+DOWN Right   grp5 pos14 (ADC ch8)  delta -302
+  held: Right
+UP   Right   grp5 pos14 (ADC ch8)  max delta -1039  presses 6
+  held: (none)
+DOWN LShift   grp4 pos0 (ADC ch10)  delta -302
+  held: LShift
+DOWN A   grp3 pos1 (ADC ch11)  delta -304
+  held: A+LShift
+UP   A   grp3 pos1 (ADC ch11)  max delta -1130  presses 8
+  held: LShift
+UP   LShift   grp4 pos0 (ADC ch10)  max delta -1023  presses 8
+  held: (none)
+
+[serial_term] port closed: the device left the bus

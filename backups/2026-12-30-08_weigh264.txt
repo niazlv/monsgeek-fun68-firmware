@@ -1,0 +1,1080 @@
+    0.0 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+    0.0 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+    0.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.01 mm
+    1.0 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.12 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+    1.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+    2.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+    2.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.03 mm
+    3.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.03 mm
+    3.6 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+    4.1 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.11 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.02 mm
+    4.6 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.11 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+    5.1 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+    5.6 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.02 mm
+    6.1 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.08 mm  N 1.03 mm
+    6.6 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.02 mm
+    7.1 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.03 mm
+    7.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.13 mm  B 1.06 mm  N 1.01 mm
+    8.1 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.03 mm
+    8.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+    9.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+    9.6 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.08 mm  N 1.03 mm
+   10.2 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   10.2 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+   10.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   11.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   11.7 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+   12.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   12.7 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+   13.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   13.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.03 mm
+   14.2 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+   14.7 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+   15.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.03 mm
+   15.7 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.16 mm  B 1.07 mm  N 1.03 mm
+   16.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+   16.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+   17.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.02 mm
+   17.7 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+   18.2 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.08 mm  N 1.03 mm
+   18.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.03 mm
+   19.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   19.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+   20.3 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+   20.3 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+   20.8 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.08 mm  N 1.03 mm
+   21.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   21.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   22.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.02 mm
+   22.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   23.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   23.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   24.3 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   24.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+   25.3 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   25.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.13 mm  B 1.07 mm  N 1.02 mm
+   26.4 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.08 mm  N 1.03 mm
+   26.9 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.08 mm  N 1.03 mm
+   27.4 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   27.9 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+   28.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   28.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.02 mm
+   29.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.03 mm
+   29.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.22 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.02 mm
+   30.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   30.4 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+   30.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   31.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+   31.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.02 mm
+   32.4 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.08 mm  N 1.03 mm
+   32.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.08 mm  N 1.02 mm
+   33.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.08 mm  N 1.03 mm
+   33.9 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+   34.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   35.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   35.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+   36.0 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.08 mm  N 1.03 mm
+   36.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+   37.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   37.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+   38.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   38.5 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   39.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   39.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+   40.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+   40.5 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.03 mm
+   40.5 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+   41.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   41.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   42.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+   42.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+   43.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   43.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   44.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.03 mm
+   44.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   45.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   45.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.03 mm
+   46.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+   46.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.16 mm  B 1.05 mm  N 1.01 mm
+   47.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+   47.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+   48.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   48.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+   49.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.16 mm  B 1.05 mm  N 1.01 mm
+   49.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.03 mm
+   50.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   50.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   50.7 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+   51.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.03 mm
+   51.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   52.2 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   52.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   53.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   53.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   54.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+   54.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   55.2 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   55.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+   56.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+   56.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+   57.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+   57.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.01 mm
+   58.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   58.8 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+   59.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+   59.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.11 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   60.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+   60.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   60.8 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+   61.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.16 mm  B 1.05 mm  N 1.01 mm
+   61.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+   62.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   62.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   63.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+   63.8 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   64.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   64.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.03 mm
+   65.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.01 mm
+   65.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+   66.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.16 mm  B 1.06 mm  N 1.01 mm
+   66.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   67.4 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.03 mm
+   67.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.02 mm
+   68.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   68.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   69.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.02 mm
+   69.9 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.03 mm
+   70.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   70.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   70.9 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+   71.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   71.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.16 mm  B 1.06 mm  N 1.02 mm
+   72.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+   72.9 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   73.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+   73.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   74.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.01 mm
+   75.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+   75.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   76.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   76.5 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   77.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   77.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.01 mm
+   78.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   78.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   79.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   79.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   80.0 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   80.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+   81.0 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.02 mm
+   81.0 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+   81.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.08 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   82.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+   82.5 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+   83.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.16 mm  B 1.05 mm  N 1.01 mm
+   83.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+   84.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   84.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   85.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+   85.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   86.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.11 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   86.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+   87.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.03 mm
+   87.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+   88.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+   88.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   89.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   89.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.03 mm
+   90.1 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+   90.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   91.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   91.2 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+   91.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+   92.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   92.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   93.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   93.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   94.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+   94.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+   95.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   95.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+   96.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+   96.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+   97.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   97.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   98.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.02 mm
+   98.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+   99.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+   99.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  100.3 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  100.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  101.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  101.3 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+  101.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.02 mm
+  102.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.01 mm
+  102.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  103.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  103.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  104.3 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  104.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.08 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  105.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  105.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  106.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  106.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  107.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  107.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  108.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  108.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.02 mm
+  109.4 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.03 mm
+  109.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  110.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  110.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  111.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  111.4 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+  111.9 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+  112.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+  112.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  113.4 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.11 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  113.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.22 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+  114.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  114.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  115.4 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.03 mm
+  116.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  116.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  117.0 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+  117.5 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  118.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  118.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.04 mm  N 1.01 mm
+  119.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  119.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  120.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  120.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  121.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+  121.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  121.5 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+  122.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  122.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  123.0 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.16 mm  B 1.06 mm  N 1.02 mm
+  123.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+  124.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  124.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  125.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  125.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  126.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.01 mm
+  126.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  127.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  127.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  128.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  128.6 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+  129.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+  129.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.01 mm
+  130.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+  130.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  131.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  131.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.03 mm
+  131.7 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+  132.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.02 mm
+  132.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  133.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.02 mm
+  133.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+  134.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  134.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+  135.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.02 mm
+  135.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+  136.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  136.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+  137.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  137.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  138.2 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.03 mm
+  138.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  139.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.02 mm
+  139.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.01 mm
+  140.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  140.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.03 mm
+  141.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  141.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.03 mm
+  141.8 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+  142.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  142.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  143.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.01 mm
+  143.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.01 mm
+  144.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.03 mm
+  144.8 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  145.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  145.8 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  146.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  146.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+  147.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.16 mm  B 1.05 mm  N 1.00 mm
+  147.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  148.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  148.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  149.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  149.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.01 mm
+  150.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  150.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  151.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  151.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  151.9 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+  152.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.03 mm
+  152.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  153.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+  153.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  154.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.11 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+  155.0 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  155.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.03 mm
+  156.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  156.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  157.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+  157.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  158.0 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  158.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  159.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  159.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  160.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.02 mm
+  160.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.03 mm
+  161.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  161.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+  162.0 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.03 mm
+  162.0 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+  162.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.03 mm
+  163.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  163.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  164.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  164.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  165.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  165.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  166.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  166.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  167.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+  167.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+  168.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  168.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  169.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.02 mm
+  169.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  170.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  170.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  171.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  171.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  172.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  172.2 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+  172.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+  173.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  173.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  174.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  174.7 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  175.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.03 mm
+  175.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.08 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  176.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  176.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+  177.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.03 mm
+  177.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  178.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  178.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.03 mm
+  179.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  179.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+  180.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  180.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  181.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.02 mm
+  181.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  182.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  182.3 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+  182.8 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.16 mm  B 1.07 mm  N 1.02 mm
+  183.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  183.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  184.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.00 mm
+  184.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+  185.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.01 mm
+  185.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  186.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  186.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  187.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.03 mm
+  187.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.02 mm
+  188.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.16 mm  B 1.06 mm  N 1.01 mm
+  188.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  189.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.03 mm
+  189.9 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.07 mm  N 1.03 mm
+  190.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  190.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  191.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+  191.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  192.4 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  192.4 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+  192.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  193.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.16 mm  B 1.06 mm  N 1.02 mm
+  193.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  194.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  194.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  195.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.01 mm
+  195.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  196.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  197.0 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.11 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  197.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  198.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  198.5 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.03 mm
+  199.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  199.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.01 mm
+  200.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  200.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+  201.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  201.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  202.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  202.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  202.6 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+  203.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  203.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  204.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  204.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  205.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  205.6 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  206.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  206.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  207.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  207.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.08 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  208.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.02 mm
+  208.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  209.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  209.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  210.1 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  210.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.03 mm
+  211.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  211.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.02 mm
+  212.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.08 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  212.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.02 mm
+  212.7 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+  213.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  213.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  214.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  214.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  215.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.02 mm
+  215.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  216.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  216.7 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.01 mm
+  217.2 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.02 mm
+  217.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  218.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.00 mm
+  218.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  219.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  219.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  220.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  220.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  221.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  221.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  222.3 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.03 mm
+  222.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  222.8 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+  223.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  223.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.02 mm
+  224.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  224.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  225.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  225.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  226.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  226.8 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.01 mm
+  227.3 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  227.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  228.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  228.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  229.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.02 mm
+  229.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.02 mm
+  230.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.01 mm
+  230.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  231.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  231.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.03 mm
+  232.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  232.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  232.9 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+  233.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  233.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  234.4 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  234.9 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.01 mm
+  235.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.02 mm
+  236.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  236.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  237.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  237.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.16 mm  B 1.06 mm  N 1.01 mm
+  238.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  238.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  239.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.02 mm
+  239.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.01 mm
+  240.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.03 mm
+  240.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.03 mm
+  241.0 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.02 mm
+  241.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.23 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.05 mm  N 1.01 mm
+  242.0 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.11 mm  Y hidden  U 0.25 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.06 mm  N 1.02 mm
+  242.5 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.02 mm
+  243.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.01 mm
+  243.1 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 0 raised since (a key read above its rest)
+  243.6 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.03 mm
+  244.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.01 mm
+  244.6 weight 195 g (145..245): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.02 mm
+  245.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.14 mm  B 1.07 mm  N 1.01 mm
+  245.6 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.09 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.05 mm  N 1.02 mm
+  246.1 weight 194 g (144..244): moved 5, hidden 4, preload 25.0 g (Akko)  T 0.10 mm  Y hidden  U 0.24 mm  F hidden  G hidden  H hidden  J 0.15 mm  B 1.06 mm  N 1.02 mm
+  246.6 weight 207 g (169..244): moved 6, hidden 3, preload 25.0 g (Akko)  T 0.16 mm  Y 0.05 mm  U 0.34 mm  F hidden  G hidden  H hidden  J 0.12 mm  B 0.94 mm  N 0.95 mm
+  247.1 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  247.6 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  248.1 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  248.6 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  249.1 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  249.6 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  250.1 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  250.7 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  251.2 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  251.7 weight 26 g (26..26): moved 1, hidden 0, preload 25.0 g (Akko)  R 0.12 mm
+  252.2 weight 201 g (138..263): moved 5, hidden 5, preload 25.0 g (Akko)  R 0.33 mm  T 0.12 mm  Y hidden  U 0.10 mm  D hidden  F hidden  G hidden  H hidden  V 0.58 mm  B 0.62 mm
+  252.7 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.65 mm  B 0.71 mm  N 0.09 mm
+  253.2 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.11 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.73 mm  N 0.10 mm
+  253.2 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  253.7 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.11 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.65 mm  B 0.72 mm  N 0.09 mm
+  254.2 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.65 mm  B 0.72 mm  N 0.09 mm
+  254.7 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  255.2 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.65 mm  B 0.72 mm  N 0.09 mm
+  255.7 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.11 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  256.2 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.10 mm
+  256.7 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  257.2 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.71 mm  N 0.08 mm
+  257.7 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.10 mm
+  258.2 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  258.8 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.71 mm  N 0.09 mm
+  259.2 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  259.8 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.65 mm  B 0.72 mm  N 0.10 mm
+  260.3 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.09 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.10 mm
+  260.8 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  261.3 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  261.8 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.73 mm  N 0.10 mm
+  262.3 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  262.8 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.67 mm  B 0.73 mm  N 0.09 mm
+  263.3 weight 241 g (166..316): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.67 mm  B 0.73 mm  N 0.11 mm
+  263.3 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  263.8 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.10 mm
+  264.3 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.11 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  264.8 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.11 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.73 mm  N 0.09 mm
+  265.3 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  265.8 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.10 mm
+  266.3 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.65 mm  B 0.72 mm  N 0.10 mm
+  266.9 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.67 mm  B 0.72 mm  N 0.09 mm
+  267.4 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  267.9 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.73 mm  N 0.10 mm
+  268.4 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.71 mm  N 0.09 mm
+  268.9 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.73 mm  N 0.10 mm
+  269.4 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.09 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  269.9 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.65 mm  B 0.72 mm  N 0.09 mm
+  270.4 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.10 mm
+  270.9 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.73 mm  N 0.09 mm
+  271.4 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  271.9 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  272.4 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  272.9 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  273.5 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.28 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.73 mm  N 0.11 mm
+  273.5 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  273.9 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.67 mm  B 0.73 mm  N 0.09 mm
+  274.4 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.11 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  275.0 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.73 mm  N 0.10 mm
+  275.5 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.73 mm  N 0.10 mm
+  276.0 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.67 mm  B 0.73 mm  N 0.10 mm
+  276.5 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  277.0 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.73 mm  N 0.09 mm
+  277.5 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.73 mm  N 0.10 mm
+  278.0 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  278.5 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  279.0 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.10 mm
+  279.5 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.67 mm  B 0.73 mm  N 0.10 mm
+  280.0 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.09 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.65 mm  B 0.72 mm  N 0.10 mm
+  280.5 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.67 mm  B 0.73 mm  N 0.10 mm
+  281.0 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.71 mm  N 0.09 mm
+  281.5 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.10 mm
+  282.0 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.09 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.73 mm  N 0.10 mm
+  282.6 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.31 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  283.1 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.09 mm  Y hidden  U 0.12 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  283.6 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.73 mm  N 0.10 mm
+  283.6 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  284.1 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  284.6 weight 241 g (166..316): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.67 mm  B 0.73 mm  N 0.10 mm
+  285.1 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  285.6 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.11 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  286.1 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.28 mm  T 0.09 mm  Y hidden  U 0.12 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  286.6 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.09 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  287.1 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.11 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.67 mm  B 0.72 mm  N 0.10 mm
+  287.6 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.10 mm
+  288.1 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.10 mm
+  288.6 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  289.1 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.09 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  289.6 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.71 mm  N 0.09 mm
+  290.1 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.67 mm  B 0.73 mm  N 0.10 mm
+  290.6 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.10 mm
+  291.1 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.65 mm  B 0.71 mm  N 0.08 mm
+  291.6 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.72 mm  N 0.09 mm
+  292.1 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.30 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.66 mm  B 0.73 mm  N 0.09 mm
+  292.7 weight 240 g (165..315): moved 6, hidden 6, preload 25.0 g (Akko)  R 0.29 mm  T 0.10 mm  Y hidden  U 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.67 mm  B 0.72 mm  N 0.10 mm
+  293.2 weight 304 g (241..366): moved 8, hidden 5, preload 25.0 g (Akko)  R 0.26 mm  T 0.05 mm  Y hidden  U 0.12 mm  D hidden  F 0.10 mm  G hidden  H hidden  J hidden  V 2.11 mm  B 1.89 mm  N 0.85 mm  Space 0.07 mm
+  293.7 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  293.7 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  294.2 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  294.7 weight 26 g (26..26): moved 1, hidden 0, preload 25.0 g (Akko)  O 0.12 mm
+  295.2 weight 217 g (167..267): moved 6, hidden 4, preload 25.0 g (Akko)  O 0.53 mm  P 0.30 mm  [ 0.29 mm  K hidden  L hidden  ; hidden  ' hidden  , 0.39 mm  . 0.54 mm  / 0.22 mm
+  295.7 weight 217 g (167..267): moved 6, hidden 4, preload 25.0 g (Akko)  O 0.53 mm  P 0.30 mm  [ 0.29 mm  K hidden  L hidden  ; hidden  ' hidden  , 0.39 mm  . 0.54 mm  / 0.23 mm
+  296.2 weight 217 g (167..267): moved 6, hidden 4, preload 25.0 g (Akko)  O 0.53 mm  P 0.29 mm  [ 0.29 mm  K hidden  L hidden  ; hidden  ' hidden  , 0.39 mm  . 0.55 mm  / 0.23 mm
+  296.7 weight 217 g (167..267): moved 6, hidden 4, preload 25.0 g (Akko)  O 0.53 mm  P 0.29 mm  [ 0.29 mm  K hidden  L hidden  ; hidden  ' hidden  , 0.38 mm  . 0.54 mm  / 0.22 mm
+  297.2 weight 217 g (167..267): moved 6, hidden 4, preload 25.0 g (Akko)  O 0.53 mm  P 0.29 mm  [ 0.29 mm  K hidden  L hidden  ; hidden  ' hidden  , 0.39 mm  . 0.55 mm  / 0.22 mm
+  297.7 weight 217 g (167..267): moved 6, hidden 4, preload 25.0 g (Akko)  O 0.54 mm  P 0.30 mm  [ 0.29 mm  K hidden  L hidden  ; hidden  ' hidden  , 0.38 mm  . 0.55 mm  / 0.22 mm
+  298.2 weight 217 g (167..267): moved 6, hidden 4, preload 25.0 g (Akko)  O 0.53 mm  P 0.29 mm  [ 0.29 mm  K hidden  L hidden  ; hidden  ' hidden  , 0.39 mm  . 0.54 mm  / 0.22 mm
+  298.7 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  299.2 weight 117 g (117..117): moved 4, hidden 0, preload 25.0 g (Akko)  3 0.16 mm  Z 0.78 mm  X 1.11 mm  C 0.15 mm
+  299.7 weight 179 g (142..217): moved 5, hidden 3, preload 25.0 g (Akko)  Q 0.23 mm  W 0.08 mm  A hidden  S hidden  D hidden  Z 0.87 mm  X 0.86 mm  C 0.19 mm
+  300.2 weight 179 g (142..217): moved 5, hidden 3, preload 25.0 g (Akko)  Q 0.23 mm  W 0.07 mm  A hidden  S hidden  D hidden  Z 0.86 mm  X 0.86 mm  C 0.18 mm
+  300.8 weight 179 g (142..217): moved 5, hidden 3, preload 25.0 g (Akko)  Q 0.24 mm  W 0.08 mm  A hidden  S hidden  D hidden  Z 0.86 mm  X 0.85 mm  C 0.18 mm
+  301.3 weight 179 g (142..217): moved 5, hidden 3, preload 25.0 g (Akko)  Q 0.23 mm  W 0.08 mm  A hidden  S hidden  D hidden  Z 0.87 mm  X 0.86 mm  C 0.18 mm
+  301.8 weight 180 g (142..217): moved 5, hidden 3, preload 25.0 g (Akko)  Q 0.24 mm  W 0.08 mm  A hidden  S hidden  D hidden  Z 0.88 mm  X 0.86 mm  C 0.19 mm
+  302.3 weight 179 g (142..217): moved 5, hidden 3, preload 25.0 g (Akko)  Q 0.22 mm  W 0.06 mm  A hidden  S hidden  D hidden  Z 0.87 mm  X 0.86 mm  C 0.19 mm
+  302.8 weight 179 g (142..217): moved 5, hidden 3, preload 25.0 g (Akko)  Q 0.22 mm  W 0.07 mm  A hidden  S hidden  D hidden  Z 0.87 mm  X 0.86 mm  C 0.19 mm
+  303.3 weight 179 g (142..217): moved 5, hidden 3, preload 25.0 g (Akko)  Q 0.23 mm  W 0.07 mm  A hidden  S hidden  D hidden  Z 0.87 mm  X 0.86 mm  C 0.19 mm
+  303.8 weight 179 g (142..217): moved 5, hidden 3, preload 25.0 g (Akko)  Q 0.23 mm  W 0.07 mm  A hidden  S hidden  D hidden  Z 0.87 mm  X 0.86 mm  C 0.18 mm
+  303.8 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  304.3 weight 179 g (142..217): moved 5, hidden 3, preload 25.0 g (Akko)  Q 0.24 mm  W 0.08 mm  A hidden  S hidden  D hidden  Z 0.86 mm  X 0.84 mm  C 0.18 mm
+  304.8 weight 179 g (142..217): moved 5, hidden 3, preload 25.0 g (Akko)  Q 0.23 mm  W 0.08 mm  A hidden  S hidden  D hidden  Z 0.86 mm  X 0.84 mm  C 0.18 mm
+  305.3 weight 179 g (142..217): moved 5, hidden 3, preload 25.0 g (Akko)  Q 0.24 mm  W 0.08 mm  A hidden  S hidden  D hidden  Z 0.87 mm  X 0.86 mm  C 0.19 mm
+  305.8 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  306.3 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  306.8 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  307.3 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  307.8 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  308.4 weight 170 g (145..195): moved 5, hidden 2, preload 25.0 g (Akko)  ] 0.52 mm  \ 0.69 mm  Delete 0.85 mm  Enter hidden  PageUp hidden  Up 0.35 mm  PageDown 0.19 mm
+  308.9 weight 170 g (145..195): moved 5, hidden 2, preload 25.0 g (Akko)  ] 0.52 mm  \ 0.69 mm  Delete 0.85 mm  Enter hidden  PageUp hidden  Up 0.35 mm  PageDown 0.19 mm
+  309.4 weight 183 g (170..195): moved 6, hidden 1, preload 25.0 g (Akko)  ] 0.52 mm  \ 0.68 mm  Delete 0.85 mm  Enter hidden  PageUp 0.05 mm  Up 0.35 mm  PageDown 0.19 mm
+  309.9 weight 170 g (145..195): moved 5, hidden 2, preload 25.0 g (Akko)  ] 0.52 mm  \ 0.69 mm  Delete 0.85 mm  Enter hidden  PageUp hidden  Up 0.35 mm  PageDown 0.19 mm
+  310.4 weight 170 g (145..195): moved 5, hidden 2, preload 25.0 g (Akko)  ] 0.53 mm  \ 0.69 mm  Delete 0.85 mm  Enter hidden  PageUp hidden  Up 0.35 mm  PageDown 0.19 mm
+  310.9 weight 170 g (145..195): moved 5, hidden 2, preload 25.0 g (Akko)  ] 0.52 mm  \ 0.69 mm  Delete 0.85 mm  Enter hidden  PageUp hidden  Up 0.35 mm  PageDown 0.19 mm
+  311.4 weight 182 g (170..195): moved 6, hidden 1, preload 25.0 g (Akko)  ] 0.52 mm  \ 0.68 mm  Delete 0.84 mm  Enter hidden  PageUp 0.05 mm  Up 0.35 mm  PageDown 0.19 mm
+  311.9 weight 183 g (170..195): moved 6, hidden 1, preload 25.0 g (Akko)  ] 0.52 mm  \ 0.68 mm  Delete 0.85 mm  Enter hidden  PageUp 0.05 mm  Up 0.35 mm  PageDown 0.19 mm
+  312.4 weight 169 g (144..194): moved 5, hidden 2, preload 25.0 g (Akko)  ] 0.51 mm  \ 0.69 mm  Delete 0.84 mm  Enter hidden  PageUp hidden  Up 0.35 mm  PageDown 0.19 mm
+  312.9 weight 208 g (170..245): moved 6, hidden 3, preload 25.0 g (Akko)  ] 0.52 mm  \ 0.68 mm  Delete 0.85 mm  ' hidden  Enter hidden  PageUp hidden  RShift 0.05 mm  Up 0.35 mm  PageDown 0.20 mm
+  313.4 weight 182 g (170..195): moved 6, hidden 1, preload 25.0 g (Akko)  ] 0.52 mm  \ 0.67 mm  Delete 0.84 mm  Enter hidden  PageUp 0.05 mm  Up 0.34 mm  PageDown 0.19 mm
+  313.9 weight 208 g (170..245): moved 6, hidden 3, preload 25.0 g (Akko)  ] 0.52 mm  \ 0.69 mm  Delete 0.85 mm  ' hidden  Enter hidden  PageUp hidden  RShift 0.05 mm  Up 0.36 mm  PageDown 0.20 mm
+  313.9 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  314.4 weight 183 g (170..195): moved 6, hidden 1, preload 25.0 g (Akko)  ] 0.52 mm  \ 0.68 mm  Delete 0.85 mm  Enter hidden  PageUp 0.05 mm  Up 0.35 mm  PageDown 0.19 mm
+  314.9 weight 170 g (145..195): moved 5, hidden 2, preload 25.0 g (Akko)  ] 0.51 mm  \ 0.69 mm  Delete 0.85 mm  Enter hidden  PageUp hidden  Up 0.35 mm  PageDown 0.19 mm
+  315.4 weight 170 g (145..195): moved 5, hidden 2, preload 25.0 g (Akko)  ] 0.52 mm  \ 0.69 mm  Delete 0.86 mm  Enter hidden  PageUp hidden  Up 0.34 mm  PageDown 0.19 mm
+  315.9 weight 170 g (145..195): moved 5, hidden 2, preload 25.0 g (Akko)  ] 0.52 mm  \ 0.69 mm  Delete 0.85 mm  Enter hidden  PageUp hidden  Up 0.35 mm  PageDown 0.19 mm
+  316.4 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  317.0 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  317.5 weight 244 g (194..294): moved 6, hidden 4, preload 25.0 g (Akko)  I 2.13 mm  O 2.03 mm  P 1.35 mm  J 0.12 mm  K hidden  L hidden  ; hidden  M 0.11 mm  , hidden  . 0.07 mm
+  318.0 weight 185 g (135..235): moved 5, hidden 4, preload 25.0 g (Akko)  U 0.28 mm  I 0.41 mm  O 0.41 mm  H hidden  J hidden  K hidden  L hidden  M 0.10 mm  , 0.06 mm
+  318.5 weight 251 g (188..313): moved 7, hidden 5, preload 25.0 g (Akko)  U 0.12 mm  I 0.26 mm  O 0.05 mm  P 0.10 mm  H hidden  J hidden  K hidden  L hidden  ; hidden  M 0.41 mm  , 0.61 mm  . 0.16 mm
+  319.0 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.17 mm  J hidden  K hidden  L hidden  ; hidden  M 0.51 mm  , 0.80 mm  . 0.37 mm
+  319.5 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.37 mm
+  320.0 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.12 mm  O hidden  P 0.15 mm  J hidden  K hidden  L hidden  ; hidden  M 0.51 mm  , 0.81 mm  . 0.38 mm
+  320.5 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.37 mm
+  321.0 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.81 mm  . 0.37 mm
+  321.5 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.51 mm  , 0.81 mm  . 0.37 mm
+  322.0 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.80 mm  . 0.38 mm
+  322.5 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.15 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.81 mm  . 0.37 mm
+  323.0 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.80 mm  . 0.38 mm
+  323.5 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.51 mm  , 0.81 mm  . 0.38 mm
+  324.1 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.17 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.80 mm  . 0.37 mm
+  324.1 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  324.6 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.37 mm
+  325.1 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.81 mm  . 0.37 mm
+  325.6 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.17 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.79 mm  . 0.37 mm
+  326.1 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.51 mm  , 0.81 mm  . 0.38 mm
+  326.6 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.37 mm
+  327.1 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.80 mm  . 0.36 mm
+  327.6 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.17 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.37 mm
+  328.1 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.37 mm
+  328.6 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.38 mm
+  329.1 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.80 mm  . 0.38 mm
+  329.6 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.37 mm
+  330.1 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.81 mm  . 0.37 mm
+  330.6 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.17 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.80 mm  . 0.37 mm
+  331.1 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.37 mm
+  331.6 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.79 mm  . 0.36 mm
+  332.2 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.37 mm
+  332.7 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.36 mm
+  333.2 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.12 mm  O hidden  P 0.15 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.36 mm
+  333.7 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.80 mm  . 0.37 mm
+  334.2 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.48 mm  , 0.79 mm  . 0.36 mm
+  334.2 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  334.7 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.17 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.81 mm  . 0.38 mm
+  335.2 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.80 mm  . 0.37 mm
+  335.7 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.12 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.81 mm  . 0.36 mm
+  336.2 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.12 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.37 mm
+  336.7 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.12 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.81 mm  . 0.37 mm
+  337.2 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.17 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.81 mm  . 0.37 mm
+  337.7 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.12 mm  O hidden  P 0.17 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.80 mm  . 0.37 mm
+  338.2 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.17 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.38 mm
+  338.7 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.80 mm  . 0.37 mm
+  339.2 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.80 mm  . 0.37 mm
+  339.7 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.80 mm  . 0.37 mm
+  340.3 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.51 mm  , 0.81 mm  . 0.38 mm
+  340.8 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.37 mm
+  341.3 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.37 mm
+  341.8 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.17 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.80 mm  . 0.37 mm
+  342.3 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.12 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.37 mm
+  342.8 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.17 mm  J hidden  K hidden  L hidden  ; hidden  M 0.50 mm  , 0.80 mm  . 0.37 mm
+  343.3 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.17 mm  J hidden  K hidden  L hidden  ; hidden  M 0.51 mm  , 0.80 mm  . 0.38 mm
+  343.8 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.51 mm  , 0.81 mm  . 0.38 mm
+  344.3 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.36 mm
+  344.3 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  344.8 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.37 mm
+  345.3 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.12 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.37 mm
+  345.8 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.38 mm
+  346.3 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.16 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.37 mm
+  346.8 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.17 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.37 mm
+  347.3 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.17 mm  J hidden  K hidden  L hidden  ; hidden  M 0.49 mm  , 0.80 mm  . 0.37 mm
+  347.8 weight 202 g (139..264): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.16 mm  O hidden  P 0.11 mm  J hidden  K hidden  L hidden  ; hidden  M 0.52 mm  , 0.80 mm  . 0.32 mm
+  348.3 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.12 mm  J hidden  K hidden  L hidden  ; hidden  M 0.55 mm  , 0.84 mm  . 0.36 mm
+  348.9 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.12 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.84 mm  . 0.37 mm
+  349.4 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.53 mm  , 0.83 mm  . 0.36 mm
+  349.9 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.15 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.84 mm  . 0.36 mm
+  350.4 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.12 mm  J hidden  K hidden  L hidden  ; hidden  M 0.55 mm  , 0.84 mm  . 0.37 mm
+  350.9 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.84 mm  . 0.37 mm
+  351.4 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.84 mm  . 0.37 mm
+  351.9 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.84 mm  . 0.36 mm
+  352.4 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.15 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.83 mm  . 0.36 mm
+  352.9 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.55 mm  , 0.85 mm  . 0.37 mm
+  353.4 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.84 mm  . 0.36 mm
+  353.9 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.15 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.84 mm  . 0.37 mm
+  354.4 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.12 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.84 mm  . 0.37 mm
+  354.4 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  354.9 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.15 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.55 mm  , 0.84 mm  . 0.36 mm
+  355.4 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.12 mm  J hidden  K hidden  L hidden  ; hidden  M 0.55 mm  , 0.84 mm  . 0.37 mm
+  355.9 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.84 mm  . 0.36 mm
+  356.4 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.12 mm  J hidden  K hidden  L hidden  ; hidden  M 0.55 mm  , 0.84 mm  . 0.36 mm
+  356.9 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.12 mm  J hidden  K hidden  L hidden  ; hidden  M 0.55 mm  , 0.84 mm  . 0.37 mm
+  357.4 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.55 mm  , 0.84 mm  . 0.37 mm
+  357.9 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.84 mm  . 0.37 mm
+  358.5 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.55 mm  , 0.84 mm  . 0.37 mm
+  358.9 weight 202 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.13 mm  O hidden  P 0.11 mm  J hidden  K hidden  L hidden  ; hidden  M 0.53 mm  , 0.83 mm  . 0.35 mm
+  359.5 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.55 mm  , 0.84 mm  . 0.37 mm
+  360.0 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.12 mm  J hidden  K hidden  L hidden  ; hidden  M 0.55 mm  , 0.84 mm  . 0.36 mm
+  360.5 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.84 mm  . 0.37 mm
+  361.0 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.12 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.83 mm  . 0.36 mm
+  361.5 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.83 mm  . 0.36 mm
+  362.0 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.15 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.53 mm  , 0.82 mm  . 0.35 mm
+  362.5 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.53 mm  , 0.82 mm  . 0.36 mm
+  363.0 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.12 mm  J hidden  K hidden  L hidden  ; hidden  M 0.55 mm  , 0.84 mm  . 0.36 mm
+  363.5 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.12 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.85 mm  . 0.37 mm
+  364.0 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.12 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.84 mm  . 0.36 mm
+  364.5 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.53 mm  , 0.83 mm  . 0.36 mm
+  364.5 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  365.0 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.84 mm  . 0.37 mm
+  365.5 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.12 mm  J hidden  K hidden  L hidden  ; hidden  M 0.55 mm  , 0.84 mm  . 0.36 mm
+  366.0 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.83 mm  . 0.36 mm
+  366.5 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.84 mm  . 0.36 mm
+  367.1 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.84 mm  . 0.36 mm
+  367.6 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.84 mm  . 0.37 mm
+  368.1 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.84 mm  . 0.36 mm
+  368.6 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.13 mm  J hidden  K hidden  L hidden  ; hidden  M 0.53 mm  , 0.83 mm  . 0.36 mm
+  369.1 weight 203 g (140..265): moved 5, hidden 5, preload 25.0 g (Akko)  I 0.14 mm  O hidden  P 0.12 mm  J hidden  K hidden  L hidden  ; hidden  M 0.54 mm  , 0.83 mm  . 0.36 mm
+  369.6 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  370.1 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  370.6 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  371.1 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  371.6 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  372.1 weight 236 g (174..299): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.38 mm  9 0.51 mm  U hidden  I hidden  O hidden  P hidden  J 0.12 mm  K hidden  L 0.35 mm  M 0.98 mm  , 0.79 mm
+  372.6 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.33 mm  M 1.50 mm  , 1.30 mm
+  373.1 weight 241 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.17 mm  K hidden  L 0.33 mm  M 1.49 mm  , 1.30 mm
+  373.6 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.25 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.33 mm  M 1.49 mm  , 1.30 mm
+  374.1 weight 241 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.29 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.34 mm  M 1.49 mm  , 1.29 mm
+  374.7 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.29 mm  U hidden  I hidden  O hidden  P hidden  J 0.19 mm  K hidden  L 0.34 mm  M 1.50 mm  , 1.30 mm
+  374.7 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  375.2 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.25 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.19 mm  K hidden  L 0.34 mm  M 1.49 mm  , 1.30 mm
+  375.7 weight 241 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.29 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.33 mm  M 1.50 mm  , 1.30 mm
+  376.2 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.25 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.19 mm  K hidden  L 0.34 mm  M 1.49 mm  , 1.29 mm
+  376.7 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.25 mm  9 0.29 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.34 mm  M 1.49 mm  , 1.29 mm
+  377.2 weight 241 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.29 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.34 mm  M 1.49 mm  , 1.30 mm
+  377.7 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.34 mm  M 1.49 mm  , 1.30 mm
+  378.2 weight 241 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.17 mm  K hidden  L 0.33 mm  M 1.49 mm  , 1.29 mm
+  378.7 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.19 mm  K hidden  L 0.34 mm  M 1.49 mm  , 1.29 mm
+  379.2 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.25 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.33 mm  M 1.51 mm  , 1.30 mm
+  379.7 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.29 mm  U hidden  I hidden  O hidden  P hidden  J 0.19 mm  K hidden  L 0.34 mm  M 1.49 mm  , 1.30 mm
+  380.2 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.26 mm  9 0.31 mm  U hidden  I hidden  O hidden  P hidden  J 0.17 mm  K hidden  L 0.33 mm  M 1.50 mm  , 1.29 mm
+  380.7 weight 241 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.33 mm  M 1.49 mm  , 1.29 mm
+  381.2 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.25 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.19 mm  K hidden  L 0.34 mm  M 1.48 mm  , 1.29 mm
+  381.7 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.34 mm  M 1.50 mm  , 1.31 mm
+  382.2 weight 241 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.29 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.34 mm  M 1.49 mm  , 1.29 mm
+  382.8 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.34 mm  M 1.49 mm  , 1.29 mm
+  383.3 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.25 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.34 mm  M 1.50 mm  , 1.30 mm
+  383.8 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.25 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.19 mm  K hidden  L 0.34 mm  M 1.49 mm  , 1.30 mm
+  384.3 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.25 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.19 mm  K hidden  L 0.35 mm  M 1.48 mm  , 1.29 mm
+  384.8 weight 241 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.25 mm  9 0.29 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.34 mm  M 1.49 mm  , 1.29 mm
+  384.8 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  385.3 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.25 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.19 mm  K hidden  L 0.35 mm  M 1.50 mm  , 1.30 mm
+  385.8 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.19 mm  K hidden  L 0.34 mm  M 1.50 mm  , 1.30 mm
+  386.3 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.25 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.33 mm  M 1.49 mm  , 1.30 mm
+  386.8 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.28 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.34 mm  M 1.49 mm  , 1.31 mm
+  387.3 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.29 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.34 mm  M 1.50 mm  , 1.30 mm
+  387.8 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.25 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.19 mm  K hidden  L 0.35 mm  M 1.49 mm  , 1.30 mm
+  388.3 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.28 mm  U hidden  I hidden  O hidden  P hidden  J 0.19 mm  K hidden  L 0.34 mm  M 1.49 mm  , 1.30 mm
+  388.8 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.25 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.34 mm  M 1.49 mm  , 1.30 mm
+  389.3 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.25 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.33 mm  M 1.49 mm  , 1.30 mm
+  389.8 weight 241 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.29 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.34 mm  M 1.49 mm  , 1.29 mm
+  390.3 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.25 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.19 mm  K hidden  L 0.34 mm  M 1.50 mm  , 1.30 mm
+  390.8 weight 241 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.29 mm  U hidden  I hidden  O hidden  P hidden  J 0.17 mm  K hidden  L 0.33 mm  M 1.49 mm  , 1.29 mm
+  391.3 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.25 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.33 mm  M 1.49 mm  , 1.30 mm
+  391.8 weight 241 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.29 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.34 mm  M 1.49 mm  , 1.29 mm
+  392.3 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.34 mm  M 1.50 mm  , 1.30 mm
+  392.9 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.29 mm  U hidden  I hidden  O hidden  P hidden  J 0.19 mm  K hidden  L 0.34 mm  M 1.49 mm  , 1.30 mm
+  393.4 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.33 mm  M 1.51 mm  , 1.30 mm
+  393.9 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.19 mm  K hidden  L 0.35 mm  M 1.50 mm  , 1.30 mm
+  394.4 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.19 mm  K hidden  L 0.34 mm  M 1.50 mm  , 1.31 mm
+  394.9 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.34 mm  M 1.50 mm  , 1.31 mm
+  394.9 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  395.4 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.26 mm  9 0.29 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.34 mm  M 1.50 mm  , 1.31 mm
+  395.9 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.19 mm  K hidden  L 0.35 mm  M 1.48 mm  , 1.30 mm
+  396.4 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.25 mm  9 0.29 mm  U hidden  I hidden  O hidden  P hidden  J 0.19 mm  K hidden  L 0.35 mm  M 1.50 mm  , 1.31 mm
+  396.9 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.30 mm  U hidden  I hidden  O hidden  P hidden  J 0.18 mm  K hidden  L 0.34 mm  M 1.50 mm  , 1.30 mm
+  397.4 weight 242 g (179..304): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.29 mm  U hidden  I hidden  O hidden  P hidden  J 0.19 mm  K hidden  L 0.35 mm  M 1.50 mm  , 1.31 mm
+  397.9 weight 243 g (180..305): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.24 mm  9 0.29 mm  U hidden  I hidden  O hidden  P hidden  J 0.20 mm  K hidden  L 0.36 mm  M 1.54 mm  , 1.35 mm
+  398.4 weight 248 g (186..311): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.20 mm  9 0.26 mm  U hidden  I hidden  O hidden  P hidden  J 0.23 mm  K hidden  L 0.46 mm  M 1.88 mm  , 1.68 mm
+  398.9 weight 249 g (186..311): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.17 mm  9 0.23 mm  U hidden  I hidden  O hidden  P hidden  J 0.24 mm  K hidden  L 0.48 mm  M 1.93 mm  , 1.71 mm
+  399.4 weight 248 g (186..311): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.17 mm  9 0.23 mm  U hidden  I hidden  O hidden  P hidden  J 0.24 mm  K hidden  L 0.47 mm  M 1.94 mm  , 1.72 mm
+  399.9 weight 248 g (186..311): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.18 mm  9 0.23 mm  U hidden  I hidden  O hidden  P hidden  J 0.24 mm  K hidden  L 0.48 mm  M 1.92 mm  , 1.71 mm
+  400.5 weight 248 g (186..311): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.18 mm  9 0.24 mm  U hidden  I hidden  O hidden  P hidden  J 0.24 mm  K hidden  L 0.47 mm  M 1.92 mm  , 1.72 mm
+  401.0 weight 248 g (186..311): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.17 mm  9 0.23 mm  U hidden  I hidden  O hidden  P hidden  J 0.23 mm  K hidden  L 0.47 mm  M 1.93 mm  , 1.72 mm
+  401.5 weight 248 g (186..311): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.17 mm  9 0.24 mm  U hidden  I hidden  O hidden  P hidden  J 0.24 mm  K hidden  L 0.47 mm  M 1.93 mm  , 1.71 mm
+  402.0 weight 248 g (186..311): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.17 mm  9 0.23 mm  U hidden  I hidden  O hidden  P hidden  J 0.23 mm  K hidden  L 0.46 mm  M 1.94 mm  , 1.72 mm
+  402.5 weight 248 g (186..311): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.16 mm  9 0.23 mm  U hidden  I hidden  O hidden  P hidden  J 0.24 mm  K hidden  L 0.47 mm  M 1.93 mm  , 1.71 mm
+  403.0 weight 248 g (186..311): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.17 mm  9 0.23 mm  U hidden  I hidden  O hidden  P hidden  J 0.23 mm  K hidden  L 0.47 mm  M 1.94 mm  , 1.72 mm
+  403.5 weight 248 g (186..311): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.17 mm  9 0.23 mm  U hidden  I hidden  O hidden  P hidden  J 0.24 mm  K hidden  L 0.47 mm  M 1.92 mm  , 1.72 mm
+  404.0 weight 248 g (185..310): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.15 mm  9 0.20 mm  U hidden  I hidden  O hidden  P hidden  J 0.23 mm  K hidden  L 0.45 mm  M 1.95 mm  , 1.72 mm
+  404.5 weight 249 g (187..312): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.13 mm  9 0.18 mm  U hidden  I hidden  O hidden  P hidden  J 0.23 mm  K hidden  L 0.47 mm  M 2.03 mm  , 1.81 mm
+  405.0 weight 254 g (192..317): moved 6, hidden 5, preload 25.0 g (Akko)  8 0.12 mm  9 0.21 mm  U hidden  I hidden  O hidden  P hidden  J 0.22 mm  K hidden  L 0.64 mm  M 2.24 mm  , 2.07 mm
+  405.0 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  405.5 weight 260 g (223..298): moved 8, hidden 3, preload 25.0 g (Akko)  U 0.58 mm  I 0.56 mm  O 0.50 mm  H hidden  J hidden  K hidden  L 0.07 mm  N 0.39 mm  M 0.29 mm  , 0.54 mm  Space 0.07 mm
+  406.0 weight 259 g (222..297): moved 7, hidden 3, preload 25.0 g (Akko)  J 0.25 mm  K hidden  L 0.05 mm  N 1.57 mm  M hidden  , 0.40 mm  . 0.52 mm  / hidden  Space 3.39 mm  RAlt 0.05 mm
+  406.5 weight 183 g (171..196): moved 5, hidden 1, preload 25.0 g (Akko)  J 0.28 mm  N 1.67 mm  M hidden  , 0.32 mm  . 0.40 mm  Space 3.39 mm
+  407.0 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  407.6 weight 242 g (180..305): moved 6, hidden 5, preload 25.0 g (Akko)  Y 0.32 mm  U 0.29 mm  G 0.18 mm  H hidden  J hidden  K hidden  V hidden  B 1.26 mm  N hidden  M 0.74 mm  Space 1.13 mm
+  408.1 weight 216 g (153..278): moved 5, hidden 5, preload 25.0 g (Akko)  Y 0.06 mm  U 0.09 mm  G hidden  H hidden  J hidden  K hidden  B 1.10 mm  N hidden  M 0.94 mm  Space 1.56 mm
+  408.6 weight 216 g (153..278): moved 5, hidden 5, preload 25.0 g (Akko)  Y 0.05 mm  U 0.08 mm  G hidden  H hidden  J hidden  K hidden  B 1.10 mm  N hidden  M 0.94 mm  Space 1.55 mm
+  409.1 weight 216 g (153..278): moved 5, hidden 5, preload 25.0 g (Akko)  Y 0.06 mm  U 0.08 mm  G hidden  H hidden  J hidden  K hidden  B 1.10 mm  N hidden  M 0.93 mm  Space 1.56 mm
+  409.6 weight 216 g (153..278): moved 5, hidden 5, preload 25.0 g (Akko)  Y 0.05 mm  U 0.07 mm  G hidden  H hidden  J hidden  K hidden  B 1.10 mm  N hidden  M 0.94 mm  Space 1.57 mm
+  410.1 weight 216 g (153..278): moved 5, hidden 5, preload 25.0 g (Akko)  Y 0.05 mm  U 0.08 mm  G hidden  H hidden  J hidden  K hidden  B 1.10 mm  N hidden  M 0.94 mm  Space 1.56 mm
+  410.6 weight 216 g (153..278): moved 5, hidden 5, preload 25.0 g (Akko)  Y 0.05 mm  U 0.08 mm  G hidden  H hidden  J hidden  K hidden  B 1.10 mm  N hidden  M 0.93 mm  Space 1.56 mm
+  411.1 weight 178 g (128..228): moved 4, hidden 4, preload 25.0 g (Akko)  U 0.07 mm  H hidden  J hidden  K hidden  B 1.10 mm  N hidden  M 0.94 mm  Space 1.56 mm
+  411.6 weight 178 g (128..228): moved 4, hidden 4, preload 25.0 g (Akko)  U 0.07 mm  H hidden  J hidden  K hidden  B 1.10 mm  N hidden  M 0.94 mm  Space 1.56 mm
+  412.1 weight 216 g (153..278): moved 5, hidden 5, preload 25.0 g (Akko)  Y 0.05 mm  U 0.07 mm  G hidden  H hidden  J hidden  K hidden  B 1.10 mm  N hidden  M 0.94 mm  Space 1.55 mm
+  412.6 weight 216 g (153..278): moved 5, hidden 5, preload 25.0 g (Akko)  Y 0.06 mm  U 0.09 mm  G hidden  H hidden  J hidden  K hidden  B 1.10 mm  N hidden  M 0.94 mm  Space 1.57 mm
+  413.1 weight 216 g (153..278): moved 5, hidden 5, preload 25.0 g (Akko)  Y 0.05 mm  U 0.07 mm  G hidden  H hidden  J hidden  K hidden  B 1.11 mm  N hidden  M 0.94 mm  Space 1.56 mm
+  413.6 weight 256 g (206..306): moved 7, hidden 4, preload 25.0 g (Akko)  Y 0.05 mm  U 0.21 mm  I 0.09 mm  G hidden  H hidden  J hidden  K 0.10 mm  B 0.73 mm  N hidden  M 1.36 mm  Space 1.57 mm
+  414.1 weight 0 g (0..0): moved 0, hidden 0, preload 25.0 g (Akko)
+  414.6 weight 276 g (226..326): moved 8, hidden 4, preload 25.0 g (Akko)  R 0.70 mm  T 0.53 mm  Y 0.52 mm  D hidden  F 0.23 mm  G hidden  H hidden  J hidden  C 0.07 mm  V 0.75 mm  B 0.58 mm  N 0.06 mm
+  415.1 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  415.1 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  415.6 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  416.1 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  416.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.06 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  417.2 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  417.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  418.2 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  418.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  419.2 weight 215 g (140..290): moved 5, hidden 6, preload 25.0 g (Akko)  R 0.16 mm  T hidden  Y 0.12 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  419.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  420.2 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  420.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  421.2 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  421.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.78 mm  N 0.14 mm
+  422.2 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  422.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  423.2 weight 215 g (140..290): moved 5, hidden 6, preload 25.0 g (Akko)  R 0.15 mm  T hidden  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  423.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.06 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  424.3 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  424.8 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  425.3 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.06 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  425.3 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  425.8 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  426.3 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  426.8 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  427.3 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  427.8 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.79 mm  B 0.78 mm  N 0.15 mm
+  428.3 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.76 mm  N 0.14 mm
+  428.8 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  429.3 weight 215 g (140..290): moved 5, hidden 6, preload 25.0 g (Akko)  R 0.16 mm  T hidden  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  429.8 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.06 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.16 mm
+  430.3 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  430.8 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  431.3 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  431.8 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  432.3 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  432.8 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  433.3 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  433.9 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  434.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.79 mm  B 0.78 mm  N 0.15 mm
+  434.9 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  435.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  435.4 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  435.9 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  436.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.79 mm  B 0.78 mm  N 0.15 mm
+  436.9 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  437.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  437.9 weight 215 g (140..290): moved 5, hidden 6, preload 25.0 g (Akko)  R 0.16 mm  T hidden  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  438.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  438.9 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.18 mm  T 0.06 mm  Y 0.16 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.76 mm  N 0.14 mm
+  439.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  440.0 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.79 mm  B 0.78 mm  N 0.14 mm
+  440.5 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  441.0 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  441.5 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  442.0 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.79 mm  B 0.78 mm  N 0.14 mm
+  442.5 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.79 mm  B 0.77 mm  N 0.15 mm
+  443.0 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  443.5 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.79 mm  B 0.78 mm  N 0.15 mm
+  444.0 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  444.5 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  445.0 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  445.5 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.13 mm
+  445.5 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  446.0 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.79 mm  B 0.78 mm  N 0.15 mm
+  446.5 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.76 mm  B 0.77 mm  N 0.14 mm
+  447.0 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.13 mm
+  447.5 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.15 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  448.1 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  448.6 weight 215 g (140..290): moved 5, hidden 6, preload 25.0 g (Akko)  R 0.15 mm  T hidden  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  449.1 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  449.6 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  450.1 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  450.6 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  451.1 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  451.6 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  452.1 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  452.6 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  453.1 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  453.6 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  454.1 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.76 mm  B 0.76 mm  N 0.13 mm
+  454.6 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  455.1 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  455.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  455.7 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  456.2 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.14 mm
+  456.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  457.2 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.78 mm  N 0.15 mm
+  457.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  458.2 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  458.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  459.2 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  459.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  460.2 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.76 mm  N 0.12 mm
+  460.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  461.2 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  461.7 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  462.3 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  462.8 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.14 mm
+  463.3 weight 215 g (140..290): moved 5, hidden 6, preload 25.0 g (Akko)  R 0.16 mm  T hidden  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  463.8 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.14 mm
+  464.3 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.14 mm
+  464.8 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  465.3 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  465.8 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  465.8 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  466.3 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  466.8 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  467.3 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.18 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  467.8 weight 215 g (140..290): moved 5, hidden 6, preload 25.0 g (Akko)  R 0.16 mm  T hidden  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  468.3 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  468.8 weight 215 g (140..290): moved 5, hidden 6, preload 25.0 g (Akko)  R 0.15 mm  T hidden  Y 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  469.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  469.9 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  470.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  470.9 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  471.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  471.9 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  472.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  472.9 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  473.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  473.9 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  474.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  474.9 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  475.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  475.9 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.14 mm
+  475.9 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  476.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  476.9 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  477.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  477.9 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.14 mm
+  478.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  478.9 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.06 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.76 mm  N 0.13 mm
+  479.5 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.14 mm
+  480.0 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  480.5 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  481.0 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  481.5 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  482.0 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  482.5 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  483.0 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  483.5 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  484.0 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  484.5 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.79 mm  B 0.77 mm  N 0.15 mm
+  485.0 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.76 mm  N 0.13 mm
+  485.5 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.14 mm
+  486.1 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  486.1 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  486.5 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  487.1 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  487.6 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  488.1 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.18 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.76 mm  N 0.14 mm
+  488.6 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  489.1 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  489.6 weight 215 g (140..290): moved 5, hidden 6, preload 25.0 g (Akko)  R 0.15 mm  T hidden  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.76 mm  N 0.13 mm
+  490.1 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  490.6 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.76 mm  N 0.14 mm
+  491.1 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.79 mm  B 0.78 mm  N 0.15 mm
+  491.6 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  492.1 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  492.6 weight 215 g (140..290): moved 5, hidden 6, preload 25.0 g (Akko)  R 0.15 mm  T hidden  Y 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  493.1 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.15 mm
+  493.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  494.2 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  494.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  495.2 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.14 mm
+  495.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.76 mm  N 0.14 mm
+  496.2 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  496.2 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  496.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.06 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.13 mm
+  497.2 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.79 mm  B 0.78 mm  N 0.15 mm
+  497.7 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  498.2 weight 215 g (140..290): moved 5, hidden 6, preload 25.0 g (Akko)  R 0.16 mm  T hidden  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  498.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.14 mm
+  499.2 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  499.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  500.2 weight 215 g (140..290): moved 5, hidden 6, preload 25.0 g (Akko)  R 0.15 mm  T hidden  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  500.7 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.13 mm
+  501.2 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  501.7 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  502.2 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.06 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  502.7 weight 215 g (140..290): moved 5, hidden 6, preload 25.0 g (Akko)  R 0.15 mm  T hidden  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.14 mm
+  503.2 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  503.7 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  504.2 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  504.8 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  505.3 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.14 mm
+  505.8 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  506.3 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  506.3 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  506.8 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  507.3 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.76 mm  N 0.13 mm
+  507.8 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  508.3 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  508.8 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.13 mm
+  509.3 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  509.8 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  510.3 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  510.8 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  511.3 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  511.8 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.13 mm
+  512.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  512.9 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.13 mm
+  513.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  513.9 weight 215 g (140..290): moved 5, hidden 6, preload 25.0 g (Akko)  R 0.15 mm  T hidden  Y 0.12 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  514.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  514.9 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  515.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.15 mm
+  515.9 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.15 mm
+  516.4 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  516.4 calibration: 68 keys from the stock factory page, 0 learned, 0 default; full press = 324..463/1000 of rest; travel 3.40 mm, curve linear; rest levels of 5 keys held down at power-up taken from the stock pattern, 1 raised since (a key read above its rest)
+  516.9 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.78 mm  N 0.14 mm
+  517.4 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm
+  517.9 weight 228 g (166..291): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  518.4 weight 215 g (140..290): moved 5, hidden 6, preload 25.0 g (Akko)  R 0.16 mm  T hidden  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  518.9 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.13 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.78 mm  B 0.77 mm  N 0.14 mm
+  519.4 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.17 mm  T 0.06 mm  Y 0.15 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.76 mm  N 0.13 mm
+  520.0 weight 228 g (165..290): moved 6, hidden 5, preload 25.0 g (Akko)  R 0.16 mm  T 0.05 mm  Y 0.14 mm  D hidden  F hidden  G hidden  H hidden  J hidden  V 0.77 mm  B 0.77 mm  N 0.14 mm

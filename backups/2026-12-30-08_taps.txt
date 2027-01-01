@@ -1,0 +1,357 @@
+[serial_term] /dev/cu.usbmodemF68_00014
+
+FUN68 wireless (example 08). Fn+E/R/T Bluetooth 1-3, Fn+Y 2.4 GHz, Fn+U USB; hold 3 s to pair.
+mode: Bluetooth 2, up 714 s
+name 1: FUN68 своя
+name 2: FUN68 BT2 (default)
+name 3: FUN68 тест
+events since power-up:
+  0.0 s  power-up, cable in -> USB, sensors x1000/1000
+  0.2 s  computer connected -> USB, sensors x1000/1000
+  5.6 s  console -> Bluetooth 2, sensors x998/1000
+  178.3 s  console -> USB, sensors x999/1000
+  508.9 s  power -> economy, sensors x985/1000
+  627.3 s  power -> performance, sensors x993/1000
+  628.7 s  console -> USB, sensors x999/1000
+  639.2 s  console -> Bluetooth 2, sensors x998/1000
+radio: replies 7, bad 0, state 3, radio mode 1
+mode usb
+mode: USB
+ok
+radio: off, keys go over USB
+radio: set mode 06
+radio: busy 06 02 01 00
+taps on
+tap timing on: presses are measured, not typed
+ok
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+tap H: travel 18.9 ms, hold 98.0 ms
+tap F: travel 17.0 ms, hold 141.6 ms
+tap S: travel 48.5 ms, hold 193.7 ms
+radio: replies 8, bad 0, state 3, radio mode 1
+tap F: travel 14.8 ms, hold 97.2 ms
+tap D: travel 7.3 ms, hold 388.0 ms
+tap S: travel 6.4 ms, hold 149.7 ms
+tap F: travel 10.6 ms, hold 102.9 ms
+tap D: travel 9.5 ms, hold 132.2 ms
+tap S: travel 8.7 ms, hold 125.7 ms
+tap G: travel 28.7 ms, hold 120.6 ms
+tap F: travel 10.2 ms, hold 147.1 ms
+tap H: travel 17.7 ms, hold 100.3 ms
+tap G: travel 11.8 ms, hold 130.3 ms
+tap J: travel 17.3 ms, hold 127.9 ms
+tap F: travel 20.8 ms, hold 73.8 ms
+tap D: travel 15.8 ms, hold 86.5 ms
+tap Y: travel 32.4 ms, hold 6.1 ms
+tap T: travel 29.0 ms, hold 47.4 ms
+tap R: travel 16.4 ms, hold 130.1 ms
+tap S: travel 31.0 ms, hold 46.7 ms
+tap E: travel 14.5 ms, hold 102.8 ms
+tap V: travel 8.7 ms, hold 25.8 ms
+tap B: travel 19.4 ms, hold 278.6 ms
+tap I: travel 14.4 ms, hold 75.5 ms
+tap K: travel 25.7 ms, hold 70.6 ms
+tap U: travel 12.7 ms, hold 261.7 ms
+tap Y: travel 33.2 ms, hold 12.2 ms
+tap T: travel 19.3 ms, hold 81.8 ms
+tap R: travel 3.2 ms, hold 86.5 ms
+tap W: travel 12.3 ms, hold 128.4 ms
+tap E: travel 3.8 ms, hold 211.9 ms
+tap R: travel 132.4 ms, hold 27.9 ms
+tap J: travel 17.1 ms, hold 39.3 ms
+tap K: travel 16.4 ms, hold 43.2 ms
+tap L: travel 13.1 ms, hold 50.5 ms
+tap ': travel 3.2 ms, hold 99.4 ms
+tap RShift: travel 8.1 ms, hold 108.8 ms
+tap ;: travel 16.5 ms, hold 157.8 ms
+tap L: travel 8.6 ms, hold 18.3 ms
+tap C: travel 15.3 ms, hold 19.2 ms
+tap Z: travel 6.5 ms, hold 119.0 ms
+tap X: travel 5.2 ms, hold 189.5 ms
+tap C: travel 29.2 ms, hold 31.3 ms
+tap V: travel 23.2 ms, hold 30.6 ms
+tap B: travel 20.8 ms, hold 34.5 ms
+tap A: travel 24.9 ms, hold 172.8 ms
+tap S: travel 63.8 ms, hold 93.4 ms
+tap D: travel 12.4 ms, hold 52.8 ms
+tap F: travel 16.8 ms, hold 45.6 ms
+tap G: travel 19.7 ms, hold 40.9 ms
+tap H: travel 15.6 ms, hold 42.0 ms
+tap J: travel 22.0 ms, hold 39.1 ms
+tap J: travel 8.9 ms, hold 19.8 ms
+tap M: travel 3.7 ms, hold 45.8 ms
+tap B: travel 7.8 ms, hold 45.2 ms
+tap F: travel 7.4 ms, hold 53.3 ms
+tap N: travel 4.8 ms, hold 72.4 ms
+tap G: travel 4.0 ms, hold 69.7 ms
+tap C: travel 6.5 ms, hold 55.0 ms
+tap V: travel 4.2 ms, hold 66.6 ms
+tap 4: travel 2.2 ms, hold 93.3 ms
+tap 5: travel 2.6 ms, hold 113.0 ms
+tap 6: travel 2.5 ms, hold 135.3 ms
+tap N: travel 23.7 ms, hold 65.3 ms
+tap J: travel 34.7 ms, hold 38.6 ms
+tap B: travel 22.9 ms, hold 60.3 ms
+tap H: travel 31.2 ms, hold 44.3 ms
+tap G: travel 11.2 ms, hold 89.9 ms
+tap 4: travel 5.6 ms, hold 99.0 ms
+tap V: travel 9.9 ms, hold 117.3 ms
+tap F: travel 9.1 ms, hold 106.3 ms
+tap 5: travel 5.4 ms, hold 109.0 ms
+tap C: travel 9.7 ms, hold 113.6 ms
+tap 6: travel 7.3 ms, hold 115.8 ms
+tap V: travel 16.9 ms, hold 28.3 ms
+tap D: travel 9.4 ms, hold 59.5 ms
+tap C: travel 6.3 ms, hold 84.6 ms
+tap 6: travel 4.6 ms, hold 77.3 ms
+tap Space: travel 5.1 ms, hold 441.1 ms
+tap 3: travel 4.9 ms, hold 90.4 ms
+tap 4: travel 2.3 ms, hold 102.6 ms
+tap 5: travel 3.0 ms, hold 110.7 ms
+tap 1: travel 3.6 ms, hold 118.2 ms
+tap 2: travel 4.3 ms, hold 121.1 ms
+tap 3: travel 3.9 ms, hold 131.8 ms
+tap Z: travel 6.3 ms, hold 141.4 ms
+tap Space: travel 13.2 ms, hold 300.2 ms
+tap LAlt: travel 7.6 ms, hold 290.0 ms
+tap 2: travel 9.8 ms, hold 107.6 ms
+tap 1: travel 6.6 ms, hold 130.0 ms
+tap Esc: travel 5.7 ms, hold 132.6 ms
+tap LAlt: travel 74.7 ms, hold 64.7 ms
+tap Esc: travel 52.3 ms, hold 93.5 ms
+tap Tab: travel 22.8 ms, hold 84.7 ms
+tap 1: travel 16.9 ms, hold 81.1 ms
+tap Q: travel 18.1 ms, hold 75.0 ms
+tap 2: travel 13.9 ms, hold 71.9 ms
+tap LShift: travel 12.8 ms, hold 289.6 ms
+tap W: travel 15.9 ms, hold 73.1 ms
+tap LGui: travel 19.4 ms, hold 308.3 ms
+tap Z: travel 8.9 ms, hold 14.8 ms
+tap S: travel 8.0 ms, hold 27.1 ms
+tap LAlt: travel 9.6 ms, hold 44.1 ms
+tap X: travel 5.4 ms, hold 61.3 ms
+tap C: travel 18.7 ms, hold 47.5 ms
+tap F: travel 15.0 ms, hold 44.5 ms
+tap D: travel 9.6 ms, hold 59.3 ms
+tap Space: travel 9.9 ms, hold 329.3 ms
+tap 3: travel 7.0 ms, hold 68.6 ms
+tap 4: travel 7.0 ms, hold 82.5 ms
+tap 5: travel 8.8 ms, hold 89.3 ms
+tap 6: travel 21.4 ms, hold 77.1 ms
+tap ,: travel 13.0 ms, hold 45.0 ms
+tap L: travel 18.3 ms, hold 38.0 ms
+tap N: travel 7.4 ms, hold 63.2 ms
+tap B: travel 7.5 ms, hold 70.6 ms
+tap J: travel 14.7 ms, hold 79.9 ms
+tap Y: travel 8.0 ms, hold 85.5 ms
+tap H: travel 8.9 ms, hold 88.4 ms
+tap 0: travel 22.1 ms, hold 63.4 ms
+tap I: travel 10.5 ms, hold 83.9 ms
+tap 7: travel 18.1 ms, hold 57.3 ms
+tap U: travel 9.1 ms, hold 102.7 ms
+tap Space: travel 72.0 ms, hold 123.1 ms
+tap 8: travel 12.7 ms, hold 75.0 ms
+tap 9: travel 8.5 ms, hold 89.5 ms
+radio: replies 8, bad 0, state 3, radio mode 1
+tap P: travel 8.9 ms, hold 17.8 ms
+tap L: travel 10.6 ms, hold 21.7 ms
+tap .: travel 12.0 ms, hold 32.7 ms
+tap ;: travel 10.2 ms, hold 37.5 ms
+tap RAlt: travel 16.2 ms, hold 34.3 ms
+tap K: travel 7.6 ms, hold 55.7 ms
+tap M: travel 6.8 ms, hold 57.7 ms
+tap J: travel 6.0 ms, hold 68.2 ms
+tap N: travel 5.0 ms, hold 70.7 ms
+tap U: travel 4.5 ms, hold 83.2 ms
+tap Space: travel 4.7 ms, hold 93.0 ms
+tap 8: travel 3.7 ms, hold 93.5 ms
+tap I: travel 4.1 ms, hold 102.4 ms
+tap O: travel 4.2 ms, hold 106.8 ms
+tap 9: travel 4.1 ms, hold 99.9 ms
+tap 0: travel 3.8 ms, hold 107.6 ms
+tap -: travel 6.8 ms, hold 124.8 ms
+tap Fn: travel 15.6 ms, hold 46.0 ms
+tap /: travel 20.1 ms, hold 44.6 ms
+tap RAlt: travel 10.5 ms, hold 54.5 ms
+tap ;: travel 53.8 ms, hold 36.8 ms
+tap .: travel 15.1 ms, hold 53.8 ms
+tap P: travel 22.1 ms, hold 36.5 ms
+tap M: travel 8.0 ms, hold 63.0 ms
+tap J: travel 18.4 ms, hold 43.4 ms
+tap N: travel 7.0 ms, hold 76.4 ms
+tap Space: travel 6.6 ms, hold 96.9 ms
+tap U: travel 11.5 ms, hold 62.6 ms
+mode: USB
+tap O: travel 12.8 ms, hold 88.9 ms
+tap I: travel 10.7 ms, hold 86.2 ms
+tap 8: travel 9.1 ms, hold 69.1 ms
+tap 9: travel 10.7 ms, hold 88.9 ms
+tap 0: travel 9.3 ms, hold 85.1 ms
+tap -: travel 37.5 ms, hold 103.1 ms
+tap ,: travel 7.2 ms, hold 45.2 ms
+tap K: travel 4.6 ms, hold 64.7 ms
+tap N: travel 6.0 ms, hold 59.7 ms
+tap M: travel 5.1 ms, hold 74.5 ms
+tap Space: travel 4.6 ms, hold 77.1 ms
+tap P: travel 3.7 ms, hold 80.9 ms
+tap I: travel 2.8 ms, hold 87.4 ms
+tap 9: travel 3.5 ms, hold 81.9 ms
+tap O: travel 3.4 ms, hold 93.1 ms
+tap 0: travel 3.4 ms, hold 95.0 ms
+tap -: travel 12.3 ms, hold 85.8 ms
+tap ': travel 3.3 ms, hold 70.4 ms
+tap =: travel 5.1 ms, hold 70.0 ms
+tap [: travel 2.4 ms, hold 86.4 ms
+tap \: travel 3.3 ms, hold 86.5 ms
+tap ]: travel 1.8 ms, hold 102.8 ms
+tap Enter: travel 2.3 ms, hold 102.1 ms
+tap Backspace: travel 2.6 ms, hold 100.7 ms
+tap PageUp: travel 14.8 ms, hold 44.6 ms
+tap /: travel 6.4 ms, hold 62.5 ms
+tap ]: travel 7.0 ms, hold 57.8 ms
+tap \: travel 3.8 ms, hold 91.1 ms
+tap Backspace: travel 3.1 ms, hold 88.5 ms
+tap Home: travel 3.5 ms, hold 88.7 ms
+tap RShift: travel 5.0 ms, hold 101.0 ms
+tap Right: travel 21.1 ms, hold 42.5 ms
+tap RCtrl: travel 10.7 ms, hold 65.8 ms
+tap Left: travel 10.6 ms, hold 81.6 ms
+tap ]: travel 5.6 ms, hold 74.1 ms
+tap Enter: travel 9.2 ms, hold 84.3 ms
+tap Backspace: travel 4.9 ms, hold 108.4 ms
+tap \: travel 6.6 ms, hold 114.2 ms
+tap Delete: travel 10.3 ms, hold 107.9 ms
+tap Home: travel 4.7 ms, hold 107.8 ms
+tap PageDown: travel 16.0 ms, hold 58.1 ms
+tap Down: travel 7.0 ms, hold 63.6 ms
+tap Up: travel 16.5 ms, hold 47.9 ms
+tap Right: travel 9.0 ms, hold 84.8 ms
+tap RCtrl: travel 10.1 ms, hold 70.4 ms
+tap Left: travel 10.3 ms, hold 96.2 ms
+tap Delete: travel 9.1 ms, hold 47.5 ms
+tap Enter: travel 9.5 ms, hold 53.4 ms
+tap \: travel 5.4 ms, hold 73.2 ms
+tap RShift: travel 19.8 ms, hold 280.4 ms
+tap Backspace: travel 3.6 ms, hold 97.4 ms
+tap Home: travel 3.6 ms, hold 110.7 ms
+tap Up: travel 18.1 ms, hold 25.5 ms
+tap Right: travel 8.6 ms, hold 63.4 ms
+tap Left: travel 6.7 ms, hold 63.5 ms
+tap Enter: travel 12.0 ms, hold 52.4 ms
+tap \: travel 6.1 ms, hold 81.0 ms
+tap Backspace: travel 4.0 ms, hold 93.0 ms
+tap Delete: travel 6.9 ms, hold 91.8 ms
+tap Home: travel 4.6 ms, hold 96.9 ms
+tap =: travel 6.2 ms, hold 118.6 ms
+tap Right: travel 11.0 ms, hold 68.2 ms
+tap Left: travel 17.6 ms, hold 59.4 ms
+tap Delete: travel 6.1 ms, hold 61.4 ms
+tap Enter: travel 8.8 ms, hold 81.7 ms
+tap \: travel 5.6 ms, hold 69.3 ms
+tap Home: travel 3.7 ms, hold 74.7 ms
+tap Backspace: travel 3.4 ms, hold 81.7 ms
+tap =: travel 10.2 ms, hold 92.2 ms
+tap RShift: travel 6.7 ms, hold 302.0 ms
+tap ]: travel 4.0 ms, hold 18.4 ms
+tap Backspace: travel 3.1 ms, hold 65.5 ms
+tap [: travel 3.3 ms, hold 61.5 ms
+tap =: travel 2.6 ms, hold 76.7 ms
+tap P: travel 2.8 ms, hold 74.0 ms
+tap -: travel 2.9 ms, hold 80.5 ms
+tap 0: travel 22.8 ms, hold 55.5 ms
+tap 0: travel 2.9 ms, hold 19.8 ms
+tap I: travel 3.7 ms, hold 26.7 ms
+tap 9: travel 2.6 ms, hold 64.8 ms
+tap Space: travel 29.6 ms, hold 44.6 ms
+tap U: travel 3.5 ms, hold 91.7 ms
+tap H: travel 6.7 ms, hold 92.4 ms
+tap Y: travel 4.5 ms, hold 100.9 ms
+tap 7: travel 2.5 ms, hold 147.2 ms
+tap 8: travel 2.8 ms, hold 143.8 ms
+tap H: travel 5.1 ms, hold 58.4 ms
+tap 8: travel 3.0 ms, hold 59.0 ms
+tap Y: travel 4.9 ms, hold 59.2 ms
+tap S: travel 41.4 ms, hold 16.1 ms
+tap V: travel 7.0 ms, hold 95.5 ms
+tap F: travel 5.7 ms, hold 86.6 ms
+tap G: travel 4.7 ms, hold 100.6 ms
+tap 7: travel 2.9 ms, hold 94.6 ms
+tap Space: travel 20.7 ms, hold 161.9 ms
+tap 6: travel 2.8 ms, hold 103.1 ms
+tap 5: travel 3.9 ms, hold 109.2 ms
+tap F: travel 6.2 ms, hold 33.1 ms
+tap C: travel 6.0 ms, hold 37.3 ms
+tap 7: travel 3.6 ms, hold 57.6 ms
+tap Space: travel 7.1 ms, hold 78.7 ms
+tap 3: travel 2.7 ms, hold 67.4 ms
+tap 6: travel 2.2 ms, hold 82.5 ms
+tap 4: travel 2.2 ms, hold 81.7 ms
+tap 5: travel 2.2 ms, hold 81.3 ms
+tap F: travel 5.1 ms, hold 24.5 ms
+tap D: travel 4.5 ms, hold 39.1 ms
+tap C: travel 2.9 ms, hold 49.3 ms
+tap 6: travel 1.8 ms, hold 58.8 ms
+tap Z: travel 3.1 ms, hold 65.5 ms
+tap 3: travel 1.4 ms, hold 73.3 ms
+tap Space: travel 5.3 ms, hold 73.7 ms
+tap 4: travel 1.4 ms, hold 73.2 ms
+tap 5: travel 1.6 ms, hold 73.0 ms
+tap 5: travel 2.1 ms, hold 18.3 ms
+tap R: travel 1.7 ms, hold 30.8 ms
+tap X: travel 3.7 ms, hold 31.5 ms
+tap Space: travel 5.9 ms, hold 28.5 ms
+tap 4: travel 1.4 ms, hold 47.1 ms
+tap 2: travel 1.3 ms, hold 57.1 ms
+tap 3: travel 1.3 ms, hold 59.1 ms
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+radio: replies 8, bad 0, state 3, radio mode 1
+[serial_term] /dev/cu.usbmodemF68_00014
+
+FUN68 wireless (example 08). Fn+E/R/T Bluetooth 1-3, Fn+Y 2.4 GHz, Fn+U USB; hold 3 s to pair.
+mode: USB, up 867 s
+name 1: FUN68 своя
+name 2: FUN68 BT2 (default)
+name 3: FUN68 тест
+events since power-up:
+  0.0 s  power-up, cable in -> USB, sensors x1000/1000
+  0.2 s  computer connected -> USB, sensors x1000/1000
+  5.6 s  console -> Bluetooth 2, sensors x998/1000
+  178.3 s  console -> USB, sensors x999/1000
+  508.9 s  power -> economy, sensors x985/1000
+  627.3 s  power -> performance, sensors x993/1000
+  628.7 s  console -> USB, sensors x999/1000
+  639.2 s  console -> Bluetooth 2, sensors x998/1000
+  715.6 s  console -> USB, sensors x998/1000
+  760.2 s  Fn+U -> USB, sensors x999/1000
+taps
+taps 275, shortest hold 6.1 ms, fastest travel rest->press 1.3 ms, shortest gap between taps 1 ms
+hold <10 ms 1, <20 10, <30 9, <50 41, <100 143, <200 59, >=200 12
+ok
+taps off
+ok
+radio: replies 8, bad 0, state 3, radio mode 1

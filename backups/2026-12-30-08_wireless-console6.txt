@@ -1,0 +1,45 @@
+[serial_term] /dev/cu.usbmodemF68_00014
+
+FUN68 wireless (example 08). Fn+E/R/T Bluetooth 1-3, Fn+Y 2.4 GHz, Fn+U USB; hold 3 s to pair.
+mode: USB
+name 1: FUN68 своя
+name 2: FUN68 BT2 (default)
+name 3: FUN68 BT3 (default)
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+radio: replies 5, bad 0, state 4, radio mode 0
+
+[serial_term] port closed: the device left the bus

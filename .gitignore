@@ -1,0 +1,15 @@
+# Vendor firmware and flash dumps: not ours to redistribute.
+# How to fetch them and their sha256 live in stock/README.md.
+stock/*
+!stock/README.md
+dumps/
+*.bin
+*.dfu
+
+__pycache__/
+*.pyc
+.DS_Store
+
+# Ghidra output derived from vendor firmware (not ours to redistribute)
+re/*decomp*
+firmware/build/

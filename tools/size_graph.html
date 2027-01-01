@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Карта прошивки FUN68</title>
+<meta name="claude:search" content="Интерактивная карта прошивки клавиатуры: граф функций, таблиц и команд, где размер кружка показывает байты во флеше, а линии показывают, кто кого вызывает. Рядом дерево размеров по подсистемам и список способов уменьшить образ. Тёмная страница в духе графа заметок Obsidian.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#1a1a1c;--side:#222225;--up:#2c2c31;--line:#37373d;--ink:#ececee;--dim:#a3a3ab;--acc:#b49cff}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;display:grid;grid-template-columns:372px minmax(0,1fr);overflow:hidden}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer;text-align:start}
+:focus-visible{outline:2px solid var(--acc);outline-offset:-2px;border-radius:6px}
+#side{background:var(--side);display:flex;flex-direction:column;height:100%;overflow:hidden;border-right:1px solid var(--line)}
+header{padding:18px 18px 10px}
+h1{font-size:21px;line-height:1.15;margin:0 0 6px;font-weight:600}
+header p{margin:0;color:var(--dim);font-size:14px}
+header b{color:var(--ink);font-weight:600}
+#bar{display:flex;gap:2px;height:14px;margin:12px 0 8px}
+#bar i{display:block;border-radius:2px;transition:opacity .15s}
+#chips{display:flex;flex-wrap:wrap;gap:2px 4px;margin:0 -6px}
+#chips button{display:flex;align-items:center;gap:6px;padding:4px 6px;border-radius:6px;font-size:13px}
+#chips button:hover{background:var(--up)}
+#chips button.off{opacity:.38;text-decoration:line-through}
+.dot{width:10px;height:10px;border-radius:50%;flex:none}
+nav{display:flex;border-bottom:1px solid var(--line);padding:0 12px}
+nav button{padding:10px 8px;color:var(--dim);border-bottom:2px solid transparent;font-weight:500}
+nav button[aria-selected=true]{color:var(--ink);border-color:var(--acc)}
+#tabgraph{display:none}
+.pane{overflow:auto;flex:1;padding:8px 8px 40px}
+.pane[hidden]{display:none}
+.row{display:grid;grid-template-columns:12px minmax(0,1fr) 48px 58px;align-items:center;gap:6px;width:100%;padding:4px 8px;border-radius:6px;min-height:30px}
+.row:hover,.row.sel{background:var(--up)}
+.row span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row small{color:var(--dim);font-size:13px;text-align:end;font-variant-numeric:tabular-nums}
+.row em{display:block;height:6px;background:#ffffff12;border-radius:3px;overflow:hidden}
+.row em i{display:block;height:100%;border-radius:3px}
+.row .tw{color:var(--dim);font-size:11px;transition:transform .12s}
+.row[aria-expanded=true] .tw{transform:rotate(90deg)}
+.l1{padding-left:22px}.l2{padding-left:42px;font-size:14px}.l3{padding-left:60px;font-size:14px}
+.l0{font-weight:600}
+#ideas{padding:14px 18px 40px}
+#ideas h2{font-size:16px;margin:20px 0 4px;font-weight:600}
+#ideas h2:first-child{margin-top:0}
+#ideas p{margin:0 0 10px;color:var(--dim);font-size:14px}
+.idea{padding:10px 0;border-top:1px solid var(--line)}
+.idea div{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.idea strong{font-weight:500}
+.idea b{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600}
+.idea u{display:block;height:6px;border-radius:3px;margin:6px 0;text-decoration:none}
+.idea p{margin:0}
+.idea a,.lnk{color:var(--acc);cursor:pointer;text-decoration:none}
+.idea a:hover,.lnk:hover{text-decoration:underline}
+main{position:relative;height:100%;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas.over{cursor:pointer}canvas.drag{cursor:grabbing}
+#top{position:absolute;left:14px;top:14px;right:14px;display:flex;flex-wrap:wrap;gap:8px;pointer-events:none}
+#top>*{pointer-events:auto}
+.seg{display:flex;background:var(--side);border:1px solid var(--line);border-radius:9px;padding:3px}
+.seg button{padding:6px 11px;border-radius:6px;color:var(--dim);font-size:14px}
+.seg button[aria-pressed=true]{background:var(--up);color:var(--ink)}
+#find{position:relative;flex:0 1 250px}
+#q{width:100%;background:var(--side);border:1px solid var(--line);border-radius:9px;padding:8px 12px;font-size:16px;height:41px}
+#q::placeholder{color:var(--dim)}
+#hits{position:absolute;top:46px;left:0;right:0;background:var(--side);border:1px solid var(--line);border-radius:9px;padding:4px;max-height:320px;overflow:auto;z-index:3}
+#hits[hidden]{display:none}
+#hits button{display:flex;width:100%;gap:8px;align-items:center;padding:7px 8px;border-radius:6px;font-size:14px}
+#hits button:hover,#hits button.on{background:var(--up)}
+#hits small{margin-left:auto;color:var(--dim);font-size:13px;white-space:nowrap}
+#zoom{position:absolute;right:14px;bottom:14px;display:flex;flex-direction:column;background:var(--side);border:1px solid var(--line);border-radius:9px}
+#zoom button{width:44px;height:44px;text-align:center;font-size:19px;color:var(--dim)}
+#zoom button:hover{color:var(--ink)}
+#tip{position:absolute;pointer-events:none;background:#0e0e10;border:1px solid var(--line);border-radius:8px;padding:7px 10px;max-width:290px;font-size:14px;opacity:0;transition:opacity .1s;z-index:4}
+#tip small{display:block;color:var(--dim);font-size:13px}
+#info{position:absolute;right:14px;top:14px;width:330px;max-height:calc(100% - 28px);overflow:auto;background:var(--side);border:1px solid var(--line);border-radius:12px;padding:16px 16px 18px;z-index:2}
+#info[hidden]{display:none}
+body.sel #top{right:358px}body.sel #zoom{right:358px}
+#info h2{font-size:18px;line-height:1.2;margin:0 32px 2px 0;font-weight:600;overflow-wrap:anywhere}
+#info .where{color:var(--dim);font-size:13px;overflow-wrap:anywhere}
+#info .what{margin:10px 0 12px}
+#info .x{position:absolute;right:8px;top:8px;width:40px;height:40px;text-align:center;font-size:20px;color:var(--dim)}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 12px}
+.nums div{background:var(--up);border-radius:8px;padding:8px 10px;font-size:13px;color:var(--dim)}
+.nums b{display:block;color:var(--ink);font-size:19px;line-height:1.2;font-weight:600}
+#info h3{font-size:13px;margin:14px 0 4px;font-weight:600;color:var(--dim)}
+#info .r{display:grid;grid-template-columns:10px minmax(0,1fr) auto;gap:2px 8px;align-items:center;width:100%;padding:5px 6px;border-radius:6px;font-size:14px}
+#info .r span{overflow-wrap:anywhere}
+#info .r:hover{background:var(--up)}
+#info .r small{color:var(--dim);font-size:13px}
+#info .r small.at{grid-column:2/4;font-size:13px;overflow-wrap:anywhere}
+#info .plain{font-size:14px;color:var(--ink);margin:2px 6px;overflow-wrap:anywhere}
+#info .plain span{color:var(--dim)}
+#info .act{display:flex;gap:8px;margin:2px 0 4px;flex-wrap:wrap}
+#info .act button{background:var(--up);border-radius:8px;padding:8px 12px;font-size:14px}
+#info .act button[aria-pressed=true]{background:var(--acc);color:#17131f}
+@media(max-width:1100px){body{grid-template-columns:310px minmax(0,1fr)}#info{width:290px}body.sel #top,body.sel #zoom{right:318px}}
+@media(max-width:860px){
+ body{display:block}#side{position:absolute;inset:0;z-index:5;border:0}
+ #tabgraph{display:block}
+ body.g #side{height:auto;bottom:auto}body.g .pane,body.g #bar,body.g #chips,body.g header p{display:none}
+ body.g header{padding:12px 16px 2px}
+ main{position:absolute;inset:92px 0 0;height:auto}
+ #info{left:8px;right:8px;top:auto;bottom:8px;width:auto;max-height:46%}
+ #top{gap:6px;left:8px;right:8px;top:8px}body.sel #top{right:8px}body.sel #zoom{display:none}
+ nav button{padding:12px 8px}.row{min-height:40px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<div id="side">
+ <header><h1>Карта прошивки FUN68</h1><p id="sum"></p><div id="bar"></div><div id="chips"></div></header>
+ <nav role="tablist"><button id="tabgraph" role="tab">Граф</button><button id="tabtree" role="tab">Дерево размеров</button><button id="tabideas" role="tab">Что ещё ужать</button></nav>
+ <div class="pane" id="tree"></div><div class="pane" id="ideas" hidden></div>
+</div>
+<main><canvas id="c" aria-label="Граф вызовов. Те же данные есть в дереве размеров"></canvas>
+ <div id="top"><div id="find"><input id="q" type="search" placeholder="Найти функцию" autocomplete="off"><div id="hits" hidden></div></div>
+ <div class="seg" id="level"><button data-l="fn">Функции</button><button data-l="file">Файлы</button></div></div>
+ <div id="zoom"><button id="zi" aria-label="Ближе">+</button><button id="zo" aria-label="Дальше">−</button><button id="zf" aria-label="Показать всё">⤢</button></div>
+ <div id="tip"></div><aside id="info" hidden></aside>
+</main>
+<script id="data" type="application/json">/*DATA*/</script>
+<script id="sim">
+/* one step of the layout: nodes push each other, links pull, every node leans to the middle of its file.
+   nodes: {x,y,vx,vy,r,home,fx}, links: {s,t,len,k} */
+function step(N,L,a,H){
+ for(const h of H){h.x=h.y=h.n=0}
+ for(const n of N){const h=H[n.home];h.x+=n.x;h.y+=n.y;h.n++}
+ for(const h of H)if(h.n){h.x/=h.n;h.y/=h.n}
+ for(let i=0;i<N.length;i++){const p=N[i];
+  for(let j=i+1;j<N.length;j++){const q=N[j];let dx=q.x-p.x,dy=q.y-p.y,d2=dx*dx+dy*dy;
+   if(d2>90000)continue;if(d2<1){dx=(i-j)%3+.5;dy=.7;d2=1}
+   const min=(p.r+q.r)*1.12+5,d=Math.sqrt(d2);let f=a*(26+p.r*q.r*.55)/d2;if(d<min)f+=(min-d)/d*.5;
+   p.vx-=dx*f;p.vy-=dy*f;q.vx+=dx*f;q.vy+=dy*f}}
+ for(const l of L){const p=l.s,q=l.t,dx=q.x-p.x,dy=q.y-p.y,d=Math.hypot(dx,dy)||1,f=(d-l.len)/d*l.k*a;
+  p.vx+=dx*f*l.wp;p.vy+=dy*f*l.wp;q.vx-=dx*f*l.wq;q.vy-=dy*f*l.wq}
+ for(const n of N){const h=H[n.home];n.vx+=(h.x-n.x)*.05*a-n.x*.012*a;n.vy+=(h.y-n.y)*.05*a-n.y*.016*a;
+  n.vx*=.62;n.vy*=.62;if(n.fx!=null){n.x=n.fx;n.y=n.fy;n.vx=n.vy=0}else{n.x+=n.vx;n.y+=n.vy}}
+}
+function links(N,E){const deg=new Map;for(const[a,b]of E){deg.set(a,(deg.get(a)||0)+1);deg.set(b,(deg.get(b)||0)+1)}
+ return E.map(([a,b,kind])=>{const s=N[a],t=N[b],da=deg.get(a),db=deg.get(b);
+  return{s,t,a,b,kind,len:18+s.r+t.r,k:(kind=='inside'?1.4:.9)/Math.min(da,db),wp:db/(da+db),wq:da/(da+db)}})}
+</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),G=D.groups,F=D.files,N=D.nodes;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const num=n=>String(Math.round(n)).replace(/\B(?=(\d{3})+$)/g,'\u202f');
+const kb=n=>n<1000?num(n)+' б':(n/1000).toFixed(1).replace('.',',')+' КБ';
+const plural=(n,a,b,c)=>num(n)+' '+(n%10==1&&n%100!=11?a:n%10>1&&n%10<5&&(n%100<12||n%100>14)?b:c);
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,phone=()=>innerWidth<=860;
+N.forEach((n,i)=>{n.i=i;n.total=n.size+n.text;n.r=Math.max(2.2,Math.sqrt(n.total)*.42);n.g=F[n.f].g;n.home=n.f;n.vx=n.vy=0;n.out=[];n.in=[]});
+D.edges.forEach(e=>{N[e[0]].out.push(e);N[e[1]].in.push(e)});
+/* ---- the graph of files ---- */
+const FN=F.map((f,i)=>{const own=N.filter(n=>n.f==i);return{i,file:i,name:f.name.split('/').pop(),g:f.g,total:own.reduce((s,n)=>s+n.total,0),home:f.g,x:f.x,y:f.y,vx:0,vy:0,out:[],in:[]}});
+FN.forEach(n=>n.r=Math.max(5,Math.sqrt(n.total)*.3));
+const fe=new Map;D.edges.forEach(([a,b,k,c])=>{const x=N[a].f,y=N[b].f;if(x!=y){const q=x+'>'+y,o=fe.get(q)||[x,y,'call',0,[]];o[3]+=c;fe.set(q,o)}});
+const FE=[...fe.values()];FE.forEach(e=>{FN[e[0]].out.push(e);FN[e[1]].in.push(e)});
+const V={fn:{N,E:D.edges,H:F.map(()=>({}))},file:{N:FN,E:FE,H:G.map(()=>({}))}};
+for(const k in V)V[k].L=links(V[k].N,V[k].E);
+V.file.L.forEach(l=>{l.len=60+l.s.r+l.t.r});
+let level='fn',view=V.fn,sel=null,hov=null,local=0,off=new Set,only=null,alpha=0;
+const cv=$('c'),cx=cv.getContext('2d');let W=1,Hh=1,dpr=1,cam={x:0,y:0,k:1},goal=null,raf=0;
+const hidden=n=>off.has(n.g)||(only&&!only.has(n));
+/* ---- drawing ---- */
+const mix=new Map;let fade=0;
+function near(n){const s=new Set([n]);n.out.forEach(e=>s.add(view.N[e[1]]));n.in.forEach(e=>s.add(view.N[e[0]]));return s}
+let focus=null,focusSet=null,last=null;
+function setFocus(){const n=hov||sel;if(n!=focus){if(n){last=n;focusSet=near(n)}focus=n;kick()}}
+function draw(){
+ cx.setTransform(dpr,0,0,dpr,0,0);cx.fillStyle='#1a1a1c';cx.fillRect(0,0,W,Hh);
+ const X=n=>(n.x-cam.x)*cam.k+W/2,Y=n=>(n.y-cam.y)*cam.k+Hh/2,S=focusSet,f=fade,n0=last;
+ const base=(level=='fn'?.24:.34)*Math.min(1,.55+cam.k*.5);
+ cx.lineWidth=Math.max(.6,Math.min(1.4,cam.k*.9));cx.strokeStyle='#9a9aa6';cx.globalAlpha=base*(1-f*.8);cx.beginPath();
+ for(const l of view.L){if(hidden(l.s)||hidden(l.t))continue;const a=X(l.s),b=Y(l.s),c=X(l.t),d=Y(l.t);
+  if(Math.max(a,c)<0||Math.min(a,c)>W||Math.max(b,d)<0||Math.min(b,d)>Hh)continue;cx.moveTo(a,b);cx.lineTo(c,d)}
+ cx.stroke();
+ if(f>0&&n0)for(const l of view.L){if((l.s!=n0&&l.t!=n0)||hidden(l.s)||hidden(l.t))continue;
+  const o=l.s==n0,a=X(l.s),b=Y(l.s),c=X(l.t),d=Y(l.t),q=Math.hypot(c-a,d-b)||1,ux=(c-a)/q,uy=(d-b)/q,e=rad(l.t)+2,h=7;
+  cx.globalAlpha=f*.9;cx.strokeStyle=cx.fillStyle=o?'#b49cff':'#e8e8ee';cx.lineWidth=1.3;
+  cx.beginPath();cx.moveTo(a,b);cx.lineTo(c-ux*e,d-uy*e);cx.stroke();
+  if(q>e+12){const px=c-ux*e,py=d-uy*e;cx.beginPath();cx.moveTo(px,py);cx.lineTo(px-ux*h-uy*h*.45,py-uy*h+ux*h*.45);cx.lineTo(px-ux*h+uy*h*.45,py-uy*h-ux*h*.45);cx.fill()}}
+ for(const n of view.N){if(hidden(n))continue;const x=X(n),y=Y(n),r=rad(n);if(x<-r||x>W+r||y<-r||y>Hh+r)continue;
+  cx.globalAlpha=S&&f&&!S.has(n)?1-f*.82:1;cx.fillStyle=G[n.g].c;cx.beginPath();
+  if(n.kind=='table'){const s=r*.9;cx.roundRect(x-s,y-s,s*2,s*2,Math.min(3,s*.4))}else cx.arc(x,y,r,0,7);cx.fill();
+  if(n==sel){cx.globalAlpha=1;cx.strokeStyle='#fff';cx.lineWidth=2;cx.stroke()}}
+ /* names: the big ones first, no two on one place */
+ const took=[],put=(n,must)=>{const r=rad(n),x=X(n),y=Y(n)+r+13;if(x<-60||x>W+60||y<-10||y>Hh+20)return;
+  const w=cx.measureText(n.name).width/2+3;if(!must&&took.some(t=>Math.abs(t[0]-x)<t[2]+w&&Math.abs(t[1]-y)<15))return;took.push([x,y,w]);
+  cx.fillText(n.name,x,y)};
+ cx.textAlign='center';cx.font='500 13px Inter,system-ui,sans-serif';cx.lineJoin='round';
+ if(f>0&&S){cx.globalAlpha=f;cx.fillStyle='#fff';put(n0,1);cx.fillStyle='#dcdce2';[...S].filter(n=>n!=n0&&!hidden(n)).sort((a,b)=>b.total-a.total).slice(0,44).forEach(n=>put(n))}
+ cx.fillStyle='#d4d4da';const dim=1-f*.85;
+ for(const n of order()){if(hidden(n)||(S&&f&&S.has(n)))continue;const v=Math.min(1,(rad(n)-(level=='fn'?7:5))/4);if(v<.3)break;cx.globalAlpha=v*dim;put(n)}
+ cx.globalAlpha=1}
+const rad=n=>n.r*Math.pow(cam.k,.82);
+const sorted={};const order=()=>sorted[level]||(sorted[level]=[...view.N].sort((a,b)=>b.total-a.total));
+function kick(){if(!raf)raf=requestAnimationFrame(tick)}
+function tick(){raf=0;let more=false;
+ if(alpha>.012){step(view.N,view.L,alpha,view.H);alpha*=.975;more=true}
+ const want=focus?1:0;if(fade!=want){fade+=(want-fade)*.28;if(Math.abs(want-fade)<.02)fade=want;more=true;if(!fade)focusSet=null}
+ if(goal){for(const k of['x','y','k'])cam[k]+=(goal[k]-cam[k])*(calm?1:.18);if(Math.abs(goal.k-cam.k)<.002&&Math.hypot(goal.x-cam.x,goal.y-cam.y)*cam.k<.6){cam={...goal};goal=null}more=true}
+ draw();if(more)kick()}
+function box(list){let a=1e9,b=1e9,c=-1e9,d=-1e9;for(const n of list){a=Math.min(a,n.x-n.r);b=Math.min(b,n.y-n.r);c=Math.max(c,n.x+n.r);d=Math.max(d,n.y+n.r)}return[a,b,c,d]}
+function fit(list,now){list=(list||view.N).filter(n=>!hidden(n));if(!list.length)return;const[a,b,c,d]=box(list),wide=W-(sel&&!phone()?345:0),hi=Hh-(sel&&phone()?Hh*.46:0);
+ const k=Math.min(3,Math.max(.12,Math.min((wide-50)/(c-a+20),(hi-120)/(d-b+20))));
+ goal={k,x:(a+c)/2+(W-wide)/2/k,y:(b+d)/2-(sel&&phone()?-(Hh-hi)/2/k:20/k)};if(now||calm){cam=goal;goal=null}kick()}
+new ResizeObserver(()=>{const r=cv.getBoundingClientRect(),first=W==1;W=r.width||1;Hh=r.height||1;dpr=Math.min(2,devicePixelRatio||1);cv.width=W*dpr;cv.height=Hh*dpr;if(first&&W>1)fit(null,1);draw()}).observe(cv);
+/* ---- pointer ---- */
+const at=(px,py)=>{let best=null,bd=1e9;for(const n of view.N){if(hidden(n))continue;const d=Math.hypot((n.x-cam.x)*cam.k+W/2-px,(n.y-cam.y)*cam.k+Hh/2-py)-rad(n);if(d<bd){bd=d;best=n}}return bd<7?best:null};
+const pts=new Map;let grab=null,moved=0,pinch=0;const loc=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+function zoomAt(px,py,m){goal=null;const k=Math.min(8,Math.max(.1,cam.k*m)),wx=(px-W/2)/cam.k+cam.x,wy=(py-Hh/2)/cam.k+cam.y;cam.k=k;cam.x=wx-(px-W/2)/k;cam.y=wy-(py-Hh/2)/k;kick()}
+cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);const p=loc(e);pts.set(e.pointerId,p);goal=null;moved=0;grab=pts.size==1?at(...p):null;pinch=0;cv.classList.add('drag')});
+cv.addEventListener('pointermove',e=>{const p=loc(e),o=pts.get(e.pointerId);
+ if(!o){const n=at(...p);if(n!=hov){hov=n;cv.classList.toggle('over',!!n);setFocus()}tip(n,p);return}
+ pts.set(e.pointerId,p);
+ if(pts.size==2){const[a,b]=[...pts.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pinch)zoomAt((a[0]+b[0])/2,(a[1]+b[1])/2,d/pinch);pinch=d;moved=9;return}
+ const dx=p[0]-o[0],dy=p[1]-o[1];moved+=Math.abs(dx)+Math.abs(dy);if(moved<5)return;tip();
+ if(grab){grab.fx=(p[0]-W/2)/cam.k+cam.x;grab.fy=(p[1]-Hh/2)/cam.k+cam.y;alpha=Math.max(alpha,.3)}else{cam.x-=dx/cam.k;cam.y-=dy/cam.k}kick()});
+const up=e=>{if(!pts.has(e.pointerId))return;pts.delete(e.pointerId);if(!pts.size){cv.classList.remove('drag');if(moved<5&&e.type=='pointerup')pick(grab);if(grab){grab.fx=null;grab=null}}pinch=0};
+cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+cv.addEventListener('pointerleave',()=>{hov=null;tip();setFocus()});
+cv.addEventListener('wheel',e=>{e.preventDefault();zoomAt(...loc(e),Math.exp(-e.deltaY*(e.ctrlKey?.012:.0022)))},{passive:false});
+function tip(n,p){const t=$('tip');if(!n||phone()){t.style.opacity=0;return}t.innerHTML=`${esc(n.name)}<small>${esc(title(n))} · ${kb(n.total)}</small>`;t.style.opacity=1;
+ t.style.left=Math.min(W-t.offsetWidth-8,p[0]+14)+'px';t.style.top=Math.min(Hh-t.offsetHeight-8,p[1]+14)+'px'}
+const title=n=>n.file!=null?G[n.g].name:n.kind=='command'?'команда консоли':n.kind=='table'?'таблица, '+F[n.f].name:F[n.f].name;
+/* ---- picking ---- */
+function pick(n,go){sel=n||null;if(!sel&&only){only=null;local=0}document.body.classList.toggle('sel',!!sel);
+ if(n&&local){grow();}info();mark();setFocus();if(n&&go)local?fit([...only]):center(n);kick()}
+function center(n){const k=Math.max(cam.k,1.5);goal={k,x:n.x+(phone()?0:172/k),y:n.y+(phone()?Hh*.2/k:0)};if(calm){cam=goal;goal=null}kick()}
+function grow(){let s=new Set([sel]);for(let i=0;i<local;i++)for(const n of[...s])if(i==0||n.out.length+n.in.length<60)for(const m of near(n))s.add(m);only=s}
+const row=(n,at,c)=>`<button class="r" data-n="${n.i}"><i class="dot" style="background:${G[n.g].c}"></i><span>${esc(n.name)}</span><small>${c||kb(n.total)}</small>${at&&at.length?`<small class="at">${esc(at.slice(0,4).join(', '))}${at.length>4?' и ещё '+(at.length-4):''}</small>`:''}</button>`;
+const many=(t,list,cut=12)=>list.length?`<h3>${t}</h3>`+list.slice(0,cut).join('')+(list.length>cut?`<details><summary class="lnk" style="padding:6px">ещё ${list.length-cut}</summary>${list.slice(cut).join('')}</details>`:''):'';
+function info(){const b=$('info'),n=sel;b.hidden=!n;if(!n)return;b.scrollTop=0;
+ const by=(a,b)=>b[0].total-a[0].total,isf=n.file!=null,all=isf?FN:N;let h=`<button class="x" id="close" aria-label="Закрыть">×</button><h2>${esc(n.name)}</h2>`;
+ const kids=isf?0:n.out.filter(e=>e[2]=='inside').reduce((s,e)=>s+N[e[1]].total,0),full=n.total+kids,p=100*full/D.image,pc=(p<.1?'меньше 0,1':p.toFixed(1).replace('.',','))+' %';
+ if(isf){const f=F[n.i];h+=`<div class="where">${esc(G[n.g].name)}</div><p class="what">${esc(f.what)}</p>`;
+  const own=N.filter(m=>m.f==n.i).sort((a,b)=>b.total-a.total);
+  h+=`<div class="nums"><div><b>${kb(n.total)}</b>${pc} прошивки</div><div><b>${own.length}</b>частей внутри</div></div>`;
+  h+=many('Самое крупное внутри',own.map(m=>row(m)),8);
+ }else{
+  h+=`<div class="where">${esc(G[n.g].name)} · ${esc(F[n.f].name)}${n.line?':'+n.line:''}</div><p class="what">${esc(n.what||(n.kind=='command'?'Команда консоли.':'Небольшая вспомогательная часть: '+F[n.f].what[0].toLowerCase()+F[n.f].what.slice(1)))}</p>`;
+  h+=`<div class="nums"><div><b>${kb(full)}</b>${pc} прошивки${kids?`, без крупных частей ${kb(n.total)}`:''}${n.text?`, тексты ${kb(n.text)}`:''}</div>`+(n.keep>full?`<div><b>${kb(n.keep)}</b>вместе с тем, что нужно только ей</div>`:'')+'</div>'}
+ h+=`<div class="act"><button id="loc" aria-pressed="${!!local}">Только её связи</button>${local?`<button id="more">Соседи: ${local} ${local==1?'шаг':'шага'}</button>`:''}</div>`;
+ const K=(e,j)=>[all[e[j]],e];
+ const inn=n.in.map(e=>K(e,0)).sort(by),out=n.out.map(e=>K(e,1)).sort(by),line=([m,e])=>row(m,e[4],e[3]>1&&isf?plural(e[3],'связь','связи','связей'):'');
+ if(isf){h+=many('Кто им пользуется',inn.map(line))+many('Чем пользуется сам',out.map(line))}
+ else{const k=(l,...t)=>l.filter(x=>t.includes(x[1][2]));
+  h+=many('Часть функции',k(inn,'inside').map(line))+many('Кто вызывает и где',k(inn,'call').map(line))+many(n.kind=='table'?'Кто читает таблицу':'Кто берёт её адрес',k(inn,'table','address').map(line))
+   +many('Кого вызывает и где',k(out,'call').map(line))+many('Крупные части внутри',k(out,'inside').map(line))+many('Какие таблицы читает',k(out,'table').map(line))+many('Чей адрес хранит',k(out,'address').map(line));
+  if(n.inside.length)h+='<h3>Встроено прямо в код</h3><p class="plain">'+n.inside.map(x=>`${esc(x[0])} <span>${x[1]} б</span>`).join(', ')+'</p>';
+  if(n.ram.length)h+='<h3>Переменные в ОЗУ</h3><p class="plain">'+n.ram.slice(0,14).map(x=>`${esc(x[0])} <span>${kb(x[1])}</span>`).join(', ')+(n.ram.length>14?` <span>и ещё ${n.ram.length-14}</span>`:'')+'</p>'}
+ b.innerHTML=h}
+$('info').addEventListener('click',e=>{const r=e.target.closest('[data-n]');if(e.target.closest('#close')){pick(null)}
+ else if(e.target.closest('#loc')){local=local?0:1;if(local){grow();fit([...only])}else only=null;info();kick()}
+ else if(e.target.closest('#more')){local=local%3+1;grow();info();fit([...only])}
+ else if(r)goto(+r.dataset.n,sel.file!=null&&!r.closest('details')&&isOwn(r)?'fn':level)});
+const isOwn=r=>{let p=r;while(p=p.previousElementSibling)if(p.tagName=='H3')return p.textContent.startsWith('Самое');return false};
+function setLevel(l){if(l!=level){level=l;view=V[l];sel=hov=focus=focusSet=last=null;fade=0;only=null;local=0;alpha=0;document.body.classList.remove('sel');info();fit(null,1)}
+ for(const b of $('level').children)b.setAttribute('aria-pressed',b.dataset.l==level)}
+function goto(i,l='fn'){setLevel(l);const n=view.N[i];if(off.delete(n.g))chips();if(phone())tab('graph');pick(n,1)}
+$('level').addEventListener('click',e=>{if(e.target.dataset.l)setLevel(e.target.dataset.l)});
+$('zi').onclick=()=>zoomAt(W/2,Hh/2,1.4);$('zo').onclick=()=>zoomAt(W/2,Hh/2,1/1.4);$('zf').onclick=()=>fit();
+addEventListener('keydown',e=>{if(e.key=='Escape'){$('hits').hidden=true;pick(null)}else if(e.key=='/'&&e.target!=$('q')){e.preventDefault();$('q').focus()}});
+/* ---- search ---- */
+let hit=0,found=[];
+function search(){const q=$('q').value.trim().toLowerCase(),h=$('hits');found=!q?[]:N.map(n=>[n.name.toLowerCase()==q?0:n.name.toLowerCase().startsWith(q)?1:n.name.toLowerCase().includes(q)?2:(n.what||'').toLowerCase().includes(q)?3:9,n]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||b[1].total-a[1].total).slice(0,12).map(x=>x[1]);
+ hit=0;h.hidden=!q;h.innerHTML=found.map((n,i)=>`<button class="${i?'':'on'}" data-n="${n.i}"><i class="dot" style="background:${G[n.g].c}"></i>${esc(n.name)}<small>${kb(n.total)}</small></button>`).join('')||'<div style="padding:8px;color:var(--dim)">Ничего не нашлось</div>'}
+$('q').addEventListener('input',search);
+$('q').addEventListener('keydown',e=>{if(e.key=='Enter'&&found[hit]){$('hits').hidden=true;goto(found[hit].i)}else if(e.key=='ArrowDown'||e.key=='ArrowUp'){e.preventDefault();hit=(hit+(e.key=='ArrowDown'?1:-1)+found.length)%Math.max(1,found.length);[...$('hits').children].forEach((b,i)=>b.classList.toggle('on',i==hit))}});
+$('hits').addEventListener('click',e=>{const b=e.target.closest('[data-n]');if(b){$('hits').hidden=true;goto(+b.dataset.n)}});
+cv.addEventListener('pointerdown',()=>$('hits').hidden=true);
+/* ---- tree ---- */
+const sums=G.map((g,i)=>N.filter(n=>n.g==i).reduce((s,n)=>s+n.total,0)),open=new Set(['g'+sums.indexOf(Math.max(...sums))]);
+const line=(lv,key,name,size,max,col,has,extra='')=>`<button class="row l${lv}${extra}" data-k="${key}"${has?` aria-expanded="${open.has(key)}"`:''}><span class="tw">${has?'▶':''}</span><span>${esc(name)}</span><em><i style="width:${Math.max(2,100*size/max)}%;background:${col}"></i></em><small>${kb(size)}</small></button>`;
+function tree(){let h='';const mg=Math.max(...sums);
+ for(const g of G.map((_,i)=>i).sort((a,b)=>sums[b]-sums[a])){h+=line(0,'g'+g,G[g].name,sums[g],mg,G[g].c,1);if(!open.has('g'+g))continue;
+  for(const f of FN.filter(f=>f.g==g).sort((a,b)=>b.total-a.total)){h+=line(1,'f'+f.i,F[f.i].name,f.total,mg,G[g].c,1);if(!open.has('f'+f.i))continue;
+   const own=N.filter(n=>n.f==f.i),kids=new Map;own.forEach(n=>{const p=n.of!=null?n.of:-1;kids.has(p)||kids.set(p,[]);kids.get(p).push(n)});
+   const full=n=>n.total+(kids.get(n.i)||[]).reduce((s,m)=>s+m.total,0);
+   for(const n of(kids.get(-1)||[]).sort((a,b)=>full(b)-full(a))){const k=kids.get(n.i);h+=line(2,'n'+n.i,n.name,full(n),mg,G[g].c,!!k,sel==n?' sel':'');
+    if(k&&open.has('n'+n.i))h+=k.sort((a,b)=>b.total-a.total).map(m=>line(3,'n'+m.i,m.name,m.total,mg,G[g].c,0,sel==m?' sel':'')).join('')}}}
+ h+=`<button class="row l0" disabled><span></span><span>Выравнивание, общие тексты</span><em></em><small>${kb(D.rest)}</small></button>`;$('tree').innerHTML=h}
+function mark(){for(const r of $('tree').querySelectorAll('.sel'))r.classList.remove('sel');if(sel&&sel.file==null){const want=['g'+sel.g,'f'+sel.f].concat(sel.of!=null?['n'+sel.of]:[]);if(want.some(k=>!open.has(k))){want.forEach(k=>open.add(k));tree()}const r=$('tree').querySelector(`[data-k="n${sel.i}"]`);if(r){r.classList.add('sel');r.scrollIntoView({block:'nearest'})}}}
+$('tree').addEventListener('click',e=>{const r=e.target.closest('[data-k]');if(!r)return;const k=r.dataset.k,i=+k.slice(1),y=$('tree').scrollTop;
+ if(r.hasAttribute('aria-expanded')){open.has(k)?open.delete(k):open.add(k);tree();$('tree').scrollTop=y}
+ if(k[0]=='n'&&!(phone()&&r.hasAttribute('aria-expanded')))goto(i);$('tree').querySelector(`[data-k="${k}"]`)?.focus({preventScroll:true})});
+/* ---- head, tabs, ideas ---- */
+$('sum').innerHTML=`Занято <b>${num(D.image)}</b> из ${num(D.limit)} байт, свободно ${num(D.limit-D.image)}`;
+$('bar').innerHTML=G.map((g,i)=>`<i style="flex:${sums[i]};background:${g.c}" title="${esc(g.name)}: ${kb(sums[i])}"></i>`).join('');
+function chips(){$('chips').innerHTML=G.map((g,i)=>`<button data-g="${i}" class="${off.has(i)?'off':''}" aria-pressed="${!off.has(i)}"><i class="dot" style="background:${g.c}"></i>${esc(g.name)}</button>`).join('');[...$('bar').children].forEach((b,i)=>b.style.opacity=off.has(i)?.25:1)}
+$('chips').addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;const g=+b.dataset.g;off.has(g)?off.delete(g):off.add(g);chips();kick()});
+const top=Math.max(...D.ideas.flatMap(s=>s.list.map(x=>Math.abs(x.n||0))));
+$('ideas').innerHTML=D.ideas.map(s=>`<h2>${esc(s.name)}</h2><p>${esc(s.what)}</p>`+s.list.map(x=>`<div class="idea"><div><strong>${esc(x.t)}</strong><b>${esc(x.show)}</b></div>${x.n>0?`<u style="width:${Math.max(2,100*x.n/top)}%;background:${s.c}"></u>`:''}<p>${esc(x.d)}${x.node!=null?` <a data-n="${x.node}" role="button" tabindex="0">Показать на графе</a>`:''}</p></div>`).join('')).join('');
+$('ideas').addEventListener('click',e=>{if(e.target.dataset.n)goto(+e.target.dataset.n)});
+$('ideas').addEventListener('keydown',e=>{if(e.key=='Enter'&&e.target.dataset.n)goto(+e.target.dataset.n)});
+function tab(t){document.body.classList.toggle('g',t=='graph');for(const k of['graph','tree','ideas'])$('tab'+k).setAttribute('aria-selected',k==t);if(t!='graph'){$('tree').hidden=t!='tree';$('ideas').hidden=t!='ideas'}}
+for(const k of['graph','tree','ideas'])$('tab'+k).onclick=()=>tab(k);
+chips();tree();setLevel('fn');tab(phone()?'graph':location.hash=='#ideas'?'ideas':'tree');
+document.fonts?.ready.then(()=>kick());
+}
+</script></body></html>

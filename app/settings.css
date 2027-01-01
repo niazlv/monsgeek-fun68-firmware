@@ -1,0 +1,162 @@
+/* keytrace module "settings" */
+#view-settings [hidden] { display: none !important; }
+.st-grid { display: grid; grid-template-columns: 1.65fr 1fr; gap: 16px; align-items: start; }
+
+/* the keycaps: legend on top; bottom left the press point and under it the release point (↑) or the rapid trigger
+ * steps (↓ ↑), each on its own short line; the badges in a column on the right, under the Russian legend */
+.st-tags { position: absolute; right: 3px; top: 20px; display: flex; flex-direction: column; align-items: flex-end; gap: 2px; pointer-events: none; }
+.st-tag { font-style: normal; font-size: 8.5px; font-weight: 650; letter-spacing: 0; padding: 1px 3px; border-radius: 4px; line-height: 1.3; }
+#st-kb .key > span:first-child, #st-kb .key .ru { line-height: 1.15; } /* tight line boxes: three number lines fit under them */
+.st-tag.rt { background: rgba(79, 140, 255, 0.28); color: #a9c6ff; }
+.st-tag.g { background: rgba(62, 207, 142, 0.22); color: #8fe7bf; }
+.st-tag.dks { background: rgba(255, 122, 61, 0.26); color: #ffb08a; }
+.st-tag.ms { background: rgba(200, 160, 255, 0.24); color: #d9c2ff; }
+.st-tag.adv { background: rgba(245, 197, 66, 0.22); color: #f7d774; }
+.hint .st-tag { font-size: 11px; padding: 1px 4px; }
+#st-kb .key { cursor: pointer; }
+#st-kb .key:hover { border-color: #46506a; }
+#st-kb .key.st-sel { box-shadow: 0 0 0 2px #fff, 0 0 16px rgba(255, 255, 255, 0.25); }
+#st-kb .key.st-off { opacity: 0.45; }
+#st-kb .key .num { left: 7px; bottom: 3px; display: flex; flex-direction: column; line-height: 1.0; font-size: 10.5px;
+  color: rgba(255, 255, 255, 0.92); pointer-events: none; white-space: nowrap; }
+#st-kb .key .num b { font-weight: 650; }
+#st-kb .key .num i { font-style: normal; font-size: 8.5px; color: rgba(232, 236, 242, 0.6); letter-spacing: -0.1px; }
+#st-kb .key .num i.rt { color: #a9c6ff; }
+#st-kb .key .num .adv { color: #f7d774; }
+
+.st-head-l { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; min-width: 0; }
+.st-head-l h2 { margin: 0; }
+.st-prof { display: inline-flex; align-items: center; gap: 8px; font: inherit; font-size: 13px; color: var(--text); background: var(--panel2);
+  border: 1px solid var(--line); border-radius: 9px; padding: 3px 10px 3px 3px; cursor: pointer; max-width: 100%; }
+.st-prof:hover { border-color: #39414f; }
+.st-prof-n { width: 22px; height: 22px; border-radius: 6px; background: rgba(79, 140, 255, 0.22); color: #a9c6ff; display: inline-grid;
+  place-items: center; font-weight: 700; font-size: 12px; flex: none; }
+.st-prof b { font-weight: 620; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.st-prof-note { color: var(--muted); font-size: 12px; white-space: nowrap; }
+.st-pp-hint { border-left: 3px solid var(--accent); padding: 6px 10px; background: rgba(79, 140, 255, 0.08); border-radius: 0 8px 8px 0; color: #c9d4e6; }
+.st-pp-hint b { color: var(--text); font-weight: 600; }
+
+.st-save-state { color: var(--muted); font-size: 13px; }
+.st-save-state.bad { color: var(--warm); }
+.st-body.st-disabled { opacity: 0.35; pointer-events: none; filter: saturate(0.4); }
+.st-cols { display: grid; grid-template-columns: 150px 1fr; gap: 22px; }
+.st-travel svg { width: 140px; height: 330px; display: block; }
+.st-last { color: var(--muted); font-size: 12.5px; margin-top: 6px; }
+.st-last b { color: var(--text); }
+.st-shaft { fill: #11151c; stroke: #2b3241; }
+.st-pressed { fill: rgba(79, 140, 255, 0.12); }
+.st-cont { fill: rgba(79, 140, 255, 0.06); stroke: rgba(79, 140, 255, 0.35); stroke-dasharray: 3 3; }
+.st-tick { stroke: #3a4357; }
+.st-tickt { fill: #66708a; font-size: 9.5px; font-family: ui-monospace, Menlo, monospace; }
+.st-act { stroke: var(--accent); stroke-width: 2.5; }
+.st-actt { fill: #a9c6ff; font-size: 11px; font-weight: 650; }
+.st-rel { stroke: var(--accent); stroke-opacity: 0.6; stroke-width: 1.5; stroke-dasharray: 3 3; }
+.st-relt { fill: #7fa3e6; font-size: 10px; font-weight: 600; }
+.st-dz { fill: rgba(255, 255, 255, 0.06); }
+.st-up { stroke: var(--good); stroke-width: 3; marker-end: none; }
+.st-down { stroke: var(--accent); stroke-width: 3; }
+.st-mid { fill: #fff; }
+.st-dksl { stroke: var(--warm); stroke-width: 2.5; stroke-dasharray: 5 3; }
+.st-dkst { fill: #ffb08a; font-size: 11px; font-weight: 650; }
+.st-dk-zone { fill: rgba(245, 197, 66, 0.08); }
+.st-dkl { stroke: #f5c542; stroke-width: 2.5; stroke-dasharray: 5 3; }
+.st-dkt { fill: #f7d774; font-size: 10.5px; font-weight: 650; }
+.st-peak { fill: #fff; stroke: #0e1014; stroke-width: 2; }
+.st-at { fill: var(--accent); stroke: #0e1014; stroke-width: 1.5; }
+.st-cap { fill: #66708a; font-size: 10px; text-anchor: middle; }
+.st-form { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.st-sec { background: var(--panel2); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.st-sec .hint { margin: 8px 0 0; }
+.st-sec.st-dim > :not(.st-dim-note) { opacity: 0.45; }
+.st-dim-note { display: none; }
+.st-sec.st-dim .st-dim-note { display: block; color: #f7d774; }
+.st-sec.st-locked .seg { opacity: 0.4; pointer-events: none; }
+.st-warn { color: var(--warm) !important; }
+.st-warn:empty { display: none; }
+.st-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 2px 0; }
+.st-row + .st-row { margin-top: 8px; }
+.st-lbl { min-width: 128px; color: var(--muted); font-size: 13px; }
+.st-slider { display: grid; grid-template-columns: 128px 1fr 74px; align-items: center; gap: 12px; margin: 10px 0 2px; font-size: 13px; color: var(--muted); }
+.st-slider b { color: var(--text); font-variant-numeric: tabular-nums; text-align: right; font-weight: 600; }
+.st-slider input[type=range] { width: 100%; accent-color: var(--accent); }
+#st-dk-box .st-slider input[type=range] { accent-color: #f5c542; }
+#st-game .st-slider { grid-template-columns: 140px 1fr 70px; }
+#st-game .st-lbl { min-width: 60px; }
+#g-socd button { padding: 6px 9px; }
+select { font: inherit; font-size: 13px; color: var(--text); background: #11151c; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; }
+.st-switch { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); cursor: pointer; user-select: none; }
+.st-switch input { display: none; }
+.st-switch span { width: 34px; height: 20px; border-radius: 10px; background: #2a3140; position: relative; transition: background 0.15s; flex: none; }
+.st-switch span::after { content: ""; position: absolute; left: 3px; top: 3px; width: 14px; height: 14px; border-radius: 50%; background: #cfd6e3; transition: transform 0.15s; }
+.st-switch input:checked + span { background: var(--accent); }
+.st-switch input:checked + span::after { transform: translateX(14px); background: #fff; }
+@media (max-width: 1100px) { .st-grid { grid-template-columns: 1fr; } }
+
+/* DKS: one row per code; points 1..4 are dots (tap there), the bars between them hold the code */
+.dk-grid { margin-top: 12px; display: flex; flex-direction: column; gap: 6px; }
+.dk-row { display: grid; grid-template-columns: minmax(110px, 140px) 1fr 22px; gap: 10px; align-items: center; }
+.dk-row select { width: 100%; min-width: 0; padding: 5px 8px; }
+.dk-track { display: grid; grid-template-columns: 22px 1fr 22px 1fr 22px 1fr 22px; align-items: center; height: 28px; }
+.dk-head .dk-track { height: auto; }
+.dk-h { font-size: 12px; color: var(--muted); }
+.dk-pl { justify-self: center; display: flex; flex-direction: column; align-items: center; font-size: 10.5px; color: var(--muted);
+  white-space: nowrap; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.dk-pl b { color: var(--text); font-size: 12px; font-weight: 650; }
+.dk-dot { width: 18px; height: 18px; border-radius: 50%; border: 2px solid #46506a; background: #11151c; padding: 0; cursor: pointer;
+  justify-self: center; position: relative; z-index: 1; transition: background 0.12s, border-color 0.12s, box-shadow 0.12s; }
+.dk-dot:hover { border-color: #f5c542; }
+.dk-dot.on { background: #f5c542; border-color: #f5c542; box-shadow: 0 0 10px rgba(245, 197, 66, 0.45); }
+.dk-bar { height: 8px; border: 0; border-radius: 4px; background: #2a3140; padding: 0; margin: 0 -3px; cursor: pointer; position: relative;
+  transition: background 0.12s; }
+.dk-bar::before { content: ""; position: absolute; left: 0; right: 0; top: -9px; bottom: -9px; } /* a bigger target than 8 px */
+.dk-bar:hover { background: #3a4357; }
+.dk-bar.on { background: #f5c542; }
+.dk-bar.on:hover { background: #ffd666; }
+.dk-empty .dk-track { opacity: 0.55; }
+.dk-del { border: 0; background: none; color: var(--muted); font-size: 18px; line-height: 1; cursor: pointer; padding: 0; }
+.dk-del:hover { color: var(--bad); }
+.dk-add { align-self: flex-start; font: inherit; font-size: 12.5px; color: #f7d774; background: none; border: 1px dashed rgba(245, 197, 66, 0.45);
+  border-radius: 8px; padding: 4px 12px; cursor: pointer; margin-top: 2px; }
+.dk-add:hover { background: rgba(245, 197, 66, 0.08); }
+
+.st-live { margin-top: 18px; background: var(--panel2); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.st-live-head { display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap; margin-bottom: 8px; }
+.st-live-v { color: var(--muted); font-size: 13px; }
+.st-live-v b { color: var(--text); font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; margin-right: 3px; }
+.st-live-state { font-size: 12.5px; padding: 3px 9px; border-radius: 6px; background: #2a3140; color: var(--muted); }
+.st-live-state.on { background: var(--accent); color: #fff; }
+.st-live-hint { margin: 0 0 0 auto; }
+#lv-chart { width: 100%; height: 130px; display: block; }
+.st-dks-out { display: flex; gap: 6px 18px; flex-wrap: wrap; align-items: baseline; margin-top: 8px; font-size: 13px; color: var(--muted); }
+.st-dks-out b { color: #f7d774; font-weight: 650; }
+.st-dks-out .hint { margin: 0 0 0 auto; font-size: 12px; }
+.st-live-fill { fill: rgba(232, 236, 242, 0.14); }
+.st-live-fill.on { fill: rgba(79, 140, 255, 0.35); }
+.st-live-line { stroke: #e8ecf2; stroke-width: 2.5; }
+.st-live-line.on { stroke: #fff; }
+
+/* three badges do not fit in the column of a 56 px keycap: that key shows coloured dots (the title still says what) */
+.st-tags.st-many { gap: 3px; right: 5px; top: 22px; }
+#st-kb .st-many .st-tag { font-size: 0; width: 6px; height: 6px; padding: 0; border-radius: 50%; }
+#st-kb .st-many .st-tag.rt { background: #4f8cff; }
+#st-kb .st-many .st-tag.g { background: #3ecf8e; }
+#st-kb .st-many .st-tag.dks { background: #ff7a3d; }
+#st-kb .st-many .st-tag.ms { background: #c8a0ff; }
+#st-kb .st-many .st-tag.adv { background: #f5c542; }
+@media (max-width: 1179px) { /* keycaps under ~62 px: dots on every key */
+  .st-tags { gap: 3px; right: 5px; top: 22px; }
+  #st-kb .st-tag { font-size: 0; width: 6px; height: 6px; padding: 0; border-radius: 50%; }
+  #st-kb .st-tag.rt { background: #4f8cff; }
+  #st-kb .st-tag.g { background: #3ecf8e; }
+  #st-kb .st-tag.dks { background: #ff7a3d; }
+  #st-kb .st-tag.ms { background: #c8a0ff; }
+  #st-kb .st-tag.adv { background: #f5c542; }
+}
+@media (max-width: 980px) { /* small keycaps: the numbers shrink too; rapid trigger steps only on hover (the key's title) */
+  .st-tags, .st-tags.st-many { top: 19px; right: 4px; gap: 2px; }
+  #st-kb .st-tag { width: 5px; height: 5px; }
+  #st-kb .key .num .st-step, #st-kb .key .num .st-pfx { display: none; }
+  #st-kb .key .num { left: 5px; bottom: 2px; font-size: 9px; line-height: 1.04; }
+  #st-kb .key .num i { font-size: 8px; }
+  .dk-row { grid-template-columns: minmax(96px, 120px) 1fr 20px; gap: 8px; }
+}

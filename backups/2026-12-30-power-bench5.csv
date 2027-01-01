@@ -1,0 +1,10 @@
+config,window,mW,mA_at_5V,seconds,scans_per_s,pc14,what,time
+nousb-halt-led,1,433.2,86.6,60,10137,1,"no USB + white LEDs: halt, core 216 MHz in WFI",17:01:24
+nousb-halt-led,2,434.5,86.9,60,10137,1,"no USB + white LEDs: halt, core 216 MHz in WFI",17:02:24
+nousb-sleep216-led,1,435.5,87.1,60,10142,1,"no USB + white LEDs: sleep, core 216 MHz",17:04:24
+nousb-sleep216-led,2,432.5,86.5,60,10142,1,"no USB + white LEDs: sleep, core 216 MHz",17:05:25
+nousb-sleep216-led,3,432.3,86.5,60,10142,1,"no USB + white LEDs: sleep, core 216 MHz",17:06:25
+nousb-sleep8-led,1,321.4,64.3,60,10145,1,"no USB + white LEDs: sleep, core 8 MHz HICK, PLL off",17:08:24
+nousb-sleep8-led,2,318.4,63.7,60,10145,1,"no USB + white LEDs: sleep, core 8 MHz HICK, PLL off",17:09:25
+nousb-sleep8,1,40.3,8.1,60,10137,1,"no USB: sleep 8 MHz, LEDs off (raw, floor?)",17:11:24
+nousb-sleep8,2,39.2,7.8,60,10137,1,"no USB: sleep 8 MHz, LEDs off (raw, floor?)",17:12:24

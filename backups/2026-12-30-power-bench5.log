@@ -1,0 +1,17 @@
+17:01:24  nousb-halt-led window 1:   433.2 mW    86.6 mA  (scans/s 10137, PC14 1)
+17:02:24  nousb-halt-led window 2:   434.5 mW    86.9 mA  (scans/s 10137, PC14 1)
+17:04:24  nousb-sleep216-led window 1:   435.5 mW    87.1 mA  (scans/s 10142, PC14 1)
+17:05:25  nousb-sleep216-led window 2:   432.5 mW    86.5 mA  (scans/s 10142, PC14 1)
+17:06:25  nousb-sleep216-led window 3:   432.3 mW    86.5 mA  (scans/s 10142, PC14 1)
+17:08:24  nousb-sleep8-led window 1:   321.4 mW    64.3 mA  (scans/s 10145, PC14 1)
+17:09:25  nousb-sleep8-led window 2:   318.4 mW    63.7 mA  (scans/s 10145, PC14 1)
+17:11:24  nousb-sleep8 window 1:    40.3 mW     8.1 mA  (scans/s 10137, PC14 1)
+17:12:24  nousb-sleep8 window 2:    39.2 mW     7.8 mA  (scans/s 10137, PC14 1)
+
+saved backups/2026-12-30-power-bench5.csv
+
+mean per config:
+  nousb-halt-led   433.9 mW    86.8 mA   no USB + white LEDs: halt, core 216 MHz in WFI
+  nousb-sleep216-led   433.4 mW    86.7 mA   no USB + white LEDs: sleep, core 216 MHz
+  nousb-sleep8-led   319.9 mW    64.0 mA   no USB + white LEDs: sleep, core 8 MHz HICK, PLL off
+  nousb-sleep8    39.8 mW     8.0 mA   no USB: sleep 8 MHz, LEDs off (raw, floor?)

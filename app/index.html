@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>keytrace · FUN68</title>
+  <meta name="theme-color" content="#0e1014">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="settings.css">
+  <link rel="stylesheet" href="flash.css">
+  <link rel="stylesheet" href="owner.css">
+  <link rel="stylesheet" href="scope.css">
+  <link rel="stylesheet" href="soft.css">
+  <link rel="stylesheet" href="profiles.css">
+  <link rel="stylesheet" href="light.css">
+  <link rel="stylesheet" href="tester.css">
+  <link rel="stylesheet" href="fnkeys.css">
+  <link rel="stylesheet" href="modes.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="icon.svg" alt="" width="28" height="28">
+      <div>
+        <div class="name">keytrace</div>
+        <div class="sub">FUN68 · своя прошивка</div>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-view="stats" role="tab">Статистика</button>
+      <button class="tab" data-view="trainer" role="tab">Тренажёр</button>
+    </nav>
+    <div class="conn">
+      <span id="status" class="status off">не подключена</span>
+      <div class="conn-btns">
+        <button id="connect" class="btn primary" title="Web Serial: консоль по USB">Кабель</button>
+        <button id="connect-bt" class="btn" title="WebHID: по Bluetooth (и по кабелю через HID)">Bluetooth</button>
+        <button id="connect-24" class="btn" title="WebHID: через свисток 2.4 ГГц (клавиатура на нём — Fn+Y)">2.4 ГГц</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="view-stats" class="view active">
+      <div class="cards" id="cards"></div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Тепловая карта</h2>
+          <div class="seg" id="heat-mode">
+            <button data-mode="presses" class="on">Нажатия</button>
+            <button data-mode="bottom">В упор</button>
+            <button data-mode="errors">Ошибки</button>
+            <button data-mode="depth">Глубина</button>
+          </div>
+        </div>
+        <div class="kb" id="kb-stats"></div>
+        <div class="legend" id="legend"></div>
+      </div>
+
+      <div class="grid2">
+        <div class="panel">
+          <h2>Стёр → напечатал</h2>
+          <p class="hint">Одна клавиша стёрта Backspace и сразу набрана другая: что хотел и что вышло.</p>
+          <ol class="pairs" id="pairs"></ol>
+        </div>
+        <div class="panel">
+          <h2>Куда уходит сила</h2>
+          <p class="hint">Работа над пружинами: F = 25 гс + 7,5 гс/мм · x. Клавиша срабатывает на 2 мм — всё глубже уже дожим.</p>
+          <div class="bar"><div id="bar-needed"></div><div id="bar-over"></div></div>
+          <div class="bar-legend"><span class="sw need"></span>до срабатывания <b id="j-needed">—</b><span class="sw over"></span>дожим <b id="j-over">—</b></div>
+          <div class="actions">
+            <button id="refresh" class="btn">Обновить</button>
+            <button id="reset" class="btn ghost">Сбросить статистику</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-trainer" class="view">
+      <div class="panel trainer">
+        <div class="panel-head">
+          <h2>Быстрый набор</h2>
+          <div class="controls">
+            <div class="seg" id="tr-lang">
+              <button data-lang="ru" class="on">Русский</button>
+              <button data-lang="en">English</button>
+            </div>
+            <div class="seg" id="tr-len">
+              <button data-n="15">15 слов</button>
+              <button data-n="30" class="on">30</button>
+              <button data-n="60">60</button>
+            </div>
+            <button id="tr-start" class="btn primary">Начать</button>
+          </div>
+        </div>
+        <div class="tr-live">
+          <div><span class="big" id="tr-wpm">0</span><span class="unit">слов/мин</span></div>
+          <div><span class="big" id="tr-acc">100</span><span class="unit">% точность</span></div>
+          <div><span class="big" id="tr-time">0,0</span><span class="unit">с</span></div>
+          <div><span class="big" id="tr-bottom">—</span><span class="unit">% в упор</span></div>
+        </div>
+        <div class="text" id="tr-text" tabindex="0">Нажми «Начать», потом просто печатай. Следующая клавиша загорится на самой клавиатуре.</div>
+        <div id="tr-hint" class="tr-hint"></div>
+        <div class="kb small" id="kb-trainer"></div>
+        <div id="tr-result" class="tr-result"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    Web Serial: Chrome или Edge, страница с <code>localhost</code>. Прошивка: <code>fun68-firmware</code>, пример 08.
+  </footer>
+
+  <script src="words.js"></script>
+  <script src="app.js"></script>
+  <script src="settings.js"></script>
+  <script src="profiles.js"></script>
+  <script src="light.js"></script>
+  <script src="fnkeys.js"></script>
+  <script src="modes.js"></script>
+  <script src="tester.js"></script>
+  <script src="soft.js"></script>
+  <script src="owner.js"></script>
+  <script src="scope.js"></script>
+  <script src="flash.js"></script>
+</body>
+</html>

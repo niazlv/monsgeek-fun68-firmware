@@ -1,0 +1,10 @@
+{
+  "name": "keytrace — FUN68",
+  "short_name": "keytrace",
+  "description": "Статистика набора и тренажёр быстрой печати для FUN68 со своей прошивкой",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0e1014",
+  "theme_color": "#0e1014",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

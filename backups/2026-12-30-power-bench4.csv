@@ -1,0 +1,22 @@
+config,window,mW,mA_at_5V,seconds,scans_per_s,pc14,what,time
+nousb-perf,1,399.9,80.0,60,10052,1,"no USB: performance, LEDs on (mode key)",16:18:45
+nousb-perf,2,402.4,80.5,60,10052,1,"no USB: performance, LEDs on (mode key)",16:19:45
+nousb-eco,1,191.3,38.3,60,10060,1,"no USB: economy, LEDs on (mode key)",16:21:45
+nousb-eco,2,195.9,39.2,60,10060,1,"no USB: economy, LEDs on (mode key)",16:22:45
+nousb-eco500,1,172.8,34.6,60,964,1,"no USB: economy at 500 Hz, LEDs on (mode key)",16:24:45
+nousb-eco500,2,167.0,33.4,60,964,1,"no USB: economy at 500 Hz, LEDs on (mode key)",16:25:45
+nousb-eco500,3,182.1,36.4,60,964,1,"no USB: economy at 500 Hz, LEDs on (mode key)",16:26:45
+nousb-eco250,1,153.1,30.6,60,430,1,"no USB: economy at 250 Hz, LEDs on (mode key)",16:28:45
+nousb-eco250,2,153.2,30.6,60,430,1,"no USB: economy at 250 Hz, LEDs on (mode key)",16:29:45
+nousb-sleep,1,153.2,30.6,60,250,1,"no USB: sleep (LEDs off, 50 Hz)",16:31:45
+nousb-sleep,2,153.2,30.6,60,250,1,"no USB: sleep (LEDs off, 50 Hz)",16:32:45
+nousb-halt,1,153.2,30.6,60,50,1,"no USB: floor (no scanning, LEDs off)",16:35:45
+nousb-halt,2,153.1,30.6,60,50,1,"no USB: floor (no scanning, LEDs off)",16:36:45
+nousb-spin,1,246.0,49.2,60,10009,1,"no USB: core busy, no scanning, LEDs off (CPU share)",16:38:45
+nousb-spin,2,246.0,49.2,60,10009,1,"no USB: core busy, no scanning, LEDs off (CPU share)",16:39:45
+nousb-eco-bt,1,196.9,39.4,60,10033,1,no USB: economy + Bluetooth 2 connected,16:42:45
+nousb-eco-bt,2,194.4,38.9,60,10033,1,no USB: economy + Bluetooth 2 connected,16:43:46
+nousb-perf-bt,1,400.4,80.1,60,10022,1,no USB: performance + Bluetooth 2 connected,16:45:45
+nousb-perf-bt,2,398.8,79.8,60,10022,1,no USB: performance + Bluetooth 2 connected,16:46:45
+perf-again,1,516.4,103.3,60,10046,1,performance again: drift check,16:48:45
+perf-again,2,506.7,101.3,60,10046,1,performance again: drift check,16:49:45

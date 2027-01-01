@@ -1,0 +1,14 @@
+[serial_term] /dev/cu.usbmodemF68_00014
+
+FUN68 serial echo. Type, Enter runs a command (help).
+fun68> iap
+going to the vendor bootloader (3151:502A)...
+fun68> Traceback (most recent call last):
+  File "tools/serial_term.py", line 79, in <module>
+    main()
+  File "tools/serial_term.py", line 67, in main
+    pump(fd, 0.7)
+  File "tools/serial_term.py", line 45, in pump
+    data = os.read(fd, 4096)
+           ^^^^^^^^^^^^^^^^^
+OSError: [Errno 6] Device not configured

@@ -1,0 +1,28 @@
+15:21:31  perf         window 1:   523.5 mW   104.7 mA  (scans/s 10993, PC14 1)
+15:22:31  perf         window 2:   525.0 mW   105.0 mA  (scans/s 10993, PC14 1)
+15:24:31  eco          window 1:   321.2 mW    64.2 mA  (scans/s 9455, PC14 1)
+15:25:31  eco          window 2:   334.0 mW    66.8 mA  (scans/s 9455, PC14 1)
+15:27:31  perf-ledoff  window 1:   522.5 mW   104.5 mA  (scans/s 1000, PC14 1)
+15:28:31  perf-ledoff  window 2:   520.1 mW   104.0 mA  (scans/s 1000, PC14 1)
+15:30:31  eco-ledoff   window 1:   297.1 mW    59.4 mA  (scans/s 11077, PC14 1)
+15:31:31  eco-ledoff   window 2:   293.6 mW    58.7 mA  (scans/s 11077, PC14 1)
+15:33:31  sleep        window 1:   264.1 mW    52.8 mA  (scans/s 1000, PC14 1)
+15:34:31  sleep        window 2:   263.1 mW    52.6 mA  (scans/s 1000, PC14 1)
+15:36:31  halt         window 1:   263.1 mW    52.6 mA  (scans/s 50, PC14 1)
+15:37:31  halt         window 2:   264.6 mW    52.9 mA  (scans/s 50, PC14 1)
+15:39:31  eco-bt       window 1:   302.4 mW    60.5 mA  (scans/s 8, PC14 1)
+15:40:31  eco-bt       window 2:   312.0 mW    62.4 mA  (scans/s 8, PC14 1)
+15:42:31  perf-again   window 1:   526.6 mW   105.3 mA  (scans/s 1000, PC14 1)
+15:43:31  perf-again   window 2:   526.7 mW   105.3 mA  (scans/s 1000, PC14 1)
+
+saved backups/2026-12-30-power-bench.csv
+
+mean per config:
+  perf           524.2 mW   104.8 mA   performance: back-to-back scans, LEDs on (mode key lit)
+  eco            327.6 mW    65.5 mA   economy: 1 kHz scans, WFI, LEDs on
+  perf-ledoff    521.3 mW   104.3 mA   performance, LED supply off
+  eco-ledoff     295.4 mW    59.1 mA   economy, LED supply off
+  sleep          263.6 mW    52.7 mA   sleep: LEDs off, 50 Hz scans, WFI
+  halt           263.9 mW    52.8 mA   floor: no scanning, LEDs off, WFI (radio off: USB mode)
+  eco-bt         307.2 mW    61.4 mA   economy + Bluetooth 2 connected (radio on)
+  perf-again     526.7 mW   105.3 mA   performance again: drift check

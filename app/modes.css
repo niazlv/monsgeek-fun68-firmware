@@ -1,0 +1,28 @@
+/* keytrace module "modes" — вкладка «Режимы» */
+.md-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+.md-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 16px; }
+.md-card { margin: 0; display: flex; flex-direction: column; gap: 6px; transition: border-color 0.2s; }
+.md-card:first-child { grid-column: 1 / -1; }
+.md-card.on { border-color: color-mix(in srgb, var(--accent) 60%, var(--line)); }
+.md-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.md-card h2 { font-size: 18px; margin: 0; }
+.md-lead { margin: 0; font-size: 15px; line-height: 1.5; max-width: 760px; }
+.md-opts { display: grid; gap: 10px; margin-top: 10px; }
+.md-opts:empty { display: none; }
+.md-opt { display: grid; gap: 7px; font-size: 13px; color: var(--muted); justify-items: start; }
+.md-opt b { color: var(--text); font-variant-numeric: tabular-nums; }
+.md-opt input[type=range] { width: 100%; accent-color: var(--accent); margin: 0; }
+.md-opt .seg { flex-wrap: wrap; }
+.md-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.md-row:empty { display: none; }
+.md-row .fk-small { margin: 0; flex: 1 1 320px; }
+.md-row a.btn { text-decoration: none; }
+.md-inline { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; color: var(--muted); flex-wrap: wrap; }
+.md-stat { margin: auto 0 0; padding-top: 8px; font-size: 13px; color: var(--good); min-height: 1.45em; }
+.md-mute:not([hidden]) { display: flex; align-items: center; justify-content: space-between; gap: 12px 16px; flex-wrap: wrap; border-color: var(--warm); }
+.md-mute p { margin: 0; }
+.md-tip { margin: 0; }
+#md-sync.bad { color: var(--bad); }
+#md-try { width: 100%; box-sizing: border-box; margin-top: 10px; padding: 10px 12px; font: inherit; line-height: 1.5; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; resize: vertical; }
+#md-try:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+@media (max-width: 820px) { .md-list { grid-template-columns: minmax(0, 1fr); } }

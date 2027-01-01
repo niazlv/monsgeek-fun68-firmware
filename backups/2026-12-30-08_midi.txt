@@ -1,0 +1,103 @@
+source: FUN68 custom firmware
+244.850 s  note on  60  velocity 2
+245.480 s  note off 60
+245.987 s  note on  60  velocity 5
+246.528 s  note off 60
+246.980 s  note on  62  velocity 4
+247.340 s  note off 62
+247.662 s  note on  62  velocity 6
+247.880 s  note off 62
+250.822 s  note on  64  velocity 8
+251.440 s  note off 64
+252.269 s  note on  64  velocity 1
+252.939 s  note off 64
+253.952 s  note on  65  velocity 1
+254.455 s  note off 65
+254.988 s  note on  65  velocity 2
+255.210 s  note off 65
+256.188 s  note on  67  velocity 1
+256.697 s  note off 67
+257.728 s  note on  69  velocity 2
+258.145 s  note off 69
+258.874 s  note on  71  velocity 3
+259.315 s  note off 71
+262.706 s  note on  60  velocity 16
+262.861 s  note off 60
+262.995 s  note on  62  velocity 22
+263.143 s  note off 62
+263.264 s  note on  71  velocity 34
+263.375 s  note off 71
+263.411 s  note on  64  velocity 24
+263.536 s  note off 64
+263.593 s  note on  67  velocity 22
+263.698 s  note off 67
+263.788 s  note on  65  velocity 21
+263.911 s  note off 65
+263.958 s  note on  65  velocity 31
+264.062 s  note off 65
+264.098 s  note on  64  velocity 16
+264.102 s  note on  62  velocity 19
+264.206 s  note on  60  velocity 12
+264.256 s  note off 64
+264.314 s  note off 62
+264.329 s  note off 60
+264.377 s  note on  71  velocity 15
+264.394 s  note on  69  velocity 14
+264.459 s  note off 69
+264.470 s  note off 71
+264.595 s  note on  62  velocity 17
+264.770 s  note off 62
+265.258 s  note on  64  velocity 14
+265.279 s  note on  60  velocity 19
+265.282 s  note on  62  velocity 19
+265.291 s  note on  71  velocity 15
+265.317 s  note on  69  velocity 15
+265.330 s  note on  67  velocity 11
+265.821 s  note off 67
+265.822 s  note off 69
+265.828 s  note off 62
+265.829 s  note off 64
+265.831 s  note off 71
+265.837 s  note off 60
+266.281 s  note on  65  velocity 30
+266.720 s  note on  67  velocity 31
+267.422 s  note off 67
+267.436 s  note off 65
+267.988 s  note on  64  velocity 42
+268.021 s  note on  69  velocity 29
+268.624 s  note off 64
+268.646 s  note off 69
+269.431 s  note on  60  velocity 33
+269.687 s  note on  71  velocity 33
+270.392 s  note off 71
+270.840 s  note on  64  velocity 39
+270.947 s  note off 60
+271.173 s  note on  62  velocity 33
+271.304 s  note off 64
+271.416 s  note on  64  velocity 27
+271.446 s  note off 62
+271.515 s  note off 64
+271.561 s  note on  62  velocity 31
+271.668 s  note off 62
+271.675 s  note on  65  velocity 38
+271.759 s  note off 65
+271.827 s  note on  64  velocity 33
+271.918 s  note off 64
+272.105 s  note on  65  velocity 28
+272.217 s  note off 65
+272.267 s  note on  69  velocity 25
+272.349 s  note off 69
+272.416 s  note on  64  velocity 19
+272.423 s  note on  65  velocity 14
+272.502 s  note off 65
+272.509 s  note off 64
+272.574 s  note on  67  velocity 37
+272.577 s  note on  65  velocity 27
+272.628 s  note on  62  velocity 39
+272.631 s  note off 65
+272.635 s  note off 67
+272.729 s  note off 62
+272.773 s  note on  65  velocity 44
+272.776 s  note on  67  velocity 29
+272.808 s  note off 67
+272.821 s  note off 65

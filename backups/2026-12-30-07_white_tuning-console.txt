@@ -1,0 +1,528 @@
+[serial_term] /dev/cu.usbmodemF68_00014
+
+FUN68 RGB (example 07). Fn+L mode, Fn+Up/Down brightness. Typing works as in 06.
+mode: white, brightness 128
+white balance: R 100% G 40% B 35%
+in white: Fn+Q/A green up/down, Fn+W/S blue up/down
+rest noise 45 (white, brightness 128, LED load 51% of stock max)
+rest noise 61 (white, brightness 128, LED load 51% of stock max)
+rest noise 62 (white, brightness 128, LED load 51% of stock max)
+rest noise 59 (white, brightness 128, LED load 51% of stock max)
+rest noise 63 (white, brightness 128, LED load 51% of stock max)
+rest noise 63 (white, brightness 128, LED load 51% of stock max)
+rest noise 64 (white, brightness 128, LED load 51% of stock max)
+rest noise 60 (white, brightness 128, LED load 51% of stock max)
+rest noise 59 (white, brightness 128, LED load 51% of stock max)
+rest noise 63 (white, brightness 128, LED load 51% of stock max)
+rest noise 59 (white, brightness 128, LED load 51% of stock max)
+rest noise 62 (white, brightness 128, LED load 51% of stock max)
+rest noise 63 (white, brightness 128, LED load 51% of stock max)
+rest noise 60 (white, brightness 128, LED load 51% of stock max)
+rest noise 59 (white, brightness 128, LED load 51% of stock max)
+rest noise 60 (white, brightness 128, LED load 51% of stock max)
+rest noise 61 (white, brightness 128, LED load 51% of stock max)
+rest noise 63 (white, brightness 128, LED load 51% of stock max)
+rest noise 60 (white, brightness 128, LED load 51% of stock max)
+DOWN Fn
+DOWN Up
+mode: white, brightness 144
+rest noise 65 (white, brightness 144, LED load 58% of stock max)
+UP   Up
+DOWN Up
+mode: white, brightness 160
+UP   Up
+DOWN Up
+mode: white, brightness 176
+UP   Up
+DOWN Up
+mode: white, brightness 192
+UP   Up
+DOWN Up
+mode: white, brightness 208
+UP   Up
+DOWN Up
+mode: white, brightness 224
+UP   Up
+DOWN Up
+mode: white, brightness 240
+UP   Up
+DOWN Up
+mode: white, brightness 255
+UP   Up
+DOWN Up
+mode: white, brightness 255
+UP   Up
+DOWN Up
+mode: white, brightness 255
+UP   Up
+DOWN Up
+mode: white, brightness 255
+UP   Up
+DOWN Up
+mode: white, brightness 255
+UP   Up
+DOWN Up
+mode: white, brightness 255
+UP   Up
+rest noise 114 (white, brightness 255, LED load 103% of stock max)
+DOWN Up
+mode: white, brightness 255
+UP   Up
+DOWN Up
+mode: white, brightness 255
+UP   Up
+UP   Fn
+rest noise 104 (white, brightness 255, LED load 103% of stock max)
+rest noise 100 (white, brightness 255, LED load 103% of stock max)
+rest noise 104 (white, brightness 255, LED load 103% of stock max)
+rest noise 100 (white, brightness 255, LED load 103% of stock max)
+rest noise 99 (white, brightness 255, LED load 103% of stock max)
+DOWN Fn
+rest noise 98 (white, brightness 255, LED load 103% of stock max)
+rest noise 102 (white, brightness 255, LED load 103% of stock max)
+DOWN Q
+white balance: R 100% G 45% B 35%
+UP   Q
+DOWN Q
+white balance: R 100% G 50% B 35%
+UP   Q
+DOWN Q
+white balance: R 100% G 55% B 35%
+UP   Q
+DOWN Q
+white balance: R 100% G 60% B 35%
+UP   Q
+DOWN Q
+white balance: R 100% G 65% B 35%
+UP   Q
+DOWN Q
+white balance: R 100% G 70% B 35%
+UP   Q
+DOWN Q
+white balance: R 100% G 75% B 35%
+UP   Q
+DOWN Q
+white balance: R 100% G 80% B 35%
+UP   Q
+rest noise 98 (white, brightness 255, LED load 126% of stock max)
+DOWN Q
+white balance: R 100% G 85% B 35%
+UP   Q
+DOWN Q
+white balance: R 100% G 90% B 35%
+UP   Q
+DOWN Q
+white balance: R 100% G 95% B 35%
+UP   Q
+DOWN Q
+white balance: R 100% G 100% B 35%
+UP   Q
+DOWN A
+white balance: R 100% G 95% B 35%
+UP   A
+DOWN A
+white balance: R 100% G 90% B 35%
+UP   A
+DOWN A
+white balance: R 100% G 85% B 35%
+UP   A
+DOWN A
+white balance: R 100% G 80% B 35%
+UP   A
+DOWN A
+white balance: R 100% G 75% B 35%
+UP   A
+DOWN A
+white balance: R 100% G 70% B 35%
+rest noise 99 (white, brightness 255, LED load 120% of stock max)
+UP   A
+DOWN A
+white balance: R 100% G 65% B 35%
+UP   A
+DOWN A
+white balance: R 100% G 60% B 35%
+UP   A
+DOWN A
+white balance: R 100% G 55% B 35%
+UP   A
+DOWN A
+white balance: R 100% G 50% B 35%
+UP   A
+DOWN A
+white balance: R 100% G 45% B 35%
+UP   A
+DOWN A
+white balance: R 100% G 40% B 35%
+UP   A
+DOWN A
+white balance: R 100% G 35% B 35%
+UP   A
+DOWN A
+white balance: R 100% G 30% B 35%
+UP   A
+DOWN A
+white balance: R 100% G 25% B 35%
+rest noise 92 (white, brightness 255, LED load 94% of stock max)
+UP   A
+DOWN Q
+white balance: R 100% G 30% B 35%
+UP   Q
+DOWN Q
+white balance: R 100% G 35% B 35%
+UP   Q
+DOWN Q
+white balance: R 100% G 40% B 35%
+UP   Q
+DOWN Q
+white balance: R 100% G 45% B 35%
+UP   Q
+DOWN Q
+white balance: R 100% G 50% B 35%
+UP   Q
+DOWN A
+white balance: R 100% G 45% B 35%
+rest noise 100 (white, brightness 255, LED load 106% of stock max)
+UP   A
+DOWN A
+white balance: R 100% G 40% B 35%
+UP   A
+DOWN A
+white balance: R 100% G 35% B 35%
+UP   A
+DOWN W
+white balance: R 100% G 35% B 40%
+UP   W
+DOWN W
+white balance: R 100% G 35% B 45%
+UP   W
+DOWN W
+white balance: R 100% G 35% B 50%
+rest noise 101 (white, brightness 255, LED load 109% of stock max)
+UP   W
+DOWN W
+white balance: R 100% G 35% B 55%
+UP   W
+DOWN S
+white balance: R 100% G 35% B 50%
+UP   S
+DOWN S
+white balance: R 100% G 35% B 45%
+UP   S
+DOWN S
+white balance: R 100% G 35% B 40%
+UP   S
+DOWN S
+white balance: R 100% G 35% B 35%
+UP   S
+DOWN S
+white balance: R 100% G 35% B 30%
+UP   S
+DOWN S
+white balance: R 100% G 35% B 25%
+UP   S
+DOWN S
+white balance: R 100% G 35% B 20%
+rest noise 92 (white, brightness 255, LED load 91% of stock max)
+UP   S
+DOWN W
+white balance: R 100% G 35% B 25%
+UP   W
+DOWN W
+white balance: R 100% G 35% B 30%
+UP   W
+DOWN W
+white balance: R 100% G 35% B 35%
+UP   W
+DOWN W
+white balance: R 100% G 35% B 40%
+UP   W
+rest noise 100 (white, brightness 255, LED load 103% of stock max)
+DOWN S
+white balance: R 100% G 35% B 35%
+UP   S
+rest noise 101 (white, brightness 255, LED load 100% of stock max)
+rest noise 100 (white, brightness 255, LED load 100% of stock max)
+DOWN Q
+white balance: R 100% G 40% B 35%
+UP   Q
+DOWN Q
+white balance: R 100% G 45% B 35%
+UP   Q
+DOWN A
+white balance: R 100% G 40% B 35%
+UP   A
+DOWN W
+white balance: R 100% G 40% B 40%
+rest noise 99 (white, brightness 255, LED load 106% of stock max)
+UP   W
+DOWN Q
+white balance: R 100% G 45% B 40%
+UP   Q
+DOWN W
+white balance: R 100% G 45% B 45%
+UP   W
+DOWN W
+white balance: R 100% G 45% B 50%
+UP   W
+rest noise 99 (white, brightness 255, LED load 115% of stock max)
+DOWN Q
+white balance: R 100% G 50% B 50%
+UP   Q
+DOWN Q
+white balance: R 100% G 55% B 50%
+UP   Q
+DOWN W
+white balance: R 100% G 55% B 55%
+UP   W
+DOWN Q
+white balance: R 100% G 60% B 55%
+rest noise 97 (white, brightness 255, LED load 126% of stock max)
+UP   Q
+DOWN Q
+white balance: R 100% G 65% B 55%
+UP   Q
+DOWN Q
+white balance: R 100% G 70% B 55%
+UP   Q
+DOWN A
+white balance: R 100% G 65% B 55%
+UP   A
+DOWN A
+white balance: R 100% G 60% B 55%
+UP   A
+DOWN A
+white balance: R 100% G 55% B 55%
+UP   A
+DOWN A
+white balance: R 100% G 50% B 55%
+UP   A
+DOWN A
+white balance: R 100% G 45% B 55%
+UP   A
+rest noise 100 (white, brightness 255, LED load 117% of stock max)
+DOWN S
+white balance: R 100% G 45% B 50%
+UP   S
+DOWN S
+white balance: R 100% G 45% B 45%
+UP   S
+DOWN S
+white balance: R 100% G 45% B 40%
+UP   S
+DOWN S
+white balance: R 100% G 45% B 35%
+UP   S
+DOWN S
+white balance: R 100% G 45% B 30%
+UP   S
+DOWN S
+white balance: R 100% G 45% B 25%
+UP   S
+rest noise 100 (white, brightness 255, LED load 100% of stock max)
+DOWN W
+white balance: R 100% G 45% B 30%
+UP   W
+DOWN W
+white balance: R 100% G 45% B 35%
+UP   W
+DOWN W
+white balance: R 100% G 45% B 40%
+UP   W
+DOWN Q
+white balance: R 100% G 50% B 40%
+UP   Q
+rest noise 100 (white, brightness 255, LED load 112% of stock max)
+DOWN Q
+white balance: R 100% G 55% B 40%
+UP   Q
+DOWN Q
+white balance: R 100% G 60% B 40%
+UP   Q
+DOWN Q
+white balance: R 100% G 65% B 40%
+UP   Q
+DOWN A
+white balance: R 100% G 60% B 40%
+UP   A
+DOWN A
+white balance: R 100% G 55% B 40%
+UP   A
+DOWN A
+white balance: R 100% G 50% B 40%
+UP   A
+rest noise 98 (white, brightness 255, LED load 112% of stock max)
+DOWN A
+white balance: R 100% G 45% B 40%
+UP   A
+DOWN A
+white balance: R 100% G 40% B 40%
+UP   A
+DOWN A
+white balance: R 100% G 35% B 40%
+UP   A
+DOWN Q
+white balance: R 100% G 40% B 40%
+UP   Q
+DOWN W
+white balance: R 100% G 40% B 45%
+UP   W
+rest noise 97 (white, brightness 255, LED load 109% of stock max)
+DOWN W
+white balance: R 100% G 40% B 50%
+UP   W
+DOWN W
+white balance: R 100% G 40% B 55%
+UP   W
+DOWN S
+white balance: R 100% G 40% B 50%
+UP   S
+DOWN S
+white balance: R 100% G 40% B 45%
+UP   S
+DOWN S
+white balance: R 100% G 40% B 40%
+UP   S
+DOWN S
+white balance: R 100% G 40% B 35%
+UP   S
+rest noise 101 (white, brightness 255, LED load 103% of stock max)
+DOWN S
+white balance: R 100% G 40% B 30%
+UP   S
+DOWN W
+white balance: R 100% G 40% B 35%
+UP   W
+DOWN W
+white balance: R 100% G 40% B 40%
+UP   W
+rest noise 100 (white, brightness 255, LED load 106% of stock max)
+DOWN Q
+white balance: R 100% G 45% B 40%
+UP   Q
+DOWN Q
+white balance: R 100% G 50% B 40%
+rest noise 98 (white, brightness 255, LED load 112% of stock max)
+UP   Q
+DOWN A
+white balance: R 100% G 45% B 40%
+UP   A
+DOWN S
+white balance: R 100% G 45% B 35%
+UP   S
+rest noise 98 (white, brightness 255, LED load 106% of stock max)
+DOWN W
+white balance: R 100% G 45% B 40%
+UP   W
+rest noise 100 (white, brightness 255, LED load 109% of stock max)
+DOWN Q
+white balance: R 100% G 50% B 40%
+UP   Q
+DOWN A
+white balance: R 100% G 45% B 40%
+UP   A
+DOWN S
+white balance: R 100% G 45% B 35%
+UP   S
+rest noise 100 (white, brightness 255, LED load 106% of stock max)
+DOWN S
+white balance: R 100% G 45% B 30%
+UP   S
+DOWN S
+white balance: R 100% G 45% B 25%
+UP   S
+DOWN S
+white balance: R 100% G 45% B 20%
+UP   S
+DOWN W
+white balance: R 100% G 45% B 25%
+UP   W
+DOWN W
+white balance: R 100% G 45% B 30%
+UP   W
+DOWN W
+white balance: R 100% G 45% B 35%
+UP   W
+DOWN W
+white balance: R 100% G 45% B 40%
+rest noise 99 (white, brightness 255, LED load 109% of stock max)
+UP   W
+DOWN W
+white balance: R 100% G 45% B 45%
+UP   W
+DOWN S
+white balance: R 100% G 45% B 40%
+UP   S
+DOWN S
+white balance: R 100% G 45% B 35%
+rest noise 101 (white, brightness 255, LED load 106% of stock max)
+UP   S
+DOWN W
+white balance: R 100% G 45% B 40%
+UP   W
+DOWN Q
+white balance: R 100% G 50% B 40%
+UP   Q
+rest noise 100 (white, brightness 255, LED load 112% of stock max)
+DOWN A
+white balance: R 100% G 45% B 40%
+UP   A
+DOWN A
+white balance: R 100% G 40% B 40%
+UP   A
+DOWN Q
+white balance: R 100% G 45% B 40%
+UP   Q
+rest noise 98 (white, brightness 255, LED load 109% of stock max)
+DOWN A
+white balance: R 100% G 40% B 40%
+UP   A
+DOWN A
+white balance: R 100% G 35% B 40%
+UP   A
+DOWN Q
+white balance: R 100% G 40% B 40%
+UP   Q
+rest noise 99 (white, brightness 255, LED load 106% of stock max)
+UP   Fn
+rest noise 102 (white, brightness 255, LED load 106% of stock max)
+rest noise 99 (white, brightness 255, LED load 106% of stock max)
+rest noise 102 (white, brightness 255, LED load 106% of stock max)
+rest noise 101 (white, brightness 255, LED load 106% of stock max)
+rest noise 101 (white, brightness 255, LED load 106% of stock max)
+rest noise 98 (white, brightness 255, LED load 106% of stock max)
+rest noise 101 (white, brightness 255, LED load 106% of stock max)
+rest noise 100 (white, brightness 255, LED load 106% of stock max)
+rest noise 101 (white, brightness 255, LED load 106% of stock max)
+rest noise 101 (white, brightness 255, LED load 106% of stock max)
+rest noise 100 (white, brightness 255, LED load 106% of stock max)
+rest noise 100 (white, brightness 255, LED load 106% of stock max)
+rest noise 99 (white, brightness 255, LED load 106% of stock max)
+rest noise 99 (white, brightness 255, LED load 106% of stock max)
+rest noise 98 (white, brightness 255, LED load 106% of stock max)
+rest noise 101 (white, brightness 255, LED load 106% of stock max)
+rest noise 99 (white, brightness 255, LED load 106% of stock max)
+rest noise 100 (white, brightness 255, LED load 106% of stock max)
+rest noise 100 (white, brightness 255, LED load 106% of stock max)
+rest noise 100 (white, brightness 255, LED load 106% of stock max)
+rest noise 98 (white, brightness 255, LED load 106% of stock max)
+rest noise 98 (white, brightness 255, LED load 106% of stock max)
+rest noise 99 (white, brightness 255, LED load 106% of stock max)
+rest noise 100 (white, brightness 255, LED load 106% of stock max)
+rest noise 98 (white, brightness 255, LED load 106% of stock max)
+rest noise 100 (white, brightness 255, LED load 106% of stock max)
+rest noise 99 (white, brightness 255, LED load 106% of stock max)
+rest noise 99 (white, brightness 255, LED load 106% of stock max)
+rest noise 100 (white, brightness 255, LED load 106% of stock max)
+rest noise 98 (white, brightness 255, LED load 106% of stock max)
+rest noise 103 (white, brightness 255, LED load 106% of stock max)
+rest noise 100 (white, brightness 255, LED load 106% of stock max)
+rest noise 100 (white, brightness 255, LED load 106% of stock max)
+rest noise 100 (white, brightness 255, LED load 106% of stock max)
+rest noise 99 (white, brightness 255, LED load 106% of stock max)
+rest noise 98 (white, brightness 255, LED load 106% of stock max)
+rest noise 100 (white, brightness 255, LED load 106% of stock max)
+rest noise 100 (white, brightness 255, LED load 106% of stock max)
+rest noise 98 (white, brightness 255, LED load 106% of stock max)
+rest noise 100 (white, brightness 255, LED load 106% of stock max)
+
+[serial_term] port closed: the device left the bus

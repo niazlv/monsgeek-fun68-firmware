@@ -1,0 +1,17 @@
+18:13:45  nousb-eco216-500 window 1:   216.0 mW    43.2 mA  (scans/s 9237, PC14 1)
+18:14:45  nousb-eco216-500 window 2:   185.0 mW    37.0 mA  (scans/s 9237, PC14 1)
+18:17:45  nousb-eco8-500 window 1:   135.2 mW    27.0 mA  (scans/s 9273, PC14 1)
+18:18:45  nousb-eco8-500 window 2:   140.4 mW    28.1 mA  (scans/s 9273, PC14 1)
+18:20:45  nousb-eco216-1k window 1:   218.6 mW    43.7 mA  (scans/s 9274, PC14 1)
+18:21:45  nousb-eco216-1k window 2:   214.5 mW    42.9 mA  (scans/s 9274, PC14 1)
+18:23:46  nousb-eco8-1k window 1:   138.3 mW    27.7 mA  (scans/s 9270, PC14 1)
+18:24:45  nousb-eco8-1k window 2:   132.1 mW    26.4 mA  (scans/s 9270, PC14 1)
+18:25:45  nousb-eco8-1k window 3:   133.7 mW    26.7 mA  (scans/s 9270, PC14 1)
+
+saved backups/2026-12-30-power-bench6.csv
+
+mean per config:
+  nousb-eco216-500   200.5 mW    40.1 mA   no USB, LEDs off: economy 500 Hz, 216 MHz
+  nousb-eco8-500   137.8 mW    27.6 mA   no USB, LEDs off: economy 500 Hz, 8 MHz
+  nousb-eco216-1k   216.6 mW    43.3 mA   no USB, LEDs off: economy 1 kHz, 216 MHz
+  nousb-eco8-1k   134.7 mW    26.9 mA   no USB, LEDs off: economy 1 kHz, 8 MHz

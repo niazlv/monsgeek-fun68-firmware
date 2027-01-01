@@ -1,0 +1,26 @@
+app-only image (starts at 0x08005000), padding the bootloader area with 0xFF
+image size: 51844 bytes (0xCA84)
+chip-id @0x5000: b'AT32F405 8KMKB' OK
+vector @0x5200: SP=0x2000FF00 OK  Reset=0x080065E9 OK
+first 0x5000 bytes: all 0xFF
+fits the 70 erased pages (<= 0x23000): OK
+payload: 31364 bytes, 491 chunks, sum=0x002F7F1D
+dev_id 2811 (FB 0A) occurrences in payload: 0
+ENTER   : 7f 55 aa 55 aa 00 00 82
+START   : ba c0 eb 01 84 7a 00
+DATA    : 491 x 64 bytes
+COMPLETE: ba c2 eb 01 1d 7f 2f 00 84 7a 00 00
+app mode, dev_id/version: (2811, 1)
+waiting for bootloader 3151:502A ...
+bootloader appeared 1.27 s after the enter command
+bootloader interfaces:
+   3151:502a page=0xFF01 usage=0x01 iface=0 'USB KEYBOARD BOOT'
+START reply: ab c0 eb 01 00 00 00 00 00 00 00 00
+  chunk 1/491
+  chunk 201/491
+  chunk 401/491
+  chunk 491/491
+COMPLETE reply: ab c2 eb 01 55 1d 7f 2f 00 00 00 00
+bootloader ACK: OK
+waiting for app 3151:5030 ...
+app back, dev_id/version: (2811, 1)

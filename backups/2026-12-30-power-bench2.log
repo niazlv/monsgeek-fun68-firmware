@@ -1,0 +1,16 @@
+15:49:31  perf-white96 window 1:   781.7 mW   156.3 mA  (scans/s 10073, PC14 1)
+15:50:31  perf-white96 window 2:   789.3 mW   157.9 mA  (scans/s 10073, PC14 1)
+15:52:31  perf-white255 window 1:  1137.2 mW   227.4 mA  (scans/s 10104, PC14 1)
+15:53:31  perf-white255 window 2:  1137.7 mW   227.5 mA  (scans/s 10104, PC14 1)
+Traceback (most recent call last):
+  File "tools/power_bench.py", line 194, in <module>
+    main()
+  File "tools/power_bench.py", line 151, in main
+    p2, c2, cur = wait_update(fd, c1)
+                  ^^^^^^^^^^^^^^^^^^^
+  File "tools/power_bench.py", line 101, in wait_update
+    drain(fd, 1.0)
+  File "tools/power_bench.py", line 82, in drain
+    r, _, _ = select.select([fd], [], [], 0.05)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

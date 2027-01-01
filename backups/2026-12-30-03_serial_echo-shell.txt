@@ -1,0 +1,16 @@
+[serial_term] /dev/cu.usbmodemF68_00014
+
+FUN68 serial echo. Type, Enter runs a command (help).
+fun68> help
+help  info  iap  reboot
+fun68> info
+FUN68 custom firmware v0001
+uptime ms:        15617
+healthy:          yes
+failed starts:    0
+last reset flags: 0x14000003
+guard log:        1 entries
+  0xF6800300
+fun68> hello
+unknown command: hello  (try help)
+fun68> 
