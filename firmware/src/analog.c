@@ -2,6 +2,7 @@
 #include "travel_curve.h"
 #include <string.h>
 #include "fw.h"
+#include "keyboard.h"
 #include "keymap_fun68.h"
 #include "cold.h"
 #include "settings.h"
@@ -89,6 +90,7 @@ COLD void analog_init(void)
  * ours = 0.936 x stock with every one of the 68 keys within 0.49 % of that (backups/2026-12-30-stockcal.txt). So a key
  * more than 1 % under the median ratio was pressed at boot; its rest becomes stock x median. */
 static uint8_t rest_fixed_n, rest_healed_n;
+static uint16_t rest_steps_n;
 static int32_t stock_rest[AKEYS], stock_m; /* factory rest per key and the median ours/stock (Q12), from boot */
 static bool mul_dirty = true;
 
@@ -108,16 +110,7 @@ COLD int analog_fix_rest(int32_t rest[SENSOR_GROUPS][SENSOR_CHANNELS])
     }
     if (n < AKEYS / 2)
         return 0;
-    for (int i = 1; i < n; i++) { /* boot only: a plain insertion sort */
-        int32_t x = sorted[i];
-        int j = i - 1;
-        while (j >= 0 && sorted[j] > x) {
-            sorted[j + 1] = sorted[j];
-            j--;
-        }
-        sorted[j + 1] = x;
-    }
-    int32_t m = sorted[n / 2];
+    int32_t m = keyboard_median(sorted, n);
     stock_m = m;
     for (int k = 0; k < AKEYS; k++)
         stock_rest[k] = ratio[k] ? sr[key_c[k] * 6 + key_g[k] + 1] : 0;
@@ -176,6 +169,72 @@ void analog_track_rest(int32_t rest[SENSOR_GROUPS][SENSOR_CHANNELS], const uint1
 int analog_rest_healed(void)
 {
     return rest_healed_n;
+}
+
+/* A supply step goes into the common-mode scale, but each sensor answers it a little in its own way: with the cable in
+ * 75 s after a start on battery (x1.11) a dozen free keys read 0.05..0.13 mm deep, and the depth light showed them in
+ * dim red (01.01). So after the scale has moved by more than 2 % every key takes its rest again: the mean of 512 ticks
+ * in a row, if that is within 1 % of its factory pattern (and no tick further than 2 %, which the noise does not reach).
+ * A key held, or touched deeper than that, waits until it is free. The supply shift here is the median against the
+ * pattern too, never against the last rest levels: there are many steps between two power-ups, and a rounding error that
+ * adds up would walk them all away. Per 1 ms tick. */
+#define RETAKE_TICKS 512u
+void analog_retake_rest(int32_t rest[SENSOR_GROUPS][SENSOR_CHANNELS], const uint16_t frame[SENSOR_GROUPS][SENSOR_CHANNELS],
+                        int32_t scale_q12)
+{
+    static int32_t taken_at = 4096; /* the scale the rest levels belong to; at boot they are the readings themselves */
+    static int32_t sum[AKEYS]; /* of the distances from the pattern */
+    static uint16_t ticks[AKEYS];
+    static uint8_t left; /* keys still to take */
+    if (!stock_m || scale_q12 <= 0)
+        return;
+    int32_t moved = scale_q12 - taken_at;
+    if ((moved < 0 ? -moved : moved) * 50 > taken_at) {
+        taken_at = scale_q12;
+        rest_steps_n++;
+        left = 0;
+        for (int k = 0; k < AKEYS; k++) {
+            ticks[k] = stock_rest[k] ? 0 : RETAKE_TICKS; /* no pattern for a key: its rest stays */
+            left += stock_rest[k] != 0;
+        }
+    }
+    if (!left)
+        return;
+    int32_t r[AKEYS];
+    int n = 0;
+    for (int k = 0; k < AKEYS; k++)
+        if (stock_rest[k])
+            r[n++] = ((int32_t)frame[key_g[k]][key_c[k]] << 14) / stock_rest[k];
+    uint32_t now_m = (uint32_t)keyboard_median(r, n); /* stock_m as it is on this supply, Q14 */
+    if (!now_m)
+        return;
+    for (int k = 0; k < AKEYS; k++) {
+        if (ticks[k] >= RETAKE_TICKS)
+            continue;
+        int g = key_g[k], c = key_c[k];
+        int32_t own = (int32_t)(((uint32_t)frame[g][c] * (uint32_t)stock_m << 6) / now_m); /* as at boot, x16 */
+        int32_t want = (stock_rest[k] * stock_m) >> 8, off = own - want;                    /* x16 */
+        if ((off < 0 ? -off : off) * 50 > want) {
+            ticks[k] = 0;
+            continue;
+        }
+        sum[k] = (ticks[k] ? sum[k] : 0) + off;
+        if (++ticks[k] < RETAKE_TICKS)
+            continue;
+        int32_t mean = sum[k] / (int32_t)RETAKE_TICKS;
+        if ((mean < 0 ? -mean : mean) * 100 > want) {
+            ticks[k] = 0;
+            continue;
+        }
+        rest[g][c] = (want + mean + 8) >> 4;
+        mul_dirty = true;
+        left--;
+    }
+}
+
+int analog_rest_steps(void)
+{
+    return rest_steps_n;
 }
 
 int akey_from_slot(int g, int c)

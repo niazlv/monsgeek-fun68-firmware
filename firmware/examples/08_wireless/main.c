@@ -1197,9 +1197,10 @@ static void cal_command(const char *a)
     }
     cdc_fmt("calibration: %u keys from the stock factory page, %u learned, %u default; full press = %u..%u/1000 of "
             "rest; travel %.2u mm, travel curve: the stock's for Akko Glare; rest levels of %u keys held down at "
-            "power-up taken from the stock pattern, %u raised since (a key read above its rest)\r\nok\r\n",
+            "power-up taken from the stock pattern, %u raised since (a key read above its rest), all taken again after "
+            "%u supply steps\r\nok\r\n",
             n[AKEY_CAL_STOCK], n[AKEY_CAL_LEARNED], n[AKEY_CAL_DEFAULT], lo * 1000u / 65536u, hi * 1000u / 65536u,
-            AKEY_TRAVEL_UM / 10u, analog_rest_fixed(), analog_rest_healed());
+            AKEY_TRAVEL_UM / 10u, analog_rest_fixed(), analog_rest_healed(), analog_rest_steps());
 }
 
 /* ---- oscilloscope and mains hum: started by a command, run from the 1 ms tick, end with "ok" ---- */

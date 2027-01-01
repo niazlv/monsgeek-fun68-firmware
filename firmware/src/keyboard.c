@@ -486,7 +486,7 @@ static int32_t select_kth(int32_t *v, int n, int k)
     return v[k];
 }
 
-static int32_t median(int32_t *v, int n)
+int32_t keyboard_median(int32_t *v, int n)
 {
     return n ? select_kth(v, n, n / 2) : 4096;
 }
@@ -509,9 +509,9 @@ static void common_mode(bool groups)
             grp[k++] = r;
         }
         if (groups) /* per-group medians: only for the supply-step check and the console */
-            group_q12[g] = median(grp, k);
+            group_q12[g] = keyboard_median(grp, k);
     }
-    scale_q12 = median(all, n);
+    scale_q12 = keyboard_median(all, n);
 }
 
 int32_t keyboard_rest(int group, int pos)
@@ -627,8 +627,10 @@ void keyboard_task(void)
     if (jump || fw_millis() != cm_ms) {
         cm_ms = fw_millis();
         common_mode(jump || (++cm_n & 63u) == 0); /* group medians on a jump and every 64 ms for `keys` */
-        if (!jump)
+        if (!jump) {
             analog_track_rest(rest, frame, scale_q12);
+            analog_retake_rest(rest, frame, scale_q12);
+        }
         ref_sum = sum;
         int32_t lo = group_q12[0], hi = group_q12[0];
         for (int g = 1; g < SENSOR_GROUPS; g++) {

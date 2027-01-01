@@ -18,6 +18,7 @@ int keyboard_init(void);          /* sensors, Esc-at-boot check, rest levels. Ca
 void keyboard_set_hook(keyboard_hook hook);
 void keyboard_task(void);         /* scan once, update keys, send HID if changed */
 void keyboard_recalibrate(void);
+int32_t keyboard_median(int32_t *v, int n); /* of n numbers, which it moves around; 4096 for none */
 bool keyboard_is_held(int group, int pos);
 uint8_t keymap_code(int k);              /* what the key types: its remap, else the printed code; 0 for Fn keys */
 #define REMAP_FN 0xFEu                    /* settings.remap value: this key is Fn (any number of keys may be) */

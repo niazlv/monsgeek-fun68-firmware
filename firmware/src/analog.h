@@ -68,5 +68,9 @@ int analog_rest_fixed(void);             /* how many keys were held down at boot
 void analog_track_rest(int32_t rest[SENSOR_GROUPS][SENSOR_CHANNELS], const uint16_t frame[SENSOR_GROUPS][SENSOR_CHANNELS],
                        int32_t scale_q12);
 int analog_rest_healed(void);
+/* per 1 ms tick too: after a supply step (scale moved > 2 %) every free key takes its rest level again */
+void analog_retake_rest(int32_t rest[SENSOR_GROUPS][SENSOR_CHANNELS], const uint16_t frame[SENSOR_GROUPS][SENSOR_CHANNELS],
+                        int32_t scale_q12);
+int analog_rest_steps(void);             /* how many such steps since power-up */
 extern uint16_t analog_curve[AKEY_CURVE_N]; /* frac 0, 1/64 .. 64/64 -> fraction of the depth, Q16; stock Glare curve */
 void analog_curve_changed(void);         /* call after writing analog_curve (identity is skipped per scan) */
