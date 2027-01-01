@@ -15,7 +15,7 @@
   const FXH = { PHASE: 0, FIELD: 1, TIME: 2, HASH: 3, LEVEL: 4, FIELDT: 5, WPM: 6 };
   const FXR = { NONE: 0, GLOW: 1, DARK: 2, RIPPLE: 3, CROSS: 4, SPLASH: 5, DEPTH: 6, HEAT: 7, AUTO: 8, AUDIO: 9,
                 SCREEN: 10, PULSE: 11, FORCE: 12, COLUMN: 13, SPARKS: 14, WAVE: 15, INTERF: 16 }; /* HEAT with width 1: the last minute */
-  const FXV = { HINT: 0x01, ERRORS: 0x02 }; /* look.over: layers over any effect, even with the effect off */
+  const FXV = { HINT: 0x01, ERRORS: 0x02, RAW: 0x04, ALL: 0x07 }; /* look.over: layers over any effect, even with the effect off; no white balance */
   const FXM = { ADD: 0, TOP: 1, ONLY: 2, C2: 0x04, PRESSHUE: 0x08 };
   const FXC = { SOLID: 0, RAINBOW: 1, GRADIENT: 2, PICTURE: 3, PALETTE: 4 };
   const FXP = { FIRE: 0, OCEAN: 1, MATRIX: 2, SUNSET: 3, FOREST: 4, ICE: 5, LAVA: 6, NEON: 7, HEAT: 8, AURORA: 9 };
@@ -294,17 +294,17 @@
     const c = Array.isArray(j.c) ? j.c.map(hexRgb) : [];
     const look = {
       effect: num(j.e, 255, 0), speed: num(j.s, 255, 96), bright: num(j.b, 255, 96), option: num(j.o, 15, 0),
-      cmode: num(j.m, 4, 0), palette: num(j.p, 9, 1), layer: num(j.l, 15, 0), layerFade: num(j.lf, 15, 5),
-      c: [0, 1, 2].map((i) => c[i] || DEFAULT_LOOK.c[i].slice()), over: num(j.v, 3, 0),
+      cmode: num(j.m, 4, 0), palette: num(j.p, 9, 1), layer: num(j.l, 16, 0), layerFade: num(j.lf, 15, 5),
+      c: [0, 1, 2].map((i) => c[i] || DEFAULT_LOOK.c[i].slice()), over: num(j.v, FXV.ALL, 0),
     };
     const u = Array.isArray(j.u) ? j.u.map(hexProg) : [];
     const user = u.length === FX_USERS && u.every(Boolean) ? u : null;
-    return { look, user, on: j.on === 1, hasOver: "v" in j }; /* firmware before the hint / errors layers: no "v" */
+    return { look, user, on: j.on === 1, hasOver: "v" in j, overMask: num(j.vm, 255, 3) }; /* firmware before the hint / errors layers: no "v" */
   }
 
   /* the look -> one `fx ...` line with the fields that differ from prev (all of them without prev); "" = nothing */
   const LOOK_KEYS = [["effect", "e", 255], ["speed", "s", 255], ["bright", "b", 255], ["option", "o", 15], ["cmode", "m", 4],
-                     ["palette", "p", 9], ["layer", "l", 15], ["layerFade", "lf", 15], ["over", "v", 3]];
+                     ["palette", "p", 9], ["layer", "l", 16], ["layerFade", "lf", 15], ["over", "v", FXV.ALL]];
   function lookCmd(next, prev) {
     const parts = [];
     for (const [k, a, max] of LOOK_KEYS) {
@@ -347,7 +347,7 @@
                   " | fx user N HEX16 | fx pic N [LED RRGGBB|fill RRGGBB]";
     m.json = () => JSON.stringify({ e: L.effect, s: L.speed, b: L.bright, o: L.option, m: L.cmode, p: L.palette, l: L.layer,
       lf: L.layerFade, v: L.over, c: L.c.map(rgbHex), u: m.user.map(progHex),
-      on: (L.effect && programOf(L.effect, m.user)) || L.over & (FXV.HINT | FXV.ERRORS) ? 1 : 0 });
+      on: (L.effect && programOf(L.effect, m.user)) || L.over & (FXV.HINT | FXV.ERRORS) ? 1 : 0, vm: FXV.ALL });
     m.exec = (line) => {
       line = String(line).trim();
       if (!/^fx( |$)/.test(line)) return err("commands: ...");
@@ -389,7 +389,7 @@
         if (a.startsWith("lf ")) { key = "layerFade"; max = 15; klen = 2; }
         else {
           key = { e: "effect", s: "speed", b: "bright", o: "option", m: "cmode", p: "palette", l: "layer", v: "over" }[a[0]];
-          max = { o: 15, m: 4, p: 9, l: 15, v: FXV.HINT | FXV.ERRORS }[a[0]] || 255;
+          max = { o: 15, m: 4, p: 9, l: 16, v: FXV.ALL }[a[0]] || 255;
           if (!key) {
             if ((r = /^(\d+)/.exec(a)) && +r[1] <= 255) { L.effect = +r[1]; a = a.slice(r[1].length); continue; }
             return err(USAGE);
@@ -783,6 +783,8 @@
             `<label class="lt-sw" data-sw="${i}"><input type="color" data-sw="${i}"><i></i><span>${t}<small>${s}</small></span></label>`).join("")}</div>
           <div class="lt-quick" id="lt-quick">${QUICK.map((c, i) =>
             `<button class="lt-dot" data-q="${i}" title="${QUICK_RU[i]}" style="background:rgb(${c})"></button>`).join("")}</div>
+          <label class="lt-switch lt-over-row" id="lt-balance"><input type="checkbox" checked><span></span>
+            <div><b>Точные оттенки</b> — белый остаётся белым<small id="lt-balance-note"></small></div></label>
         </div>
         <div class="lt-field" id="lt-pal-box" hidden>
           <div class="lt-lbl"><span>Палитра</span><b id="lt-pal-v"></b></div>
@@ -880,7 +882,7 @@
     picQ: new Map(), picPumping: false, picFail: false, picDraw: true,
     mkN: 0, drafts: defaultUser(),
     lastTouch: -1e9, counts: new Float32Array(FX_LEDS), heat: new Uint8Array(FX_LEDS), heatDirty: true, heatSeeded: false,
-    streaming: false, raf: 0, frameN: 0, lastFrame: 0, savedTimer: 0, noOver: false,
+    streaming: false, raf: 0, frameN: 0, lastFrame: 0, savedTimer: 0, noOver: false, noRaw: false,
   };
   let tabOpen = false, eng = null, engErr = false, model = null;
   const lookBuf = new Uint8Array(20);
@@ -954,6 +956,7 @@
   }
   function adopt(j, force) { /* the keyboard's state -> ours (unless the user is mid-change) */
     st.noOver = j.hasOver === false && !K.demo;
+    st.noRaw = !(j.overMask & FXV.RAW) && !K.demo;
     st.kb = cloneLook(j.look);
     const busy = st.sending || st.sendTimer || performance.now() - st.dirtyAt < 1500;
     if (force || !busy) {
@@ -1336,6 +1339,12 @@
     $("lt-over").classList.toggle("lt-dimbox", st.noOver);
     $("lt-over-note").textContent = st.noOver ? "В прошивке клавиатуры их ещё нет — обнови прошивку." :
       "Работают и с выключенным эффектом.";
+    const bal = $("lt-balance"), balIn = bal.querySelector("input");
+    balIn.checked = !(L.over & FXV.RAW);
+    balIn.disabled = st.noRaw;
+    bal.classList.toggle("lt-dimbox", st.noRaw);
+    $("lt-balance-note").textContent = st.noRaw ? "выключатель появится после обновления прошивки" :
+      balIn.checked ? "без них смеси с красным ярче, но белый голубеет, а жёлтый зеленеет" : "сейчас ярче: белый голубее, жёлтый зеленее";
     $("lt-fade-box").hidden = !L.layer;
     $("lt-fade").value = L.layerFade;
     $("lt-fade-v").textContent = "≈ " + secs(lifeMs(L.layerFade));
@@ -1365,6 +1374,10 @@
   $("lt-speed").addEventListener("input", (ev) => { st.look.speed = +ev.target.value; change(); });
   $("lt-fade").addEventListener("input", (ev) => { st.look.layerFade = +ev.target.value; change(); });
   $("lt-power").addEventListener("change", (ev) => setEffect(ev.target.checked ? st.lastEffect || 1 : 0));
+  $("lt-balance").addEventListener("change", (ev) => {
+    st.look.over = ev.target.checked ? st.look.over & ~FXV.RAW : st.look.over | FXV.RAW;
+    change();
+  });
   $("lt-over").addEventListener("change", (ev) => {
     const v = +ev.target.dataset.v;
     if (!v) return;
@@ -1631,7 +1644,7 @@
   K.onState((s) => {
     if (!s) {
       st.loaded = false;
-      st.noOver = false;
+      st.noOver = st.noRaw = false;
       st.kb = null;
       st.pics = [null, null, null, null, null];
       if (st.streaming) { st.streaming = false; K.streamOff(); }

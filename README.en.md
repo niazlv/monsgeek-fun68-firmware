@@ -12,7 +12,7 @@ Per-key travel, gaming features, lighting, Bluetooth and 2.4 GHz, setup from the
 
 [**Download**](https://github.com/niazlv/monsgeek-fun68-firmware/releases/latest) · [**Open keytrace**](https://niazlv.github.io/monsgeek-fun68-firmware/) · [Install](#install) · [Features](#features) · [Fn keys](#fn-keys) · [**Русский**](README.md)
 
-![Lighting effects: aurora, interference, fire, a wave from key presses, spiral](docs/img/effects.webp)
+![Lighting effects: aurora, interference, fire, a wave from key presses, waves of two keys meeting, spiral](docs/img/effects.webp)
 
 <sub>Not a camera recording. The picture is drawn by the same code that runs in the keyboard, built for the browser.</sub>
 
@@ -64,7 +64,8 @@ Tested on **one** keyboard, with an Apple Silicon Mac.
 
 **Lighting**
 - 52 effects: 24 named after the MonsGeek ones and 28 new. You can build four more yourself.
-- 15 reactions to key presses, which go on top of any effect.
+- 16 reactions to key presses, which go on top of any effect.
+- Waves from key presses add up as on water: two crests shine brighter, a crest and a trough cancel out.
 - Next-letter hint, typing speed as colour, a red flash on a mistake.
 - Everything can be set without a computer: Fn+Enter opens the light menu.
 

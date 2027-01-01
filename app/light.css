@@ -61,6 +61,7 @@
 /* ---- controls ---- */
 .lt-over-row { display: flex; align-items: flex-start; gap: 10px; margin: 2px 0 10px; color: var(--muted); line-height: 1.3; }
 .lt-over-row > span { margin-top: 1px; }
+#lt-balance { margin-top: 14px; }
 .lt-over-row b { color: var(--text); font-weight: 600; }
 .lt-over-row small { display: block; font-size: 11.5px; color: #6f7a8d; margin-top: 2px; }
 .lt-over .lt-small { margin-top: 0; }

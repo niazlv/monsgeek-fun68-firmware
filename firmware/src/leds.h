@@ -15,5 +15,6 @@ const uint8_t *leds_get(int index);   /* what the frame asks of LED index: R, G,
 bool leds_show(void);                 /* start sending the frame; false if the previous one is still going */
 void leds_power(bool on);             /* PB13 */
 uint32_t leds_load_percent(void);     /* last frame vs stock full white, before limiting (>100 = limited) */
+extern bool leds_balanced;           /* leds_wb in use (FXV_RAW in the look switches it off) */
 extern uint16_t leds_wb[3];          /* white balance R, G, B in 1/256 */
 extern uint8_t leds_brightness;       /* 0..255, applied in leds_show, default 48 */

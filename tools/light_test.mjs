@@ -52,6 +52,15 @@ await test("program bytes: fields as fx.h describes them", () => {
   assert.equal(L.hexProg("zz1428145A237D4D"), null);
 });
 
+await test("white balance switch: `v` bit 4, offered only to a firmware that says so in `vm`", () => {
+  const line = (v, vm) => [`{"e":1,"s":96,"b":96,"o":0,"m":0,"p":1,"l":0,"lf":5,"v":${v},"c":["FFFFFF","0078FF","000000"],"u":[],"on":1${vm}}`];
+  const a = L.parseFxJson(line(4, ',"vm":7')), b = L.parseFxJson(line(0, ""));
+  assert.equal(a.look.over, L.FXV.RAW);
+  assert.ok(a.overMask & L.FXV.RAW);
+  assert.ok(!(b.overMask & L.FXV.RAW), "1.0.1 would answer with an error");
+  assert.equal(L.lookCmd({ ...b.look, over: L.FXV.RAW }, b.look), "fx v 4");
+});
+
 await test("fx json: parsed into the look, the user's programs and on", () => {
   const lines = ['{"e":37,"s":96,"b":160,"o":2,"m":4,"p":9,"l":14,"lf":5,"v":3,"c":["FFFFFF","0078FF","000000"],' +
                  '"u":["01081804000300A0","0007100600300000","0100100000135305","0904200C3C000000"],"on":1}'];
@@ -83,7 +92,7 @@ await test("command line: the whole look, only what changed, nothing", () => {
   const big = { effect: 255, speed: 255, bright: 255, option: 99, cmode: 77, palette: 55, layer: 33, layerFade: 22, over: 99,
                 c: [[255, 255, 255], [255, 255, 255], [255, 255, 255]] };
   const line = L.lookCmd(big);
-  assert.equal(line, "fx e 255 s 255 b 255 o 15 m 4 p 9 l 15 lf 15 v 3 c1 FFFFFF c2 FFFFFF c3 FFFFFF", "clamped to light.c's limits");
+  assert.equal(line, "fx e 255 s 255 b 255 o 15 m 4 p 9 l 16 lf 15 v 7 c1 FFFFFF c2 FFFFFF c3 FFFFFF", "clamped to light.c's limits");
   assert.ok(line.length <= 95, "fits the serial console's 96-byte line: " + line.length);
 });
 
@@ -105,8 +114,10 @@ await test("demo model: commands round-trip through the firmware's parser", () =
   assert.equal(L.parseFxJson(m.exec("fx next").lines).look.effect, 64);
   assert.equal(L.parseFxJson(m.exec("fx prev").lines).look.effect, 59);
   assert.equal(m.exec("fx o 16").ok, false);
-  assert.equal(m.exec("fx l 16").ok, false);
-  assert.equal(m.exec("fx v 4").ok, false);
+  assert.equal(m.exec("fx l 16").ok, true); /* 01.01.2027: the app stopped at 15 and lost this layer */
+  assert.equal(m.exec("fx l 17").ok, false);
+  assert.equal(m.exec("fx v 4").ok, true);
+  assert.equal(m.exec("fx v 8").ok, false);
   const off = L.parseFxJson(m.exec("fx e 0 v 1").lines);
   assert.deepEqual([off.look.effect, off.look.over, off.on], [0, 1, true], "the hint alone keeps the light on, like light_on()");
   assert.equal(L.parseFxJson(m.exec("fx v 0").lines).on, false);
@@ -270,6 +281,45 @@ await test("waves: the same reach at any speed (the effect's clock), smooth in t
       }
     assert.ok(add > 10 && cancel > 0, `${e}, D and J: in step the light adds up (${add}), crest on trough it goes out (${cancel})`);
   }
+});
+
+await test("waves: four keys hammered lose no wave and do not flood the keyboard; layer 16 gets across it", async () => {
+  /* 01.01.2027: 8 presses were remembered, the ninth took the place of a wave half way (224 of 255 in one frame), and
+   * with room for all of them 99 % of the keys stood at full light. Layer 16 died 2.7 keys from the key */
+  const x = await engine(), at = x.fx_wasm_out();
+  const run = (slot, look, presses, ms) => {
+    new Uint8Array(x.memory.buffer).set([look[0], 96, 255, 0, 2, 1, look[1], 5, 255, 64, 0, 0, 120, 255, 0, 0, 0, 0, 0, 0], x.fx_wasm_look(slot));
+    const fr = [];
+    for (let t = 1000, i = 0; t < 1000 + ms; t += 16) {
+      for (; i < presses.length && presses[i][0] <= t; i++) x.fx_wasm_press(slot, presses[i][1], t, 180);
+      x.fx_wasm_render(slot, t);
+      fr.push(new Uint8Array(x.memory.buffer).slice(at, at + 204));
+    }
+    return fr;
+  };
+  const top = (v, i) => Math.max(v[3 * i], v[3 * i + 1], v[3 * i + 2]);
+  const hammer = Array.from({ length: 80 }, (_, k) => [1000 + k * 50, [17, 20, 36, 39][k % 4]]);
+  let slot = 0;
+  for (const look of [[51, 0], [51, 16], [58, 0]]) {
+    const fr = run(slot++, look, hammer, 4000);
+    let worst = 0, full = 0, n = 0;
+    for (let f = 60; f < fr.length; f++)
+      for (let i = 0; i < 68; i++) {
+        for (let c = 0; c < 3; c++) worst = Math.max(worst, Math.abs(fr[f][3 * i + c] - fr[f - 1][3 * i + c]));
+        full += top(fr[f], i) > 240;
+        n++;
+      }
+    const swings = Array.from({ length: 68 }, (_, i) => i).filter((i) => {
+      const v = fr.slice(125).map((o) => top(o, i));
+      return Math.max(...v) > 60 && Math.min(...v) < 12;
+    }).length;
+    assert.ok(worst < 110, `${look}: no wave is cut off (${worst} of 255 in a frame)`);
+    assert.ok(full / n < 0.35, `${look}: not an even light (${(100 * full / n).toFixed(0)} % at full)`);
+    /* the short waves of 58 stand in a pattern: between four steady sources some keys stay dark for good */
+    assert.ok(swings >= (look[0] === 58 ? 30 : 55), `${look}: crests and dark lines pass the keys (${swings} of 68)`);
+  }
+  const far = run(slot++, [0 + 41, 16], [[1000, 31]], 3000), none = run(slot++, [41, 0], [[1000, 31]], 3000);
+  assert.ok(far.some((o, f) => Math.abs(top(o, 41) - top(none[f], 41)) > 25), "layer 16 shows 10 keys away from the press");
 });
 
 await test("look.over (byte 17): hint and erased keys over a dark keyboard, typing speed for effect 53, in fx.wasm", async () => {

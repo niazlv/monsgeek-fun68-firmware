@@ -20,8 +20,8 @@ from playwright.async_api import async_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IMG = os.path.join(ROOT, "docs", "img")
 STEP = 80  # ms between the frames
-# effect, frames, what is typed meanwhile
-SHOW = [(37, 34, ""), (57, 30, ""), (38, 28, ""), (51, 36, "keytrace"), (45, 30, "")]
+# effect, frames, what is typed meanwhile; 58 in two colours: crests blue, troughs orange, dark where they cancel
+SHOW = [(37, 34, ""), (57, 30, ""), (38, 28, ""), (51, 36, "keytrace"), (58, 48, "slslslslsl"), (45, 30, "")]
 TABS = {"stats": 1000, "settings": 900, "light": 740, "modes": 900}
 
 
@@ -55,6 +55,12 @@ async def effects(browser):
     shots = []
     for effect, frames, text in SHOW:
         await page.evaluate("e => document.querySelector(`.lt-tile[data-e=\"${e}\"]`).click()", effect)
+        await page.evaluate("""two => {
+            const c = document.querySelector('#lt-sws input[data-sw="0"]');
+            c.value = two ? '#ff4000' : '#ffffff';
+            c.dispatchEvent(new Event('input', { bubbles: true }));
+            document.querySelector(`#lt-mode button[data-m="${two ? 2 : 1}"]`).click();
+        }""", effect == 58)
         await page.evaluate("scrollTo(0, 0)")
         await page.clock.run_for(900)
         for i in range(frames):

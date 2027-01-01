@@ -34,8 +34,12 @@ static uint32_t last_load; /* percent of the stock maximum, before limiting */
 
 /* White balance, x/256 per channel (R, G, B). The stock ratio (FUN_08007220: red x1/120, green and blue x1/140,
  * i.e. G and B at 86% of R) looks cyan on these LEDs, on the stock firmware too. Tuned by eye on the keyboard with
- * example 07 (2026-12-30): G and B at 40% of R look white on the legends; the glow around the caps stays bluish. */
+ * example 07 (2026-12-30): G and B at 40% of R look white on the legends; the glow around the caps stays bluish.
+ * The balance sets the mix, not the light: afterwards the colour is brought back to the level it was asked at (its
+ * strongest channel). Before 01.01 a pure blue or green at full brightness came out at 101 of 255, dimmer than the
+ * stock's 136. White stays as it was. */
 uint16_t leds_wb[3] = {256, 102, 102};
+bool leds_balanced = true;
 
 /* Power envelope = the stock's own maximum: brightness table @0x0802224A = {0,20,40,60,75}, colour x k/120
  * (red) and x k/140 (green, blue) -> stock full white is R=159, G=B=136 per LED. We never send a frame whose
@@ -84,10 +88,17 @@ static void build_frame(void)
     static uint8_t out[LED_COUNT][3];
     uint32_t sum = 0;
     for (int i = 0; i < LED_COUNT; i++) {
-        out[i][0] = (uint8_t)(((rgb[i][0] * leds_brightness) / 255u) * leds_wb[0] / 256u);
-        out[i][1] = (uint8_t)(((rgb[i][1] * leds_brightness) / 255u) * leds_wb[1] / 256u);
-        out[i][2] = (uint8_t)(((rgb[i][2] * leds_brightness) / 255u) * leds_wb[2] / 256u);
-        sum += out[i][0] + out[i][1] + out[i][2];
+        uint32_t v[3], asked = 0, top = 0;
+        for (int c = 0; c < 3; c++) {
+            uint32_t a = rgb[i][c] * leds_brightness / 255u;
+            v[c] = a * (leds_balanced ? leds_wb[c] : 256u); /* x256: the small values keep their mix */
+            asked = a > asked ? a : asked;
+            top = v[c] > top ? v[c] : top;
+        }
+        for (int c = 0; c < 3; c++) {
+            out[i][c] = (uint8_t)(top ? v[c] * asked / top : 0u);
+            sum += out[i][c];
+        }
     }
     uint32_t scale = sum > STOCK_MAX_UNITS ? (STOCK_MAX_UNITS * 256u) / sum : 256u;
     last_load = sum * 100u / STOCK_MAX_UNITS;

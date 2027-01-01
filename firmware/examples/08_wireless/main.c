@@ -435,6 +435,7 @@ static void set_power(uint8_t p)
     pwr = p;
     pwr_since = fw_millis();
     apply_power();
+    analog_rest_step(); /* the sensors rest between two scans now, or no longer */
     event_to("power", pwr_name(p));
 }
 
@@ -1033,6 +1034,7 @@ static uint32_t weigh_until, weigh_next;
 static void print_weight(void)
 {
     struct weight w;
+    analog_rest_hold();
     demo_weigh(&w);
     cdc_fmt("weight %u g (%u..%u): moved %u, hidden %u, preload %.1u g %s", (w.est_mg + 500u) / 1000u,
             (w.min_mg + 500u) / 1000u, (w.max_mg + 500u) / 1000u, (uint32_t)w.moved, (uint32_t)w.hidden,
@@ -1051,6 +1053,7 @@ static void print_weight(void)
 
 static void print_field(void) /* the 5 x 15 sensor grid, reading vs rest in per mille, + = like a pressed key */
 {
+    analog_rest_hold();
     cdc_fmt("field, per mille of rest (+ = like a pressed key's magnet, . = no key)\r\n");
     int32_t worst = 0;
     const char *at = "";
@@ -2373,6 +2376,7 @@ static void fn_map(void)
 static void render(uint32_t now)
 {
     leds_brightness = ui_bright;
+    leds_balanced = !(settings.light.over & FXV_RAW);
     if (leds_bench_white) { /* bench: the whole keyboard white at the current brightness */
         leds_fill(255, 255, 255);
         return;

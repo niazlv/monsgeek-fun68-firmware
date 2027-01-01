@@ -475,9 +475,9 @@ static void put_json(void)
         const uint8_t *p = (const uint8_t *)&settings.user_fx[i];
         cdc_fmt("%s\"%02X%02X%02X%02X%02X%02X%02X%02X\"", i ? "," : "", p[0], p[1], p[2], p[3], p[4], p[5], p[6], p[7]);
     }
-    /* off: Fn+L, win: Fn+LGui, mac: Fn+O held 3 s, menu: Fn+Enter */
-    cdc_fmt("],\"on\":%u,\"off\":%u,\"win\":%u,\"mac\":%u,\"menu\":%u}\r\n", light_on(), settings.locks & LOCK_LIGHTS_OFF,
-            (settings.locks & LOCK_WIN) != 0, (settings.locks & LOCK_MAC) != 0, menu_on);
+    /* off: Fn+L, win: Fn+LGui, mac: Fn+O held 3 s, menu: Fn+Enter, vm: the bits `v` can have */
+    cdc_fmt("],\"on\":%u,\"off\":%u,\"win\":%u,\"mac\":%u,\"menu\":%u,\"vm\":%u}\r\n", light_on(), settings.locks & LOCK_LIGHTS_OFF,
+            (settings.locks & LOCK_WIN) != 0, (settings.locks & LOCK_MAC) != 0, menu_on, FXV_ALL);
 }
 
 void light_command(const char *a)
@@ -575,7 +575,7 @@ void light_command(const char *a)
             case 'm': dst = &L->cmode; max = FXC_COUNT - 1; break;
             case 'p': dst = &L->palette; max = FXP_COUNT - 1; break;
             case 'l': dst = &L->layer; max = FXR_COUNT - 1; break;
-            case 'v': dst = &L->over; max = FXV_HINT | FXV_ERRORS; break;
+            case 'v': dst = &L->over; max = FXV_ALL; break;
             default:
                 if ((q = num(a, &n)) && n <= 255u) { /* a bare number: the effect */
                     L->effect = (uint8_t)n;

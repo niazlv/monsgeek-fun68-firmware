@@ -54,6 +54,8 @@ enum { /* the key-press layer: prog.react & 15 (and look.layer) */
 #define FXR_ADDUP 0x80u
 #define FXV_HINT   0x01u /* look.over: the likeliest next keys (the predictor) over any effect */
 #define FXV_ERRORS 0x02u /* look.over: the key you just erased flashes red */
+#define FXV_RAW    0x04u /* look.over: no white balance (leds.c): mixed colours brighter, their hue off to cyan / green */
+#define FXV_ALL    0x07u
 
 enum { FXM_ADD, FXM_TOP, FXM_ONLY }; /* prog.mix & 3: the layer on the base, over it, or alone */
 #define FXM_C2      0x04u /* the layer in the second colour */
@@ -105,7 +107,9 @@ struct fx_in {
 #define FX_OURS  32
 #define FX_USER  64
 #define FX_USERS 4
-#define FX_EVENTS 8
+#define FX_EVENTS 48 /* press waves on their way at once; a key pressed again while its wave still starts only makes that
+                        wave longer, so this is keys, not presses. 8 presses were too few (01.01.2027): the ninth took
+                        the place of a wave half way, 224 of 255 in one frame */
 
 struct fx_state { /* what an effect remembers between frames; one per preview in the app, one on the keyboard */
     uint32_t last, tacc, auto_next, rnd;
@@ -120,8 +124,10 @@ struct fx_state { /* what an effect remembers between frames; one per preview in
     uint16_t err[FX_LEDS];    /* erased keys, fading (FXV_ERRORS) */
     uint8_t glow_s[FX_LEDS];  /* how hard the last press was (FXR_FORCE) */
     uint16_t pulse;
-    uint8_t hue, head;
-    struct { uint32_t t0; uint8_t led, str, hue, used; } ev[FX_EVENTS];
+    uint8_t hue;
+    uint32_t peak;            /* the strongest sum of waves lately, Q8: what the light is scaled to */
+    uint16_t hold;            /* a press this soon after the last one of the same key goes on with its wave, ms */
+    struct { uint32_t t0, t1; uint8_t led, str, hue, used; } ev[FX_EVENTS]; /* the first press and the last one */
 };
 
 void fx_init(void);

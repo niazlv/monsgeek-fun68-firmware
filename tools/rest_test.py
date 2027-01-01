@@ -37,7 +37,7 @@ class Board:
             f.uc.mem_write(a, bytes(p))
         self.true = [s * 0.82 * (1 + r.uniform(-.003, .003)) for s in self.stock]  # rest at the start
         self.own = [max(-.0045, min(.0045, r.gauss(0, .0025))) for _ in range(75)]  # its own part of a step of 11 %
-        self.supply, self.down = 1.0, {}
+        self.supply, self.down, self.group = 1.0, {}, [0] * 5
         f.poke("rest", b"".join(struct.pack("<i", round(x)) for x in self.true), 300)
         f.call("analog_init")
         f.call("analog_fix_rest", f.addr("rest", 300)[0])
@@ -54,7 +54,7 @@ class Board:
 
     def take(self):
         step = (self.supply - 1) / 0.11
-        v = [round(t * self.supply * (1 + e * step) * (1 - self.down.get(i, 0)) + self.r.gauss(0, 4))
+        v = [round(t * self.supply * (1 + e * step + self.group[i // 15]) * (1 - self.down.get(i, 0)) + self.r.gauss(0, 4))
              for i, (t, e) in enumerate(zip(self.true, self.own))]
         self.fw.uc.mem_write(self.fw.uc.reg_read(UC_ARM_REG_R0), struct.pack("<75H", *v))
         return 1
@@ -92,6 +92,33 @@ def cable(path):
     d = b.depth()
     return (f"cable in: deepest free key {before:.0f} um before, {max(d):.0f} after, {sum(x > 45 for x in d)} keys lit, "
             f"{len(b.reports)} reports"), max(d) < 45 and not b.reports
+
+
+def battery(path):
+    """on battery the scan pauses between two frames, and the rows settle apart: 1013 1010 1009 1006 1006 (01.01)"""
+    b = Board(path)
+    b.supply, b.group = 1.009, [.004, .001, 0, -.003, -.003]
+    if "analog_rest_step" in b.fw.sym:
+        b.fw.call("analog_rest_step")  # set_power() in main.c
+    b.run(1200)
+    d = b.depth()
+    return (f"on battery: deepest free key {max(d):.0f} um, keys lit per row "
+            f"{[sum(x > 45 for x, i in zip(d, b.keys) if i // 15 == g) for g in range(5)]}, {len(b.reports)} reports",
+            max(d) < 45 and not b.reports)
+
+
+def finger(path):
+    """a finger lying on a key, 0.15 mm or so, for five seconds: it must go on showing; then let go"""
+    b = Board(path)
+    b.run(1200)
+    k = b.keys[33]
+    b.down = {k: .0075}
+    b.run(5000)
+    d = b.depth()[33]
+    b.down = {}
+    b.run(1200)
+    e = max(b.depth())
+    return f"a finger lying on a key for 5 s: {d:.0f} um at the end, {e:.0f} um on the deepest key after it", d > 90 and e < 45
 
 
 def held(path):
@@ -155,7 +182,7 @@ def one(job):
 
 
 if __name__ == "__main__":
-    jobs = [(p, t) for p in sys.argv[1:] for t in (cable, held, sleeps, typing)]
+    jobs = [(p, t) for p in sys.argv[1:] for t in (cable, battery, finger, held, sleeps, typing)]
     bad = 0
     with multiprocessing.Pool() as pool:
         for (p, t), (text, ok) in zip(jobs, pool.map(one, jobs, 1)):

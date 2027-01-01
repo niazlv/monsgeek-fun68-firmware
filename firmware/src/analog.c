@@ -5,6 +5,7 @@
 #include "keyboard.h"
 #include "keymap_fun68.h"
 #include "cold.h"
+#include "demos.h"
 #include "settings.h"
 
 #define STOCK_REST  0x08032000u /* 126 half-words, its table[row = channel][column = group + 1], ends with 01 55 AA */
@@ -171,64 +172,83 @@ int analog_rest_healed(void)
     return rest_healed_n;
 }
 
-/* A supply step goes into the common-mode scale, but each sensor answers it a little in its own way: with the cable in
- * 75 s after a start on battery (x1.11) a dozen free keys read 0.05..0.13 mm deep, and the depth light showed them in
- * dim red (01.01). So after the scale has moved by more than 2 % every key takes its rest again: the mean of 512 ticks
- * in a row, if that is within 1 % of its factory pattern (and no tick further than 2 %, which the noise does not reach).
- * A key held, or touched deeper than that, waits until it is free. The supply shift here is the median against the
- * pattern too, never against the last rest levels: there are many steps between two power-ups, and a rounding error that
- * adds up would walk them all away. Per 1 ms tick. */
-#define RETAKE_TICKS 512u
+/* The supply shift goes into the common-mode scale, one for all keys, but it is not quite the same for all. With the
+ * cable in after a start on battery (x1.11) a dozen free keys read 0.05..0.13 mm deep; and on battery the five groups
+ * (the rows) settle 0.7 % apart once the scan pauses between frames, so the two bottom rows sat at 0.05..0.08 mm. The
+ * depth light showed both in dim red (01.01). So every key keeps taking its rest: the mean of 64 readings over 512 ticks,
+ * if that is within 1 % of its factory pattern and no reading further than 2 % (the noise does not get there). Off the
+ * last rest by more than 0.4 % (~0.1 mm, where a touch begins to show) it is a finger lying on the key and not taken,
+ * except once after a supply step: the scale moved by 2 %, or analog_rest_step() told us of one.
+ * The supply shift here is the median against the pattern too, never against the last rest levels: a rounding error that
+ * adds up would walk them all away. Per 1 ms tick, working in every 8th. */
+#define RETAKE_EVERY 8u
+#define RETAKE_N     64
+static bool rest_step = true; /* the rest from power-up was read before the power profile was set */
+static uint32_t rest_hold_until;
+
+void analog_rest_step(void)
+{
+    rest_step = true;
+}
+
+void analog_rest_hold(void)
+{
+    rest_hold_until = fw_millis() + 5000u;
+}
+
 void analog_retake_rest(int32_t rest[SENSOR_GROUPS][SENSOR_CHANNELS], const uint16_t frame[SENSOR_GROUPS][SENSOR_CHANNELS],
                         int32_t scale_q12)
 {
-    static int32_t taken_at = 4096; /* the scale the rest levels belong to; at boot they are the readings themselves */
-    static int32_t sum[AKEYS]; /* of the distances from the pattern */
-    static uint16_t ticks[AKEYS];
-    static uint8_t left; /* keys still to take */
+    static int32_t taken_at = 4096; /* the scale at the last step */
+    static int32_t sum[AKEYS];      /* of the distances from the pattern */
+    static uint8_t n[AKEYS], stepped[AKEYS];
+    static uint32_t phase;
     if (!stock_m || scale_q12 <= 0)
         return;
     int32_t moved = scale_q12 - taken_at;
-    if ((moved < 0 ? -moved : moved) * 50 > taken_at) {
+    if (rest_step || (moved < 0 ? -moved : moved) * 50 > taken_at) {
+        rest_step = false;
         taken_at = scale_q12;
         rest_steps_n++;
-        left = 0;
-        for (int k = 0; k < AKEYS; k++) {
-            ticks[k] = stock_rest[k] ? 0 : RETAKE_TICKS; /* no pattern for a key: its rest stays */
-            left += stock_rest[k] != 0;
-        }
+        memset(stepped, 1, sizeof stepped);
+        memset(n, 0, sizeof n);
     }
-    if (!left)
+    if (++phase % RETAKE_EVERY)
         return;
+    if (cal_on || demo_get() == DEMO_MAGNET || demo_get() == DEMO_SCALES || (int32_t)(rest_hold_until - fw_millis()) > 0) {
+        memset(n, 0, sizeof n); /* the scales and the magnetometer measure from a rest that stands still */
+        return;
+    }
     int32_t r[AKEYS];
-    int n = 0;
+    int rn = 0;
     for (int k = 0; k < AKEYS; k++)
         if (stock_rest[k])
-            r[n++] = ((int32_t)frame[key_g[k]][key_c[k]] << 14) / stock_rest[k];
-    uint32_t now_m = (uint32_t)keyboard_median(r, n); /* stock_m as it is on this supply, Q14 */
+            r[rn++] = ((int32_t)frame[key_g[k]][key_c[k]] << 14) / stock_rest[k];
+    uint32_t now_m = (uint32_t)keyboard_median(r, rn); /* stock_m as it is on this supply, Q14 */
     if (!now_m)
         return;
     for (int k = 0; k < AKEYS; k++) {
-        if (ticks[k] >= RETAKE_TICKS)
-            continue;
-        int g = key_g[k], c = key_c[k];
-        int32_t own = (int32_t)(((uint32_t)frame[g][c] * (uint32_t)stock_m << 6) / now_m); /* as at boot, x16 */
-        int32_t want = (stock_rest[k] * stock_m) >> 8, off = own - want;                    /* x16 */
+        if (!stock_rest[k])
+            continue; /* no pattern for this key: its rest stays */
+        int32_t *at = &rest[key_g[k]][key_c[k]];
+        int32_t own = (int32_t)(((uint32_t)frame[key_g[k]][key_c[k]] * (uint32_t)stock_m << 6) / now_m); /* as at boot, x16 */
+        int32_t want = (stock_rest[k] * stock_m) >> 8, off = own - want;                                 /* x16 */
         if ((off < 0 ? -off : off) * 50 > want) {
-            ticks[k] = 0;
+            n[k] = 0;
             continue;
         }
-        sum[k] = (ticks[k] ? sum[k] : 0) + off;
-        if (++ticks[k] < RETAKE_TICKS)
+        sum[k] = (n[k] ? sum[k] : 0) + off;
+        if (++n[k] < RETAKE_N)
             continue;
-        int32_t mean = sum[k] / (int32_t)RETAKE_TICKS;
-        if ((mean < 0 ? -mean : mean) * 100 > want) {
-            ticks[k] = 0;
+        n[k] = 0;
+        int32_t mean = sum[k] / RETAKE_N, take = (want + mean + 8) >> 4, d = take - *at;
+        if ((mean < 0 ? -mean : mean) * 100 > want || (!stepped[k] && (d < 0 ? -d : d) * 250 > *at))
             continue;
+        stepped[k] = 0;
+        if (d) {
+            *at = take;
+            mul_dirty = true;
         }
-        rest[g][c] = (want + mean + 8) >> 4;
-        mul_dirty = true;
-        left--;
     }
 }
 

@@ -82,9 +82,20 @@ static const uint8_t palettes[FXP_COUNT][4][3] = {
     {{0, 40, 20}, {0, 200, 100}, {60, 120, 255}, {180, 0, 200}},  /* aurora */
 };
 
-static const uint8_t sinq[65] = {0, 3, 6, 9, 12, 16, 19, 22, 25, 28, 31, 34, 37, 40, 43, 46, 49, 51, 54, 57, 60, 63,
-    65, 68, 71, 73, 76, 78, 81, 83, 85, 88, 90, 92, 94, 96, 98, 100, 102, 104, 106, 107, 109, 111, 112, 113, 115, 116,
-    117, 118, 120, 121, 122, 122, 123, 124, 125, 125, 126, 126, 126, 127, 127, 127, 127};
+static const int8_t sin_tab[256] = { /* 127 * sin */
+    0, 3, 6, 9, 12, 16, 19, 22, 25, 28, 31, 34, 37, 40, 43, 46, 49, 51, 54, 57, 60, 63, 65, 68, 71, 73, 76, 78, 81,
+    83, 85, 88, 90, 92, 94, 96, 98, 100, 102, 104, 106, 107, 109, 111, 112, 113, 115, 116, 117, 118, 120, 121, 122,
+    122, 123, 124, 125, 125, 126, 126, 126, 127, 127, 127, 127, 127, 127, 127, 126, 126, 126, 125, 125, 124, 123, 122,
+    122, 121, 120, 118, 117, 116, 115, 113, 112, 111, 109, 107, 106, 104, 102, 100, 98, 96, 94, 92, 90, 88, 85, 83,
+    81, 78, 76, 73, 71, 68, 65, 63, 60, 57, 54, 51, 49, 46, 43, 40, 37, 34, 31, 28, 25, 22, 19, 16, 12, 9, 6, 3, 0,
+    -3, -6, -9, -12, -16, -19, -22, -25, -28, -31, -34, -37, -40, -43, -46, -49, -51, -54, -57, -60, -63, -65, -68,
+    -71, -73, -76, -78, -81, -83, -85, -88, -90, -92, -94, -96, -98, -100, -102, -104, -106, -107, -109, -111, -112,
+    -113, -115, -116, -117, -118, -120, -121, -122, -122, -123, -124, -125, -125, -126, -126, -126, -127, -127, -127,
+    -127, -127, -127, -127, -126, -126, -126, -125, -125, -124, -123, -122, -122, -121, -120, -118, -117, -116, -115,
+    -113, -112, -111, -109, -107, -106, -104, -102, -100, -98, -96, -94, -92, -90, -88, -85, -83, -81, -78, -76, -73,
+    -71, -68, -65, -63, -60, -57, -54, -51, -49, -46, -43, -40, -37, -34, -31, -28, -25, -22, -19, -16, -12, -9, -6,
+    -3,
+};
 
 /* per LED, filled once: coordinates 0..255, distance and angle from the centre, a fixed random number, the order
  * along the LED chain (a Z) and round the keyboard from the outside in */
@@ -95,12 +106,7 @@ static uint8_t fx_x[FX_LEDS], fx_y[FX_LEDS], fx_rad[FX_LEDS], fx_ang[FX_LEDS], f
  * smoothly instead of jumping from key to key (16 x 5 keys is a coarse screen) */
 static const uint8_t key_step[FXF_COUNT] = {0, 17, 64, 40, 40, 16, 12, 0, 4, 4, 34, 64, 17, 0};
 
-static uint8_t sin8(uint8_t a)
-{
-    uint8_t q = a & 63u;
-    int v = (a & 64u) ? sinq[64 - q] : sinq[q];
-    return (uint8_t)(a & 128u ? 128 - v : 128 + v);
-}
+static uint8_t sin8(uint8_t a) { return (uint8_t)(128 + sin_tab[a]); }
 
 static int sin_q8(uint32_t a) /* a: angle, 256 a turn in Q8; -128..127 in Q8, between the table steps too (a source
                                     moved in steps of the table every 50 ms, and the waves jumped with it) */
@@ -175,6 +181,24 @@ static uint32_t len2(int dx, int dy) /* approximate length, in the units of dx, 
     return a > b ? a + b * 3u / 8u : b + a * 3u / 8u;
 }
 
+/* Between two keys, 1/16 of a key, by the difference of their cell[]: rows -4..4, columns -16..15, floor(16 * sqrt(x^2 +
+ * y^2)). A true root: with len2() the rings were octagons, a whole key off. In flash: RAM is short */
+static const uint8_t key_dist[9 * 32] = {
+    255, 248, 232, 217, 202, 187, 172, 157, 143, 128, 115, 102, 90, 80, 71, 65, 64, 65, 71, 80, 90, 102, 115, 128,
+    143, 157, 172, 187, 202, 217, 232, 248, 255, 244, 229, 213, 197, 182, 167, 151, 136, 121, 107, 93, 80, 67, 57, 50,
+    48, 50, 57, 67, 80, 93, 107, 121, 136, 151, 167, 182, 197, 213, 229, 244, 255, 242, 226, 210, 194, 178, 163, 147,
+    131, 116, 101, 86, 71, 57, 45, 35, 32, 35, 45, 57, 71, 86, 101, 116, 131, 147, 163, 178, 194, 210, 226, 242, 255,
+    240, 224, 208, 192, 176, 160, 144, 128, 113, 97, 81, 65, 50, 35, 22, 16, 22, 35, 50, 65, 81, 97, 113, 128, 144,
+    160, 176, 192, 208, 224, 240, 255, 240, 224, 208, 192, 176, 160, 144, 128, 112, 96, 80, 64, 48, 32, 16, 0, 16, 32,
+    48, 64, 80, 96, 112, 128, 144, 160, 176, 192, 208, 224, 240, 255, 240, 224, 208, 192, 176, 160, 144, 128, 113, 97,
+    81, 65, 50, 35, 22, 16, 22, 35, 50, 65, 81, 97, 113, 128, 144, 160, 176, 192, 208, 224, 240, 255, 242, 226, 210,
+    194, 178, 163, 147, 131, 116, 101, 86, 71, 57, 45, 35, 32, 35, 45, 57, 71, 86, 101, 116, 131, 147, 163, 178, 194,
+    210, 226, 242, 255, 244, 229, 213, 197, 182, 167, 151, 136, 121, 107, 93, 80, 67, 57, 50, 48, 50, 57, 67, 80, 93,
+    107, 121, 136, 151, 167, 182, 197, 213, 229, 244, 255, 248, 232, 217, 202, 187, 172, 157, 143, 128, 115, 102, 90,
+    80, 71, 65, 64, 65, 71, 80, 90, 102, 115, 128, 143, 157, 172, 187, 202, 217, 232, 248,
+};
+static uint8_t cell[FX_LEDS]; /* row * 32 + column */
+
 void fx_init(void)
 {
     uint16_t key[FX_LEDS];
@@ -182,6 +206,7 @@ void fx_init(void)
         int x = led_x[i], y = led_y[i] - 1; /* 0..15, 0..4 */
         col[i] = (uint8_t)x;
         row[i] = (uint8_t)y;
+        cell[i] = (uint8_t)(y * 32 + x);
         fx_x[i] = (uint8_t)(x * 17);
         fx_y[i] = (uint8_t)(y * 255 / 4);
         int dx = 2 * x - 15, dy = 2 * y - 4; /* half keys from the centre */
@@ -242,12 +267,20 @@ void fx_press(struct fx_state *S, int led, uint32_t now, uint8_t strength)
     S->recent[led] = (uint16_t)(S->recent[led] > 65535u - (24u << 8) ? 65535u : S->recent[led] + (24u << 8));
     S->pulse = 255u << 8;
     (void)now;
-    S->ev[S->head].t0 = S->atime; /* on the effect's clock */
-    S->ev[S->head].led = (uint8_t)led;
-    S->ev[S->head].str = strength ? strength : 1u;
-    S->ev[S->head].hue = S->hue;
-    S->ev[S->head].used = 1;
-    S->head = (uint8_t)((S->head + 1u) % FX_EVENTS);
+    int e = 0;
+    for (int k = 0; k < FX_EVENTS; k++) { /* the clock is the effect's */
+        if (S->ev[k].used && S->ev[k].led == led && S->atime - S->ev[k].t1 < S->hold) {
+            S->ev[k].t1 = S->atime;
+            return;
+        }
+        if (!S->ev[k].used || (S->ev[e].used && S->atime - S->ev[k].t1 > S->atime - S->ev[e].t1))
+            e = k; /* a free place, or the oldest wave */
+    }
+    S->ev[e].t0 = S->ev[e].t1 = S->atime;
+    S->ev[e].led = (uint8_t)led;
+    S->ev[e].str = strength ? strength : 1u;
+    S->ev[e].hue = S->hue;
+    S->ev[e].used = 1;
 }
 
 void fx_erased(struct fx_state *S, int led)
@@ -285,6 +318,66 @@ static void color_of(const struct ctx *c, uint8_t h, bool wrap, int i, uint8_t o
 }
 
 static bool wave_neg; /* layer(): the waves there sum to a trough */
+
+/* The waves of all the presses, added up with their signs, per LED (31.12: "interference for ALL waves, not a mode of its
+ * own"): a crest, then a trough; a crest and a trough cancel, two crests make it brighter. A pressed key is a source: it
+ * swings while it is being pressed and one train of waves more, so a key hit again and again sends one long train, in
+ * step with itself (01.01.2027: a wave for every press filled the whole keyboard with an even light). Ripple, splash,
+ * Endless: a train is one wave 8 keys long, 12 keys a second; the big wave 16 keys; waves meet and drops: two waves 5
+ * keys long, 5 a second (4 keys were a checkerboard on so few lights). Distances in half keys, Q8 */
+static int16_t wave_sum[FX_LEDS];
+static uint8_t wave_hue[FX_LEDS];
+static uint32_t wave_gain; /* Q8: x1.5, one crest (127) shows at 190 and two in step at full light */
+#define WAVE_MAX 232u      /* a stronger sum is scaled down to this, or its dark lines drown in the light; at 255 the crests
+                              rose twice as steeply, at 192 everything was a fifth dimmer */
+
+static bool is_wave(uint32_t kind)
+{
+    return kind == FXR_SPLASH || kind == FXR_RIPPLE || kind == FXR_WAVE || kind == FXR_AUTO || kind == FXR_INTERF;
+}
+
+static uint32_t wave_len(uint32_t kind) { return kind == FXR_WAVE ? 8192u : kind == FXR_INTERF ? 2560u : 4096u; }
+static uint32_t train_len(uint32_t kind) { return wave_len(kind) * (kind == FXR_INTERF ? 2u : 1u); }
+static uint32_t wave_div(uint32_t kind) { return kind == FXR_INTERF ? 38u : 16u; } /* 96 / div = Q8 half keys a ms */
+
+#ifndef FX_WASM
+__attribute__((optimize("O2"))) /* the busiest loop of a frame: every wave on the way for every LED */
+#endif
+static void waves(struct fx_state *S, uint32_t kind, uint32_t life, uint8_t top[FX_LEDS], bool hues)
+{
+    uint32_t div = wave_div(kind), turn = (256u << 16) / wave_len(kind);
+    int len = (int)train_len(kind), reach = (int)(life * 12u); /* how far it gets: the same for the slow and the fast */
+    uint32_t per_d = (256u << 12) / (uint32_t)reach, per_end = (256u << 12) / (uint32_t)(len / 4);
+    for (int e = 0; e < FX_EVENTS; e++) {
+        uint32_t age = S->atime - S->ev[e].t0, since = S->atime - S->ev[e].t1, str = S->ev[e].str;
+        uint32_t v = kind == FXR_SPLASH ? 96u * (64u + str) / 192u : 96u;
+        if (!S->ev[e].used || since > 65535u)
+            continue;
+        int tail = (int)(since * v / div) - len; /* where the train ends */
+        if (tail >= reach || tail > 32 * 256)    /* gone: 16 keys is past every corner */
+            continue;
+        uint32_t front = age * v / div, amp = kind == FXR_SPLASH ? 96u + str * 159u / 255u : 255u; /* soft 40 % */
+        int ahead = front < (uint32_t)reach ? (int)front : reach;
+        uint32_t phase = front % wave_len(kind) + wave_len(kind) * 8u; /* a whole number of waves on, never below 0 */
+        if (kind == FXR_AUTO && age < 80u) /* Endless: its own bursts swell in; a press shows at once */
+            amp = amp * age / 80u;
+        const uint8_t *dist = &key_dist[4 * 32 + 16] - cell[S->ev[e].led];
+        for (int i = 0; i < FX_LEDS; i++) {
+            int d = dist[cell[i]] << 5;
+            if (d >= ahead || d <= tail)
+                continue;
+            uint32_t far = (uint32_t)d * per_d >> 12, env = (65536u - far * far) >> 8; /* bright most of its way */
+            if (d - tail < len / 4) /* the last quarter of the train dies away */
+                env = env * ((uint32_t)(d - tail) * per_end >> 12) >> 8;
+            int a = sin_tab[(phase - (uint32_t)d) * turn >> 16 & 255u] * (int)(env * amp) >> 16;
+            wave_sum[i] = (int16_t)(wave_sum[i] + a);
+            if (hues && (a < 0 ? -a : a) >= top[i]) { /* rainbow, a palette: the colour of the strongest wave here */
+                top[i] = (uint8_t)(a < 0 ? -a : a);
+                wave_hue[i] = S->ev[e].hue;
+            }
+        }
+    }
+}
 
 /* the press layer for LED i: brightness 0..255 and its colour */
 static uint8_t layer(const struct ctx *c, int kind, uint32_t life, int i, uint8_t mixf, uint8_t rc[3])
@@ -334,43 +427,11 @@ static uint8_t layer(const struct ctx *c, int kind, uint32_t life, int i, uint8_
     case FXR_RIPPLE:
     case FXR_WAVE:
     case FXR_AUTO:
-    case FXR_INTERF: { /* every wave of every press adds up, signed (31.12: "interference for ALL waves, not a mode of
-                          its own"): a crest, then a trough; where a crest meets a trough they cancel, two crests make
-                          it brighter. Ripple and Endless: one wave 8 keys long, 12 keys a second (the old ring was 4
-                          keys wide); the big wave 16 keys; waves meet and drops: two waves 4 keys long, 4 a second */
-        uint32_t div = kind == FXR_INTERF ? 48u : 16u, sh = kind == FXR_WAVE ? 5u : kind == FXR_INTERF ? 3u : 4u;
-        int len = kind == FXR_WAVE ? 8192 : 4096, sum = 0;
-        uint32_t top = 0;
-        if (kind != FXR_INTERF) /* a wave has to get somewhere to meet another one: ~15 keys at the ripple's pace (the
-                                   slow trains of waves meet / drops live long enough as they are) */
-            life *= 2;
-        for (int e = 0; e < FX_EVENTS; e++) {
-            uint32_t age = S->atime - S->ev[e].t0; /* the effect's clock: the speed is in it */
-            if (!S->ev[e].used || age >= life)
-                continue;
-            int j = S->ev[e].led;
-            uint32_t str = S->ev[e].str, v = kind == FXR_SPLASH ? 96u * (64u + str) / 192u : 96u;
-            int off = (int)(age * v / div) - (int)(len2(2 * (col[i] - col[j]), 2 * (row[i] - row[j])) << 8);
-            if (off <= 0 || off >= len) /* behind the front, a train of `len` */
-                continue;
-            uint32_t tl = age * 255u / life, env = 255u - tl * tl / 255u; /* bright most of its life, then out */
-            if (off > len * 3 / 4) /* the last quarter dies away: a trough as deep as the crest, or it could not
-                                      put a crest of another wave out */
-                env = env * (uint32_t)(len - off) / (uint32_t)(len / 4);
-            if (kind == FXR_AUTO && age < 80u) /* Endless: its own bursts swell in; a press shows at once */
-                env = env * age / 80u;
-            if (kind == FXR_SPLASH) /* soft 40 %, hard full */
-                env = env * (96u + str * 159u / 255u) / 255u;
-            int a = ((int)sin8((uint8_t)(off >> sh)) - 128) * (int)env / 255;
-            sum += a;
-            if ((uint32_t)(a < 0 ? -a : a) > top) {
-                top = (uint32_t)(a < 0 ? -a : a);
-                h = S->ev[e].hue;
-            }
-        }
+    case FXR_INTERF: {
+        int sum = wave_sum[i];
+        h = wave_hue[i];
         wave_neg = sum < 0; /* a trough: takes light away from the effect under it; alone, the second colour dimmer */
-        lvl = (uint32_t)(sum < 0 ? -sum : sum) * 3u / 2u; /* one crest ~190, so two in step show brighter (at x2 one
-                                                             crest alone was already full: nothing to add up to) */
+        lvl = (uint32_t)(sum < 0 ? -sum : sum) * wave_gain >> 8;
         if (c->mode == FXC_RAINBOW || (mixf & FXM_PRESSHUE && c->mode != FXC_SOLID && c->mode != FXC_GRADIENT))
             hue_rgb((uint8_t)(h + (wave_neg ? 128u : 0u)), rc);
         else
@@ -384,7 +445,7 @@ static uint8_t layer(const struct ctx *c, int kind, uint32_t life, int i, uint8_
         for (int e = 0; e < FX_EVENTS; e++) {
             if (!S->ev[e].used)
                 continue;
-            uint32_t age = S->atime - S->ev[e].t0;
+            uint32_t age = S->atime - S->ev[e].t1;
             if (age >= life)
                 continue;
             int j = S->ev[e].led, dx = 2 * (col[i] - col[j]), dy = 2 * (row[i] - row[j]);
@@ -393,7 +454,7 @@ static uint8_t layer(const struct ctx *c, int kind, uint32_t life, int i, uint8_
                 int up = (int)row[j] - (int)row[i];
                 v = col[i] == col[j] && up >= 0 && (uint32_t)up * 256u <= age * 96u / 22u ? 255u - (uint32_t)up * 30u : 0u;
             } else if (kind == FXR_SPARKS) { /* a fixed random third of the keys within 3 keys */
-                uint8_t r = hash8(S->ev[e].t0 * 31u + (uint32_t)i);
+                uint8_t r = hash8(S->ev[e].t1 * 31u + (uint32_t)i);
                 v = d8 <= (6u << 8) && r < 90u ? 140u + r : 0u;
             } else { /* the laser: the row and the column */
                 uint32_t far = (uint32_t)(dx < 0 ? -dx : dx) + (uint32_t)(dy < 0 ? -dy : dy);
@@ -493,6 +554,34 @@ void fx_render(struct fx_state *S, const struct fx_look *L, const struct fx_in *
         field = FXF_SPIRAL;
     uint8_t floor = (uint8_t)((P->hue >> 4) * 17u), hsrc = P->hue & 15u;
     bool base_on = (P->mix & 3u) != FXM_ONLY;
+
+    bool kw = is_wave(kind), lw = lkind != kind && is_wave(lkind) && !off;
+    S->hold = 0; /* no waves: every press on its own */
+    if (kw || lw) {
+        uint8_t top[FX_LEDS];
+        uint32_t h = 65535u, peak = S->peak > S->peak / 640u * adt ? S->peak - S->peak / 640u * adt : 0u;
+        for (int i = 0; i < FX_LEDS; i++) {
+            top[i] = 0;
+            wave_sum[i] = 0;
+        }
+        for (int n = 0; n < 2; n++) {
+            uint32_t k = n ? lkind : kind;
+            if (n ? !lw : !kw)
+                continue;
+            waves(S, k, life_ms(n ? lfade : fade), top, c.mode != FXC_SOLID && c.mode != FXC_GRADIENT);
+            uint32_t w = train_len(k) * wave_div(k) / 128u; /* three quarters of a train, before it starts to die away */
+            h = w < h ? w : h;
+        }
+        S->hold = (uint16_t)h;
+        for (int i = 0; i < FX_LEDS; i++) {
+            uint32_t v = (uint32_t)(wave_sum[i] < 0 ? -wave_sum[i] : wave_sum[i]);
+            peak = v << 8 > peak ? v << 8 : peak;
+        }
+        S->peak = peak; /* up at once, down slowly: following every moment made square waves of the smooth ones */
+        wave_gain = peak > WAVE_MAX << 8 ? 384u * WAVE_MAX / (peak >> 8) : 384u;
+    }
+    if (kw && lw) /* the effect's waves and the layer's are one field already */
+        lkind = 0;
 
     for (int i = 0; i < FX_LEDS; i++) {
         uint8_t f = 0;
@@ -649,10 +738,11 @@ void fx_render(struct fx_state *S, const struct fx_look *L, const struct fx_in *
             o[2] = bg[2];
         }
         uint8_t rc[3];
-        if (kind) { /* a trough darkens the effect under it; with nothing under it, it shows dimmer in its colour */
+        if (kind) { /* a trough darkens the effect under it; with nothing under it, it
+                       shows in its colour at half the light: x0.71 before the gamma (x0.5 there was a quarter) */
             wave_neg = false;
             uint8_t lv = layer(&c, (int)kind, life_ms(fade), i, P->mix, rc);
-            apply(o, rc, wave_neg && !base_on ? lv / 2u : lv, wave_neg && base_on ? FXR_DARK : (int)kind,
+            apply(o, rc, wave_neg && !base_on ? (uint8_t)(lv * 181u >> 8) : lv, wave_neg && base_on ? FXR_DARK : (int)kind,
                   (P->mix & 3u) == FXM_ADD ? FXM_ADD : FXM_TOP);
         }
         if (lkind && lkind != kind && !off) {
